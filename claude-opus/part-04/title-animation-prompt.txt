@@ -1,0 +1,23 @@
+# Paste everything below the dashed line into a new chat in the Claude app, with Opus 5.5 picked
+# (Pro or higher; on the Free plan, Sonnet 5.5 can try this first half with the same text).
+# Artifacts need Settings, then Capabilities, then Create and edit files switched on.
+# To keep a copy: paste into Notepad and save it with the box called Save as type set to All files.
+# On a Mac: open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+# Written from Anthropic's help pages and prompting guides and HyperFrames' HTML-to-video docs, checked 2026-11-26.
+# Not run for the video. Made-up details only.
+# ------------------------------------------------------------
+Make a 6-second animated title as an artifact, for the opening of a made-up video channel called Test Studio. It will play at the start of YouTube videos, often on phones, so it must be clear at a glance.
+
+Build it as one self-contained HTML file with CSS and inline SVG only: no JavaScript, and nothing loaded from other websites (no outside scripts, fonts or images). Put everything on a fixed 1920 by 1080 stage, scaled to fit the artifact window.
+
+The scenes, one idea at a time:
+1. 0 to 2 seconds: the words "Test Studio" draw in, letter by letter, big and centred.
+2. 2 to 3.5 seconds: a thin line sweeps in under the title, left to right.
+3. 3.5 to 5 seconds: the tagline "Small ideas, made with code" fades up under the line.
+4. 5 to 6 seconds: everything holds still.
+
+Animate only with CSS keyframes. Give every animation a set number of plays (no infinite loops) and animation-fill-mode: both, so each move ends and holds. No timers and no random numbers.
+
+Make the very first frame show the title area already in place (a faint outline of the words), not an empty background.
+
+For the look: one strong background colour, one accent colour and a clean, bold system font. Avoid neon glows, lens flares, spinning shapes and a purple-to-blue gradient background.

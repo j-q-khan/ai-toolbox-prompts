@@ -1,0 +1,10 @@
+# Check title.mp4 before you post it (our own checklist, built on HyperFrames' HTML-to-MP4 docs, checked 2026-11-26).
+[ ] It plays in your video player and lasts 6 seconds.
+[ ] Frame 0 shows the title area, not only the background.
+[ ] Nothing is cut off at the edges of the 1920 by 1080 stage.
+[ ] Every move ends and holds; nothing loops forever.
+[ ] No timers, random numbers or requestAnimationFrame loops in the code.
+[ ] Nothing in the file was loaded from the internet.
+[ ] No sign-in, sharing or cloud render was used, and telemetry was off.
+# A bad frame? Tell Claude Code the time and what you see, then ask it to fix only that and render again:
+At [the time, e.g. 2 seconds], [what you see, e.g. the line is cut off at the right]. Fix only that, keep everything else the same, and render again.

@@ -1,0 +1,11 @@
+# Paste into the same chat as the artifact, after the first version plays.
+# Written from MDN's animation-timing-function page and Anthropic's prompting guides, checked 2026-11-26. Not run for the video.
+Keep the words, colours and timing of the scenes the same, and fix the motion:
+- Stagger the moves so no two things start at the same moment (about 0.2 seconds apart).
+- Use ease-out for everything that arrives on screen. Nothing linear.
+- One change on screen at a time.
+- Keep CSS keyframes only, a set number of plays, and animation-fill-mode: both.
+Then tell me in two lines which easing and timings you used.
+
+# If one move still feels off, fill in the three parts in square brackets and send this instead:
+At [the time, e.g. 2 seconds], the [part, e.g. line] [what's wrong, e.g. arrives too late]. Change only that and keep everything else the same.

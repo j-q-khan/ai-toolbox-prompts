@@ -1,0 +1,9 @@
+# To save the animation as title.html for Claude Code (steps written for this video, not from Anthropic's help pages).
+# 1. In the same chat as the artifact, send this:
+Show me the full code of this artifact in the chat, as one HTML file, with nothing left out.
+# 2. Copy all of the code Claude shows. It should end with the closing html tag; if it stops short, ask Claude to continue.
+# 3. Windows: open Notepad, paste, choose File, then Save as. Set the box called Save as type to All files,
+#    name it title.html, and save it in your empty test folder.
+#    Mac: open TextEdit, choose Format, then Make Plain Text, paste, then save it as title.html in your test folder.
+#    If TextEdit asks which ending to use, choose Use .html.
+# 4. Double-click the file to check it plays in your web browser before you open Claude Code.
