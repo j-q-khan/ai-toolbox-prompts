@@ -1,0 +1,10 @@
+# Paste into the same chat as the artifact, and fill in the three parts in square brackets.
+# Still broken after two tries? Click the model name next to the send button, set Effort to High, and send it again.
+# If the artifact shows an error, look for the "Try fixing with Claude" button near the error message first.
+Something's wrong: when I [what you did], I expected [what should happen], but [what happened instead]. Fix only that, keep everything else the same, and tell me in one line what you changed.
+
+# Example, made up:
+Something's wrong: when I tap the hours button on my phone, I expected it to jump to the opening hours, but nothing happens. Fix only that, keep everything else the same, and tell me in one line what you changed.
+
+# For the look, in rounds (from Anthropic's Opus 5.5 prompting guide): ask which styles it used, then add the ones you don't like to the avoid list:
+Which fonts, colours and layout patterns did you use? Then rebuild it without [the ones you don't like], and keep the sections and wording the same.

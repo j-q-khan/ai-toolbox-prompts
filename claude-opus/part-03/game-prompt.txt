@@ -1,0 +1,17 @@
+# Paste everything below the dashed line into the same chat, after the website (or into a new chat).
+# Opus 5.5 on Pro or higher; on the Free plan, Sonnet 5.5 with the same text.
+# When the game appears, click once inside it before you press a key, so the keys go to the game.
+# Written from Anthropic's prompting guides, checked 2026-11-26. Not run for the video.
+# ------------------------------------------------------------
+Now build a small browser game as a new artifact, called Bakery Catch. Put it in one self-contained HTML file: the CSS and JavaScript inside it, nothing loaded from other websites (no outside scripts, fonts, images or sounds), and draw everything with shapes on a canvas.
+
+How it plays:
+1. A basket moves left and right along the bottom: arrow keys or A and D on a keyboard, or dragging on a phone screen. The arrow keys shouldn't scroll the page.
+2. Loaves and buns fall from the top. Catching one scores a point, and letting a good one fall costs nothing. Burnt ones are dark brown: catching one costs a chance.
+3. You start with three chances. Things fall a little faster every ten points.
+4. Show the score and the chances left at the top, a start screen with the controls, and a game-over screen with the score and a Play again button.
+5. Pause with the P key or a pause button.
+
+Make it feel good to play: smooth movement, a small bounce when you catch something, and a clear flash when you lose a chance.
+
+Keep it to one screen, and keep the code tidy, with comments, so I can ask for changes later. Don't save scores anywhere.

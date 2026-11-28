@@ -1,0 +1,22 @@
+# Paste everything below the dashed line into a new chat in the Claude app, with Opus 5.5 picked
+# (Pro or higher; on the Free plan, pick Sonnet 5.5 and paste the same text).
+# Artifacts need Settings, then Capabilities, then Create and edit files switched on.
+# To keep a copy: paste into Notepad and save it with the box called Save as type set to All files.
+# On a Mac: open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+# Written from Anthropic's prompting guides, checked 2026-11-26. Not run for the video. Made-up details only.
+# ------------------------------------------------------------
+Build a one-page website for a made-up neighbourhood bakery called Test Bakery, as an artifact. It's for people on their phones deciding whether to visit, so the opening hours and the address matter most.
+
+Put everything in one self-contained HTML file: the CSS and any JavaScript inside it, nothing loaded from other websites (no outside scripts, fonts or images), and draw any pictures with CSS or inline SVG.
+
+Sections, in this order:
+1. A top banner with the bakery's name, a one-line welcome and a button that jumps to the opening hours.
+2. Three of today's bakes, each with a name, a one-line description and a made-up price.
+3. Opening hours for each day of the week, with today's day picked out.
+4. The address (123 Example Street) and a contact email (hello@example.com).
+
+Make it work well on a phone screen and on a laptop, with text large enough to scan at a glance.
+
+For the look: warm and handmade, with one strong main colour and one contrasting accent. Don't use a cream or off-white background, italic accent words in headlines, numbered section labels like 01 and 02, or pill-shaped buttons.
+
+Use only made-up details, and no forms that send data anywhere.
