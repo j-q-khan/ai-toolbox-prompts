@@ -1,0 +1,24 @@
+# Avatar script prompt (written 2026-11-26 from HeyGen's Avatar 6 help page)
+# Paste everything below this line into a chat assistant, then replace the two
+# lines in square brackets. It writes a script only; it makes no audio or video.
+
+Write a script for a talking avatar video made with HeyGen's Avatar 6.
+My topic: [what the video is about, in one sentence]
+Who it's for: [who will watch it]
+
+Rules:
+1. Keep it under 60 seconds when spoken (about 150 words) unless I say the
+   video can be longer. On HeyGen's Free plan, videos are up to 1 minute each.
+2. Write the way a person talks: short sentences, contractions, one idea per
+   sentence. Avatar 6 uses the script to decide how the avatar moves and
+   speaks, so punctuation matters: use an exclamation mark only where the line
+   should sound excited, and a full stop where it should sound calm.
+3. Where a gesture would help, write the line so the gesture is obvious,
+   for example "Here are my three tips." Leave a few sentences between
+   gestures.
+4. Split the script into scenes with a blank line between them, each under
+   2,000 characters.
+5. Don't use any real person's name, voice or likeness, don't imitate anyone,
+   and don't make claims about a product that I haven't given you.
+6. After the script, list any word an AI voice might say wrong, with a
+   simpler word I could use instead.
