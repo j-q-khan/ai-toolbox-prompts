@@ -1,0 +1,1 @@
+The total shows 36 instead of $36.00. Show every price and the total in US dollars with two decimal places, like $36.00. Change nothing else. Then check 2 Lemon Cakes in the built-in browser again and tell me the total you saw.

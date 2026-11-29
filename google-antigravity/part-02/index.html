@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test Bakery: order a cake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- A made-up bakery for practice. No real names, no payments, nothing sent anywhere. -->
+  <main class="card">
+    <h1>Test Bakery</h1>
+    <p class="note">Pick a cake and how many. This is a practice page: nothing is ordered or paid for.</p>
+
+    <label for="cake">Cake</label>
+    <select id="cake">
+      <option value="18">Lemon Cake ($18.00)</option>
+      <option value="22">Chocolate Cake ($22.00)</option>
+      <option value="20">Carrot Cake ($20.00)</option>
+    </select>
+
+    <label for="qty">How many (1 to 10)</label>
+    <input id="qty" type="number" min="1" max="10" value="1">
+
+    <p class="total">Total: <output id="total">$18.00</output></p>
+  </main>
+
+  <script>
+    // Works out the total in the browser. Prices are in US dollars, shown with two decimal places.
+    const cake = document.getElementById('cake');
+    const qty = document.getElementById('qty');
+    const total = document.getElementById('total');
+
+    function update() {
+      let n = Math.round(Number(qty.value));
+      if (!Number.isFinite(n) || n < 1) n = 1;
+      if (n > 10) n = 10;
+      total.textContent = '$' + (Number(cake.value) * n).toFixed(2);
+    }
+
+    cake.addEventListener('change', update);
+    qty.addEventListener('input', update);
+    update();
+  </script>
+</body>
+</html>
