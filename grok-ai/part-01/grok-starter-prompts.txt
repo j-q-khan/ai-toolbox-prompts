@@ -1,0 +1,21 @@
+# Grok starter prompts (written from xAI's docs, checked 2026-11-28; invented examples only)
+# Paste one prompt at a time into the box on grok.com or in the Grok app, then press Enter.
+# The lines starting with # are notes for you: don't paste them.
+# To keep a copy: paste this into Notepad and save it with the box called Save as type set to All files.
+# On a Mac: open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+
+# 1. Your first question: say what you want, who it's for and how long.
+Make a packing list for a rainy weekend trip with a five-year-old. Keep it to ten items.
+
+# Follow-ups, sent in the same chat:
+Make it shorter.
+Add snacks.
+
+# 2. After uploading a file with the plus icon next to the message box (use a made-up file, like Test Bakery menu.pdf):
+Summarize this menu and list every price.
+
+# 3. A real-time question (Grok's app listing: "Real-Time Information from X"). Check anything that matters yourself.
+What are people saying about low-care houseplants for beginners this week?
+
+# 4. For a PDF over 100 pages, xAI's FAQ says to reference specific pages by their actual page numbers:
+Sum up pages 12 to 15.
