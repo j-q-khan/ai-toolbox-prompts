@@ -1,0 +1,1 @@
+/compact Keep the goal, the files we changed and what's left to do, then carry on with the next step.
