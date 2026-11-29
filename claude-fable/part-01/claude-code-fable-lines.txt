@@ -1,0 +1,17 @@
+# Claude Code lines for Fable 5.2, from Anthropic's Claude Code docs (model-config), checked 2026-11-28.
+# Written from the docs, not run for this video. Read every line before you use it.
+# Fable is not on the Free plan. On Pro and standard seats it bills usage credits.
+# Not installed yet? See the Claude Code for Beginners playlist linked in the description.
+# Windows: PowerShell. Mac: Terminal. The lines starting with # are notes for you: don't type them.
+
+# 1. Fable 5.2 needs Claude Code v2.1.321 or later. Type this in the terminal (not inside Claude Code) to update:
+claude update
+
+# 2. Start Claude Code on Fable (the docs' own example):
+claude --model fable
+
+# 3. Already inside Claude Code? Switch to Fable now, typed where you'd type a message:
+/model fable
+
+# 4. Or open the model picker. If it shows "Requires usage credits" next to Fable, Fable bills your credits:
+/model
