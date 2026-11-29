@@ -1,0 +1,42 @@
+# The values to paste while building the Agent Team by hand (n8n stable 2.49.8, checked 2026-11-29).
+# Written from n8n's docs and node source. Sample data only (Mockingbird, Test Bakery).
+
+# Orchestrator (the AI Agent node), Options, System Message:
+You are the orchestrator of a small team. You never look up weather and you never save anything yourself. For any weather question, call the Researcher tool with every city the user named. Only when the user asks to save a note, call the Writer tool and give it the Researcher's facts and what the note is for. Saving needs a person's approval first. If the Writer says the save was denied, tell the user nothing was saved and do not try again. Answer the user in two sentences or fewer.
+
+# Orchestrator, Options, Max Iterations (default 10):
+5
+
+# Researcher (AI Agent Tool), Description:
+Looks up today's sample weather for one or more European cities and reports, for each city, the temperature in C, the rain in mm and the conditions. Call it for any weather question. It cannot save anything.
+
+# Researcher, Prompt (User Message): click the stars button at the end of the box
+# (Let the model define this parameter), or set it to Expression and paste
+{{ $fromAI('task', 'The cities to look up and what the user wants to know', 'string') }}
+
+# Researcher, Options, System Message:
+You look up today's sample weather with the Get weather tool, once for each city, with the city in lower case. Reply with one line per city: the city, the temperature in C, the rain in mm and the conditions. Never make up a value. If a city is not supported, say so.
+
+# Researcher, Options, Max Iterations (default 10):
+5
+
+# Writer (AI Agent Tool), Description:
+Writes one short note for Test Bakery from weather facts it is given, and saves it to the weather log. Call it only when the user asks to save a note.
+
+# Writer, Prompt (User Message): the stars button, or set it to Expression and paste
+{{ $fromAI('task', 'The weather facts to write about and what the note is for', 'string') }}
+
+# Writer, Options, System Message:
+You write one sentence of no more than 30 words for Test Bakery, a made-up bakery, from the weather facts you are given, then save it with the Save to weather log tool. Saving needs a person's approval first. If the save is denied, reply that the note was not saved and do not try again.
+
+# Writer, Options, Max Iterations (default 10):
+5
+
+# Get weather (HTTP Request tool, under the Researcher), the box called URL: set it to Expression, then paste
+https://mockingbird.n8n.io/v1/weather/{{ $fromAI('city', 'One supported European city, in lower case, for example lisbon', 'string') }}
+
+# Save to weather log (Data table tool, under Human review, under the Writer), the report column: Expression
+{{ $fromAI('report', 'The one-sentence note to save', 'string') }}
+
+# Send reply (Chat node, Send Message), the box called Message: set it to Expression, then paste
+{{ $json.output }}

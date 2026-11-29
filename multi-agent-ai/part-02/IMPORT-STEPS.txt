@@ -1,0 +1,46 @@
+# Import the Agent Team into your own test n8n (stable 2.49.8 when checked, 2026-11-29).
+# Written from n8n's and Anthropic's docs. Sample data only. Not imported or run for the video.
+
+# 1. Make a throwaway Anthropic key (Claude Console, platform.claude.com)
+#    Settings, API keys, Create key: name it n8n test, leave Linked account on yourself,
+#    pick a short expiration, and choose one workspace for it.
+#    Settings, Spend limits: set a low Monthly spend limit for your organization.
+#    The key is shown only once. Paste it only into n8n's credential store (step 4).
+#    If the key ever leaks: Disable it (reversible) or Delete it on the API keys page.
+#    A team of agents uses far more tokens than one chat: keep the spend limit low.
+
+# 2. Check the table the Writer saves to
+#    In n8n: Personal, then the Data tables tab: a table named weather log with a column report.
+#    No table yet? Create it: name weather log, then Add Column: report
+
+# 3. Import the workflow
+#    Download agent-team-workflow.json from this GitHub folder.
+#    Or copy its text into Notepad and save it as agent-team-workflow.json,
+#    with the box called Save as type set to All files.
+#    Mac: in TextEdit, choose Format, Make Plain Text first, then save with the .json name.
+#    In n8n: Personal, Create workflow, then the workflow menu (the three dots in the canvas header),
+#    then Import from File, and choose agent-team-workflow.json
+#    You'll see eleven nodes on the canvas: Orchestrator, its helpers Researcher and Writer,
+#    their three Anthropic Chat Model nodes, and Get weather, Human review and Save to weather log.
+
+# 4. Add your key to all three models
+#    Open Anthropic Chat Model, Anthropic Chat Model (Researcher) and Anthropic Chat Model (Writer).
+#    In each one's credential box, choose your Anthropic credential, or Create new credential
+#    the first time, paste the key into API Key and save. Pick another model from the list if you want.
+
+# 5. Test it in the editor
+#    Click Open chat under the canvas and type, for example:
+#    Which is drier today for Test Bakery's market stall, Lisbon or Porto? Save a note about it.
+#    In the logs, the Orchestrator should call Researcher (which calls Get weather), then Writer.
+#    The chat pauses on the review message: Approve saves the note, Deny cancels it.
+#    Check Personal, Data tables, weather log for the new entry.
+#    Leave Make Chat Publicly Available off in the Chat Trigger.
+#    If a run stops on Max iterations, raise that agent's Max Iterations a little (the default is 10).
+#    If the Orchestrator answers without calling a helper, make each Description more specific.
+
+# 6. When you're done
+#    Delete the key in the Claude Console (Settings, API keys).
+#    Delete this workflow in n8n if you don't need it.
+
+# Keys never go in a node, a prompt or this file. Every message and tool result goes to Anthropic
+# to be answered: keep work data out unless your employer allows it.
