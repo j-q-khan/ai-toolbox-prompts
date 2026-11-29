@@ -1,0 +1,17 @@
+Google Antigravity App: a starter list of permission rules (built on the examples in Google's permissions docs, checked 2026-11-28)
+Add each rule line under the list named above it, in Settings > General > Global Permissions.
+These rules sit on top of your permission preset and always win. When two clash: Deny > Ask > Allow.
+Personal accounts use command(...) rules; unsandboxed(...) rules are for business and enterprise accounts only.
+A command rule matches the start of a command, word by word. Commands with tricks such as $(...) or backticks must match the whole line, or they ask.
+
+Deny
+command(rm -rf)
+command(sudo)
+write_file(.git/)
+
+Ask
+command(git push)
+
+Allow
+command(git status)
+command(git diff)

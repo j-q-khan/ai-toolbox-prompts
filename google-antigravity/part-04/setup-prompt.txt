@@ -1,0 +1,30 @@
+In this project folder, create exactly two files with exactly the text shown between the START and END lines (not including those lines), and change nothing else. Each file must begin with the three dashes on its very first line. When you're done, list both paths.
+
+File 1: .agents/rules/test-bakery-prices.md
+START
+---
+trigger: model_decision
+description: "Apply whenever prices are written or changed on the Test Bakery pages."
+---
+# Test Bakery prices
+
+- Show every price with a dollar sign and two decimal places, like $18.00.
+- Use only the made-up prices already on the page; never invent new ones.
+END
+
+File 2: .agents/skills/check-menu/SKILL.md
+START
+---
+name: check-menu
+description: Checks the Test Bakery menu page for price format, dummy contact details and outside links. Use before sharing the Test Bakery page.
+---
+# Check the Test Bakery menu
+
+Report what you find. Don't change any file unless I ask.
+
+1. Open the menu page in this project folder (index.html, if there is one).
+2. Check that every price has a dollar sign and two decimal places.
+3. Check that the only contact details are Test Bakery, 12 Example Street and test@example.com.
+4. List any link, script or font that loads from outside this folder.
+5. Reply with pass or fail for each check, and the line where you found each problem.
+END
