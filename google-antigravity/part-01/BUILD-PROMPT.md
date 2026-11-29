@@ -1,0 +1,25 @@
+Paste this into Claude Code in an empty folder on your computer. It builds one local web page, a printable Google Antigravity setup checklist for beginners, from the dated facts below, with a link to every source. It uses only the facts written below, downloads nothing, signs in nowhere and runs no third-party code. Written from antigravity.google, checked 2026-11-28. Nothing here was run for the video.
+
+Goal: build a single file called antigravity-setup-sheet.html: a one-page, printable checklist that walks a beginner from downloading the Google Antigravity App to the agent's first small task in a practice folder, plus the permission setting to check.
+Steps, in order:
+1. Create antigravity-setup-sheet.html in this folder, plain HTML and CSS only, no JavaScript, no external scripts, fonts or images, and nothing fetched from the internet. Make it fit on one printed A4 or Letter page, with a print style that hides nothing important.
+2. At the top, a title "Google Antigravity setup checklist" and a line "Facts checked 2026-11-28 on antigravity.google. The App changes often: open each source link before you rely on a line."
+3. Add a checklist with a printed tick box before each item, in this order:
+   - Download the Antigravity App from https://antigravity.google/download (version 2.36.0 when checked). Mac: macOS 13 (Ventura) or later, "Download for Apple Silicon" or "Download for Intel" (Apple menu, then About This Mac: a line called Chip means Apple Silicon, Processor means Intel). Windows: Windows 10 (64-bit) or Windows 11, "Download for x64" or "Download for ARM64" (right-click Start, then Settings, then System, then About: match the line called System type under Device specifications). Linux steps: https://antigravity.google/docs/getting-started
+   - Install it. Google's page says: on a Mac, "Open the downloaded Antigravity.dmg disk image and drag Antigravity into your Applications folder."; on Windows, "Run the downloaded .exe installer and follow the guided setup wizard."
+   - Open Antigravity and click Sign in. Use a personal Google Account; Google's install guide says "Google Workspace plans don't include Antigravity plans."
+   - On "What best describes your work?", click Skip for the Software Engineering setup (switch later in Settings, then General, then Interface Layout).
+   - Confirm the Terms and Data Use notice. Optional: Settings, then Account, then Enable Telemetry, which Google describes as "sharing interaction logs to improve models".
+   - Make a new, empty folder called antigravity-practice, because the agent can change files in the folders you add.
+   - Click the New Project icon (the folder with a plus sign in the left sidebar), then Add Folder, pick antigravity-practice, then Create.
+   - Type this first prompt in the message box and press Enter: "Create a file called menu.txt for a made-up bakery called Test Bakery. List three items with prices in US dollars, one item per line. Don't change anything else in this folder."
+   - When asked for a mode, pick Local mode ("Best for quick, interactive edits in your current working folder.").
+   - If a plan card appears, look at it and click Proceed.
+   - Check it worked: menu.txt is in the antigravity-practice folder, with three items and prices.
+   - Check the permissions picker in the message box says Default ("Ask before sensitive operations."), or Request Review if the computer can't run Google's terminal sandbox (on Windows it needs Windows 11 24H2 or later). Keep Default, or choose Request Review to approve every terminal command. Don't use Turbo while learning.
+4. Below the checklist, a small box titled "What Default means (Google's permissions page, 2026-11-28)": "Terminal commands run inside the isolated Terminal sandbox with access restricted to your workspace and temp directories and no network access. When a command needs network connectivity or host resources, the agent requests to run it outside the sandbox." Then the line "Change it for every project: Settings, then General, then Global Permissions, then Permission Preset."
+5. Add a "Shortcuts" line: file search Cmd + P on a Mac, Ctrl + P on Windows or Linux; conversation picker Cmd + K, or Ctrl + K.
+6. At the bottom, a "Sources" list with these links: https://antigravity.google/download, https://antigravity.google/docs/getting-started, https://antigravity.google/docs/install, https://antigravity.google/docs/projects, https://antigravity.google/docs/permissions, https://antigravity.google/docs/settings
+7. Open nothing automatically. When you're done, tell me the file's full path, how to open it by double-clicking it, and how to print it from the browser.
+Safety: use only the facts above; don't invent versions, plans, limits or features. Don't download, install or run anything, and don't fetch any web page. Don't add any names, email addresses or account details; if you need an example, use Test Bakery.
+Output: the path of antigravity-setup-sheet.html and a two-line summary of what's in it.
