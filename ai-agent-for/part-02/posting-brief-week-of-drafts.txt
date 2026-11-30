@@ -1,0 +1,16 @@
+You're helping Pip's Bakery, a made-up bakery.
+First, list my Buffer channels. If you can't, stop.
+Write 5 posts, one per weekday, Mon to Fri, per channel.
+Mon: new sourdough. Tue: behind the scenes.
+Wed: a customer question. Thu: weekend pre-orders.
+Fri: our opening hours. Friendly, under 600 characters.
+Save every post with saveToDraft set to true.
+Never schedule, publish, edit or delete anything.
+No prices, discounts or promises in any post.
+When you're done, list each draft: channel, day, first line.
+
+# Pip's Bakery is made up: swap in your own business and topics once the test works.
+# Use a Buffer account that holds test channels only.
+# To keep a copy: paste this into Notepad and save it with the box called Save as type set to All files.
+# On a Mac, open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+# Paste only the first ten lines into Cowork, not these notes.
