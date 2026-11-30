@@ -1,0 +1,13 @@
+# Grok vs ChatGPT plans and prices in US dollars a month - was ... when checked 2026-11-29 - prices change so check the source pages before you pay
+# Open it in any spreadsheet app; the lines starting with # are notes.
+# The "also sold in the app" rows are App Store in-app prices; the listing shows no billing period for them.
+step,grok_plan,grok_price_usd_month,grok_source,chatgpt_plan,chatgpt_price_usd_month,chatgpt_source
+free,X Subscription Free (usage: Limited),0,docs.x.ai/x-subscription/pricing,Free,0,learn.chatgpt.com/docs/pricing
+first paid,X Subscription Plus (usage: Base),8,docs.x.ai/x-subscription/pricing,Go,8,learn.chatgpt.com/docs/pricing
+middle,X Subscription Premium (usage: 4x),30,docs.x.ai/x-subscription/pricing,Plus,20,learn.chatgpt.com/docs/pricing
+top,X Subscription Super (usage: 15x),100,docs.x.ai/x-subscription/pricing,Pro 100,100,help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers
+top,X Subscription Ultra (usage: 50x),200,docs.x.ai/x-subscription/pricing,Pro 200,200,help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers
+top,,,,Pro 500,500,help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers
+also sold in the app,SuperGrok Lite,10,apps.apple.com/us/app/grok/id6670324846,,,
+also sold in the app,SuperGrok,30,apps.apple.com/us/app/grok/id6670324846,,,
+also sold in the app,SuperGrok Heavy,300,apps.apple.com/us/app/grok/id6670324846,,,

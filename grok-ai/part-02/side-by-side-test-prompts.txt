@@ -1,0 +1,15 @@
+# Try the same prompt in Grok and in ChatGPT, then compare (written 2026-11-29; invented examples only)
+# Paste one prompt at a time into the box on grok.com or chatgpt.com, then press Enter.
+# The lines starting with # are notes for you: don't paste them.
+# Check anything that matters against the original source before you act on it.
+
+# 1. A question about what people are saying this week (Grok's listing: "direct access to X and the web").
+#    In ChatGPT, OpenAI's help page says: click + in the message box, pick Web search, then send.
+What are people saying about rainy-day board games for families this week?
+
+# 2. A short video idea for Grok Imagine (images from text, short videos with sound, photos into videos).
+#    Every generated image and video carries a Grok watermark; xAI says there is no setting to remove it.
+A paper boat drifting down a rainy street, with the sound of rain.
+
+# 3. The same everyday question in both, to see whose answer suits you.
+Make a packing list for a rainy weekend trip. Keep it to ten items.
