@@ -1,0 +1,16 @@
+# The four prompts from this video. Paste one at a time into the ChatGPT sidebar in Excel.
+# Use them on test-bakery-orders.csv, or on a copy of your own file (File, then Save As, with a new name).
+# The lines starting with # are notes for you: don't paste them.
+# Check every changed cell before you share or rely on the result.
+
+# Prompt 1. Clean up the sheet (OpenAI's own example prompt)
+Clean up this sheet: standardize formatting, fix inconsistent labels, and remove duplicates.
+
+# Prompt 2. Add a formula, and have it explained
+Add a Total column: quantity times price. Explain the formula in one sentence.
+
+# Prompt 3. Make a chart
+Make a column chart of total sales by product.
+
+# Prompt 4. Before any big edit, ask for a plan first
+Before editing, tell me exactly which tabs and cells you'll change.

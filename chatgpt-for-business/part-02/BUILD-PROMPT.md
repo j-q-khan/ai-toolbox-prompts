@@ -1,0 +1,16 @@
+Paste this into a new Claude Code session in an empty folder. It builds a printable install-and-fix checklist for the ChatGPT add-in in Excel, PowerPoint and Word, plus the made-up practice sheet, with made-up details only, and reaches nothing on the internet. Written from OpenAI's and Microsoft's help pages, checked 2026-11-29. Nothing here was run for the video.
+
+Goal: build two files in this folder: a one-page printable checklist for installing and fixing the ChatGPT add-in, and a small made-up practice sheet, using only the facts below.
+Steps, in order:
+1. Make addin-checklist.html, one page with no outside scripts, fonts or images, and a tick box beside every step. At the top, the line "Checked against OpenAI's and Microsoft's help pages on November 29, 2026. Menus change: check the help pages if a step looks different."
+2. Section "Install": open Microsoft Excel (desktop or web); Home, then Add-ins; search for ChatGPT; select Add; select Continue if it shows privacy information.
+3. Section "Check the publisher before you open it or sign in": Home, then Add-ins, then More Add-ins; the My Add-ins tab; right-click the add-in; Add-in details; check that the publisher is OpenAI. If it names anyone else, remove it: My Add-ins, right-click, Remove. If it says OpenAI, open ChatGPT from the ribbon.
+4. Section "Sign in": sign in with the ChatGPT account that has your supported plan; if you use your organization's workspace, select that workspace. Plans listed by OpenAI: Free, Go, Plus, Pro, Business, Enterprise, Edu and K-12, and "Free and Go include limited usage access."
+5. Section "Before it changes anything": duplicate the file first (File, then Save As, with a new name) and work in the copy; ask for a plan first before big edits; review formulas, calculations, citations and changed cells before sharing.
+6. Section "Fix": wrong add-in (publisher isn't OpenAI): remove it and add OpenAI's. Wrong workspace: log out in the add-in's settings menu, sign back in with your work account, select your company's workspace. Not in your add-ins: select Refresh, then ask whoever manages Microsoft 365 at work, because organizations can restrict add-ins.
+7. Section "PowerPoint and Word": the same Microsoft add-in; in PowerPoint, Home, then Add-ins, search for ChatGPT, open it from the ribbon, click + for Skills or type @ to use one; in Word, open ChatGPT from the ribbon and sign in. Save a copy first in both.
+8. Section "Where the data goes": Microsoft may be able to see your workbook, attachments and prompts under Microsoft's add-in Marketplace terms; some of your data logs may be stored with OpenAI for 30 days for safety and integrity purposes; spreadsheet chats are kept apart from your main ChatGPT history.
+9. Make test-bakery-orders.csv with these columns: Date, Product, Qty, Price, and seven made-up orders for a pretend shop called Test Bakery, with one product spelled three ways (Croissant, croissant, CROISSANT) and one order repeated, so the clean-up prompt has something to fix.
+10. Add print styles so the checklist fits on one A4 or US Letter page, then open it in my browser.
+Safety: made-up data only. Don't install, sign in, buy, fetch any page or ask for any real company, customer or account details. Don't name any other add-in.
+Output: the two file names, and one line on how to print the checklist.
