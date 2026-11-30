@@ -1,0 +1,43 @@
+# Setup for agent.py (anthropic 2.14.0, Python 3.10 or later), checked 2026-11-29.
+# The venv and key lines are from Anthropic's docs (Agent SDK quickstart); the install line
+# is from Anthropic's Python SDK docs, pinned to the version that was newest when checked.
+
+# 1. A new, empty scratch folder (not your home folder, not real work)
+mkdir agent-from-scratch
+cd agent-from-scratch
+
+# 2. A virtual environment, switched on
+# Windows (PowerShell):
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+# If PowerShell blocks Activate.ps1, run this first:
+#   Set-ExecutionPolicy -Scope Process RemoteSigned
+# Mac (Terminal):
+python3 -m venv .venv
+source .venv/bin/activate
+
+# 3. Anthropic's Python SDK, one exact version
+pip install anthropic==2.14.0
+
+# 4. A throwaway API key, for this terminal window only
+#    Make it at platform.claude.com, and set a low monthly spend limit at
+#    platform.claude.com/settings/spend-limits
+#    (the terminal keeps this line in its history too: one more reason to delete the key after)
+# Windows (PowerShell):
+$env:ANTHROPIC_API_KEY = "your-throwaway-key"
+# Mac (Terminal):
+export ANTHROPIC_API_KEY=your-throwaway-key
+
+# 5. Save agent.py from our GitHub folder in this folder, then check it
+#    without calling the model (costs nothing)
+python -m py_compile agent.py
+
+# 6. Run the agent (this calls the model and costs a little money)
+python agent.py
+
+# 7. When you've finished: switch the key off (or close the window),
+#    then delete the key on platform.claude.com
+# Windows (PowerShell):
+Remove-Item Env:ANTHROPIC_API_KEY
+# Mac (Terminal):
+unset ANTHROPIC_API_KEY

@@ -1,0 +1,22 @@
+Example output (not run; the model's wording and the number of turns will differ)
+
+Plan:
+1. Look up the price of rye, spelt and white flour.
+2. Compare the three prices.
+3. Name the cheapest.
+Turn 1: get_flour_price {"flour": "rye"}
+Turn 1: get_flour_price {"flour": "spelt"}
+Turn 1: get_flour_price {"flour": "white"}
+White flour is cheapest at 2.80 dollars a kilo, against 4.20 for rye and 5.10 for spelt.
+Plan:
+1. Check my notes for the flour I picked.
+2. Look up its price.
+3. Multiply it by 10.
+Turn 1: get_flour_price {"flour": "white"}
+10 kilos of white flour would cost 28.00 dollars.
+
+With MAX_TURNS = 1 (the cap test), the first task ends like this instead:
+Turn 1: get_flour_price {"flour": "rye"}
+Turn 1: get_flour_price {"flour": "spelt"}
+Turn 1: get_flour_price {"flour": "white"}
+Stopped at the turn cap of 1.
