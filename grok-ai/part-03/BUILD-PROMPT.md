@@ -1,0 +1,14 @@
+Paste this into Claude Code in an empty folder. It makes a one-page Grok Imagine prompt maker as a single HTML file, for made-up subjects only, with the fix list under it. Written from xAI's own pages, checked 2026-11-30. Nothing here was run for the video.
+
+Goal: make one file, imagine-prompt-maker.html, that builds a Grok Imagine prompt from four boxes and shows a short fix list, with no outside scripts, fonts or images, and nothing sent anywhere.
+Steps, in order:
+1. Create imagine-prompt-maker.html with plain HTML, inline CSS and a small inline script, readable on a phone, black text on white.
+2. Title it "Grok Imagine prompt maker (made-up subjects only)".
+3. Four labelled text boxes, in this order: "1. Who or what it's about, what it's doing, where", "2. The look and the light", "3. The camera", "4. Length and sound". Under each, one grey example: "a small red fox sitting in a folded paper boat, drifting down a calm stream in a storybook forest" / "soft watercolor look, warm sun from the left" / "the camera following alongside" / "gentle water sounds, six seconds".
+4. A checkbox, unticked by default: "This is a made-up character or a thing I own, not a real person." The "Make my prompt" button stays disabled until it is ticked.
+5. When the button is pressed, join the four boxes into one sentence, separated by commas, ending with a full stop, and show it in a plain monospace box with a "Copy" button. Skip any empty box.
+6. Under it, a heading "If it goes wrong" and these five lines exactly: "Limit reached: not a hard stop. Paid features pause until your weekly reset; check the reset time under Settings, then Usage. Or upgrade, turn on Auto Top Up, or buy Extra Usage Credits (from $5, on the web only, when checked 2026-11-30)." / "Asked for 720p, got 480p: 720p videos fall back to 480p once you hit the 720p cap for your tier." / "Blocked by moderation: change the prompt or the picture, keep to made-up characters and things you own, and check xAI's Acceptable Use Policy." / "Generation failed: try again later; if it keeps happening, use Report an issue in the app." / "To fix one detail: save the prompt, change only the detail that failed, and leave the rest alone."
+7. A line under the fix list: "Every Grok image and video carries a watermark. xAI says there is no setting to remove it."
+8. Footer: "Written from xAI's pages (docs.x.ai), checked 2026-11-30. Clip lengths of 1 to 15 seconds are the API's limits; the app's own limits aren't published. Not affiliated with xAI."
+Safety: use only the facts above. Don't add prices, plans, model names, lengths or features that aren't listed here, don't add any real person's name as an example, and don't fetch anything from the internet.
+Output: the one HTML file, then a two-line note telling me to open it in a browser.

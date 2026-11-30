@@ -1,0 +1,27 @@
+# Grok Imagine fix list (written 2026-11-30 from xAI's help page and developer docs)
+# The app's own on-screen messages aren't published on any xAI page we could open,
+# so these are the words people search for, matched to what xAI's pages say.
+
+LIMIT REACHED
+- Grok's help page: "Hitting the weekly usage limit is not a hard stop."
+- Paid features pause until your weekly limit resets. The free limits on Chat and Voice still apply.
+- Check your reset date and time: Settings, then Usage (web or app).
+- Or: upgrade, turn on Auto Top Up, or buy Extra Usage Credits (from $5, web only, when checked 2026-11-30).
+- Video uses far more of the weekly pool than chat: make pictures first, then turn the best one into a clip.
+
+ASKED FOR 720p, GOT 480p
+- Grok's help page: "720p videos automatically fall back to 480p once you hit the 720p cap for your tier."
+
+MODERATED (blocked)
+- xAI's developer docs (written for API requests) list "content blocked by moderation" as one reason a video fails.
+- Their advice: "Fix the request parameters or input media, then submit a new request."
+- Change the prompt or the picture. Keep to made-up characters and things you own.
+- xAI's rules: https://x.ai/legal/acceptable-use-policy
+
+GENERATION FAILED
+- xAI's developer docs (written for API requests): "temporarily overloaded" (retry later) or "an internal failure" (retry).
+- Still failing? Grok's help page: "Use the Report an issue feature in the product."
+
+THE WATERMARK
+- Grok's help page: "There is no setting to remove the watermark."
+- Removing, altering or obscuring it is prohibited under xAI's Acceptable Use Policy.
