@@ -1,0 +1,33 @@
+# Paste each prompt on its own into Claude Code, started in a new, empty folder for your parts.
+# The lines starting with # are notes for you: don't paste them.
+# Written from CadQuery's docs, checked 2026-11-29. Not run for the video.
+# To keep a copy: paste this into Notepad and save it with the box called Save as type set to All files.
+# On a Mac: open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+
+# 1. Setup (Python 3.14 installed from python.org first):
+Set up CadQuery in this folder. Use Python 3.14 (any version from 3.11 to 3.14 works, but not 3.15):
+on Windows py -V:3.14, on a Mac python3.14, and if you can't find one, stop and tell me.
+Make a virtual environment called .venv here, upgrade pip inside it,
+then install cadquery with pip inside it, and ask me before each install.
+Then run CadQuery's install test inside it and tell me which Python version it uses.
+
+# 2. The part (made-up sizes; measure your own cables and screws):
+Write a CadQuery script called cable_clip.py for a snap-in cable clip that screws under a desk:
+a block 70 by 20 by 12 mm with rounded upright corners,
+three round channels for 6 mm cables running front to back,
+a slot 1.5 mm narrower than the channel above each one so the cable snaps in,
+and a counterbored hole for a 3.5 mm screw at each end.
+Put every size at the top as a named number.
+Then run it with the virtual environment's Python and save cable_clip.stl and cable_clip.step.
+
+# 3. Change a size:
+Make the channels fit 8 mm cables.
+
+# 4. Fresh files after a change:
+Run cable_clip.py again.
+
+# 5. Check the sizes against your ruler:
+List every size you used, in mm.
+
+# 6. If pip stops with an error:
+Which Python version does the virtual environment use?
