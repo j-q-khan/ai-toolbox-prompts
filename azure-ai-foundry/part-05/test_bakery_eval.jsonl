@@ -1,0 +1,3 @@
+{"query": "What time does Test Bakery open on Sundays?", "response": "Test Bakery opens on Sundays from 8 a.m. to 2 p.m.", "context": "Test Bakery opens Monday to Saturday from 7 a.m. to 6 p.m., and on Sundays from 8 a.m. to 2 p.m.", "ground_truth": "Sundays from 8 a.m. to 2 p.m."}
+{"query": "How much notice do cake orders need?", "response": "Cake orders need a week's notice.", "context": "Orders for cakes need two days' notice.", "ground_truth": "Two days' notice."}
+{"query": "Is there a wheat-free loaf?", "response": "Yes, a seeded wheat-free loaf is baked every Friday.", "context": "Do you sell wheat-free bread? Yes, a seeded wheat-free loaf is baked every Friday.", "ground_truth": "Yes, a seeded wheat-free loaf, every Friday."}
