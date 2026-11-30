@@ -1,0 +1,15 @@
+# The three code-help prompts from this video. Paste one at a time into the ChatGPT message box.
+# Practise on order_total.py and florist-orders.csv (both made up) before using your own code.
+# The lines starting with # are notes for you: don't paste them.
+# Never paste passwords, keys or real customer details. Test every fix on made-up data first.
+
+# Prompt 1. Explain code (paste the code first, then this)
+Explain what this code does, line by line, in plain words for a beginner.
+
+# Prompt 2. Fix an error (paste the code, then the error message under it, then this prompt)
+# The error order_total.py stops with is the next line: paste it under the code.
+Error on line 6: KeyError: 'tulip'
+This Python code gives the error above. Explain what the error means, find the bug, and show me the fixed code.
+
+# Prompt 3. Write and run a script on a file (upload the file first: on the web, the plus icon in the message box, then Add photos and files)
+Write a short Python script that adds up how many of each flower were ordered in this file. Run it, and show me the code you ran and the result.
