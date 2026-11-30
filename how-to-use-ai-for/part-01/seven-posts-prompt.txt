@@ -1,0 +1,8 @@
+You are helping a small business plan one week of social posts.
+Business: Pip's Bakery, a small bakery (replace with yours).
+The idea: a new sourdough loaf goes on sale this Saturday.
+Customers: local families and office workers nearby.
+Write 7 posts, Monday to Sunday, each from a different angle.
+Each: strong first line, under 100 words, 3 hashtags, call to action.
+Use only these facts; write [CHECK] for any missing price or time.
+Friendly, plain words.
