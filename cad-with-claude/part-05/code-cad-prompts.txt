@@ -1,0 +1,24 @@
+# Paste each prompt on its own into Claude Code, started in a new, empty folder.
+# The lines starting with # are notes for you: don't paste them.
+# Written from OpenSCAD's manual and CadQuery's and build123d's docs, checked 2026-11-30. Not run for the video.
+# To keep a copy: paste this into Notepad and save it with the box called Save as type set to All files.
+# On a Mac: open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+
+# 1. The same box in all three (Python 3.14 from python.org first; OpenSCAD from openscad.org if you want its STL too):
+Build the same small test box in OpenSCAD, CadQuery and build123d, each in its own folder:
+openscad-box, cadquery-box and build123d-box.
+The box: 40 mm long, 30 mm wide, 15 mm tall, its four upright edges rounded to a 4 mm radius,
+and a 6 mm hole straight down through the middle. Every size a named number at the top.
+Use Python 3.14 (on Windows py -V:3.14, on a Mac python3.14), with its own virtual environment called .venv
+in cadquery-box and another in build123d-box, never one shared, and ask me before each install.
+Round the edges before you cut the hole. For OpenSCAD, round the flat outline with offset and linear_extrude it, as its manual shows.
+CadQuery and build123d each save box.stl and box.step. If the openscad command runs, save box.stl from box.scad too.
+Then give me a table: lines per file, files saved, any error, anything worked around.
+
+# 2. Let Claude Code check the OpenSCAD file itself (the manual's -o option):
+Save box.stl from box.scad with openscad -o box.stl box.scad, run it in the terminal yourself,
+and show me any error it prints before you change the file.
+
+# 3. Already have a part as a STEP file? (CadQuery's importStep; build123d has import_step too)
+Open my part.step with CadQuery's importers.importStep, add a 5 mm hole straight through its centre,
+and save it as part_with_hole.step and part_with_hole.stl. Ask before installing anything.
