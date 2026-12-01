@@ -1,0 +1,45 @@
+# Setup for first_agent.py and workflow.py (Microsoft Agent Framework, Python 3.11 or later),
+# checked 2026-12-01. Nothing here was run for the video.
+# The sign-in line is from Microsoft Learn (Your first agent); the install line names exact
+# versions, as Microsoft's repository update post (2026-11-25) asks, whatever a docs page shows.
+
+# 1. A new, empty scratch folder (not your home folder, not real work)
+mkdir maf-first-agent
+cd maf-first-agent
+
+# 2. A virtual environment, switched on (Python 3.11 or later)
+# Windows (PowerShell):
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+# Mac (Terminal):
+python3 -m venv .venv
+source .venv/bin/activate
+
+# 3. Exact versions only, never the latest (never 1.26.1 or 1.26.2)
+pip install agent-framework-core==1.26.0 agent-framework-foundry==1.16.2 agent-framework-openai==1.18.2 agent-framework-orchestrations==1.4.2 azure-identity==1.27.0
+
+# 4. Check the version: the line should say Version: 1.26.0
+pip show agent-framework-core
+
+# 5. Sign in with the Azure CLI, to an Azure subscription you use for tests only
+az login
+
+# 6. Your Foundry endpoint and model deployment name, for this terminal window only
+#    (both are in the Foundry portal; no key is needed, the Azure CLI sign-in is used)
+# Windows (PowerShell):
+$env:FOUNDRY_PROJECT_ENDPOINT = "https://your-account.services.ai.azure.com/api/projects/your-project"
+$env:FOUNDRY_MODEL = "your-model-deployment-name"
+# Mac (Terminal):
+export FOUNDRY_PROJECT_ENDPOINT="https://your-account.services.ai.azure.com/api/projects/your-project"
+export FOUNDRY_MODEL="your-model-deployment-name"
+
+# 7. Save first_agent.py and workflow.py from our GitHub folder in this folder, then check
+#    them without calling the model (costs nothing)
+python -m py_compile first_agent.py workflow.py
+
+# 8. Run them (each calls the model and costs a little money)
+python first_agent.py
+python workflow.py
+
+# 9. When you've finished: sign out
+az logout

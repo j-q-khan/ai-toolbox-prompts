@@ -1,0 +1,9 @@
+# Microsoft Agent Framework, exact versions only (checked 2026-12-01).
+# Microsoft: "Pin to agent-framework==1.26.0, or pin the exact sub-packages that you need,
+# and hold at that version until Microsoft provides further guidance."
+# Never 1.26.1 or 1.26.2. Every version below was uploaded to PyPI before 2026-11-17.
+agent-framework-core==1.26.0
+agent-framework-foundry==1.16.2
+agent-framework-openai==1.18.2
+agent-framework-orchestrations==1.4.2
+azure-identity==1.27.0

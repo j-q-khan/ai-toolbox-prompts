@@ -1,0 +1,15 @@
+Example output (not run; the model's wording will differ)
+
+python first_agent.py, typing y:
+Approval needed: email_order {"flour": "white", "kilos": 10}
+Approve? (y/n): y
+Agent: White flour is cheapest at 2.80 dollars a kilo. I placed a pretend order for 10 kilos of white flour.
+
+python first_agent.py again, typing n:
+Approval needed: email_order {"flour": "white", "kilos": 10}
+Approve? (y/n): n
+Agent: White flour is cheapest at 2.80 dollars a kilo. You declined the order, so I didn't place it.
+
+python workflow.py:
+[reviewer]
+Friendly and clear, but a little long for a chalkboard. Try: "Fresh rye, warm from the oven, today only."
