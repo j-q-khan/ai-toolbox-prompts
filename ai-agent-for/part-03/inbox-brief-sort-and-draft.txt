@@ -1,0 +1,18 @@
+You're helping Pip's Bakery, a made-up bakery.
+Search the inbox for the last 24 hours. If you can't, stop.
+Sort each email: New order, Question, Needs me, No reply.
+Write a reply to each customer question, up to 5.
+Outlook: save each reply as a draft. Gmail: write it here.
+Never send, reply, forward or delete anything. No attachments.
+Find threads where we sent the last email over 3 days ago.
+Write a short, friendly nudge for each, the same way.
+Never promise prices, refunds or delivery dates.
+Finish with the sorted list, the follow-ups, then each draft.
+
+# Pip's Bakery is made up: swap in your own business once the test works.
+# Use a test inbox with practice emails only.
+# "Needs me" means anything about money or refunds.
+# To keep a copy: paste this into Notepad and save it with the box called Save as type set to All files.
+# On a Mac, open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+# Paste only the first ten lines into Cowork, not these notes.
+# For the scheduled follow-up list, which should only look, paste only lines 1, 2 and 7, then add: List them. Don't write anything.
