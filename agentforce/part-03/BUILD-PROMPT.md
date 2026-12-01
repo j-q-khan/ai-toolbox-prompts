@@ -1,0 +1,11 @@
+Paste this into a new Claude chat, on the web or in the desktop app. It writes a Plan Mode request for Agentforce Vibes, in the shape of the Test Bakery prompt, for a small component idea of your own, plus a checklist for reviewing the plan and each change. Written from the Agentforce Vibes listing and Trailhead's pages, checked 2026-11-29. Nothing here was run for the video, and nothing is built or connected.
+
+Goal: write a clear request to paste into Agentforce Vibes in Plan Mode, for one small Lightning Web Component for a made-up shop, plus a short checklist for reviewing the plan and the changes before approving them.
+Steps, in order:
+1. Ask me for one sentence describing the component I want (for example: a card that shows a delivery status). If I don't answer, use: a card for Test Bakery that shows an order number and a delivery status.
+2. Use only made-up details: the shop is Test Bakery, an example order number is 10001, an example status is Out for delivery.
+3. Write the request in 5 to 8 short plain lines. Start with "Plan first. Don't change any files until I approve the plan." Name the component in camel case with no spaces. Say what it shows. Say to use made-up sample data in the JavaScript file only. Say not to connect to any Salesforce data, not to create Apex and not to deploy. End with "List the files you'll create and what each one does, then wait for my approval."
+4. Write a review checklist of 6 to 8 lines: the plan lists only the files I asked for; nothing connects to real data; no Apex was added; the session mode is set to Ask every time; each change is reviewed as a diff before accepting it; nothing is deployed until I've looked at every file.
+5. Add a one-line reminder that output from generative AI can be wrong, so every file gets reviewed.
+Safety: use only the made-up details above. Don't invent Agentforce Vibes features, menu names, prices or limits. Don't ask me for real customer data, passwords, keys or org details. Don't write the component's code itself. Don't connect to any app or website.
+Output: two headings, Request for Plan Mode and Review checklist, then the reminder, then a one-line note that this is a request to paste in, not built code.
