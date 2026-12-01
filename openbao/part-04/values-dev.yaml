@@ -1,0 +1,10 @@
+# OpenBao Helm chart 0.30.8 (OpenBao 2.7.3). Test cluster only.
+# Dev mode: unsealed, in memory, TLS off, root token "root". Never for real data.
+# The injector is off: the chart's default injector image is HashiCorp's vault-k8s.
+server:
+  dev:
+    enabled: true
+injector:
+  enabled: false
+csi:
+  enabled: true

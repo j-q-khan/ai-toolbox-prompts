@@ -1,0 +1,23 @@
+# A stand-in app that sleeps, so you can look at the mounted file. Runs as the myapp service account.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp
+  namespace: demo
+spec:
+  serviceAccountName: myapp
+  containers:
+    - name: app
+      image: busybox:1.37
+      command: ["sleep", "3600"]
+      volumeMounts:
+        - name: secrets
+          mountPath: /mnt/secrets-store
+          readOnly: true
+  volumes:
+    - name: secrets
+      csi:
+        driver: secrets-store.csi.k8s.io
+        readOnly: true
+        volumeAttributes:
+          secretProviderClass: myapp-secrets
