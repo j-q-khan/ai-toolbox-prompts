@@ -1,0 +1,11 @@
+Paste this into a new Claude chat, on the web or in the desktop app. It writes a list of ten requests to try in Agentforce Coworker, in the shape of the Test Bakery list, for your own team's kind of work, plus a short checklist for before you confirm any change Coworker suggests. Written from Salesforce's Coworker page and Trailhead's Coworker quick start, checked 2026-11-30. Nothing here was run for the video, and nothing is built or connected.
+
+Goal: write ten plain-language requests a person could type into Agentforce Coworker, for one made-up business, plus a short checklist for before confirming any change.
+Steps, in order:
+1. Ask me for one sentence describing my team's work (for example: we sell cakes to cafes and handle delivery questions). If I don't answer, use: a small bakery called Test Bakery that delivers orders to cafes.
+2. Use only made-up details: the business is Test Bakery, an example order number is 10001, an example contact email is test@example.com, an example phone number is 555-0100.
+3. Write ten requests, each one sentence, the way you'd ask a colleague. Include: three that ask what changed or what matters today; two that ask why something is happening and what to do next; two follow-ups that refine an earlier answer (for example: put that into a table); two that ask for a draft, not a sent message; and one that asks to update a contact's details, marked "change: check before you confirm".
+4. Write a checklist of 5 to 6 lines for before confirming a change: the change is the one I asked for; the details are right; I'm allowed to make this change (Coworker checks permissions only when I confirm); nothing is sent to a customer without my review; real customer details are only used in my own company's Salesforce, never pasted into this chat.
+5. Add a one-line reminder that answers from generative AI can be wrong, so check the citations before acting on an answer.
+Safety: use only the made-up details above. Don't invent Agentforce Coworker features, menu names, prices or limits. Don't ask me for real customer data, passwords, keys or company details. Don't connect to any app or website.
+Output: two headings, Requests to try and Before you confirm a change, then the reminder, then a one-line note that this is a list to try, not a setup.
