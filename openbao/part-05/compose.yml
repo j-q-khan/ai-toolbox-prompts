@@ -1,0 +1,21 @@
+# Test only: a throwaway OpenBao dev server and a throwaway PostgreSQL, fake values only.
+# Keep it in its own folder, bao-postgres-dev. Start: docker compose up -d   Stop and wipe: docker compose down -v
+# No ports: nothing outside these containers can reach them. The test database sits in a throwaway volume that down -v deletes.
+# To start over, always run docker compose down -v first: rotate-root has already changed the bootstrap password.
+name: bao-postgres-dev
+services:
+  openbao-dev:
+    image: openbao/openbao:2.7.3
+    command: ["server", "-dev", "-dev-no-store-token"]
+    environment:
+      BAO_DEV_ROOT_TOKEN_ID: dev-only-root-token   # fake, dev only; the docs say it must not start with s.
+      BAO_TOKEN: dev-only-root-token               # lets bao inside the container talk to the dev server
+      BAO_ADDR: http://127.0.0.1:8200              # dev mode has no TLS
+  postgres:
+    image: postgres:18.7
+    environment:
+      POSTGRES_PASSWORD: EXAMPLE-postgres-test-only   # fake; the superuser OpenBao never gets
+      POSTGRES_DB: appdb
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256 # password checks on 127.0.0.1 inside the container too
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
