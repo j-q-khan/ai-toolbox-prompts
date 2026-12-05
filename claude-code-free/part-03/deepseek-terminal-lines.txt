@@ -1,0 +1,41 @@
+# Claude Code on DeepSeek: the lines from DeepSeek's "Integrate with Claude Code" page (checked 2026-12-05).
+# Replace YOUR_DEEPSEEK_API_KEY with a fresh key from platform.deepseek.com, made only for this test.
+# These last only for this terminal window: start Claude Code from the same window.
+# On a Mac, the quote marks around deepseek-flash[1m] are ours (DeepSeek's page shows none): they stop the shell reading [1m] as a filename pattern.
+# PowerShell and Terminal may keep a history of what you type, so a fresh key with a small top-up limits the harm.
+
+# Windows (PowerShell)
+mkdir deepseek-test
+cd deepseek-test
+$env:ANTHROPIC_BASE_URL="https://api.deepseek.com/anthropic"
+$env:ANTHROPIC_AUTH_TOKEN="YOUR_DEEPSEEK_API_KEY"
+$env:ANTHROPIC_MODEL="deepseek-flash[1m]"
+$env:ANTHROPIC_DEFAULT_OPUS_MODEL="deepseek-flash[1m]"
+$env:ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek-flash[1m]"
+$env:ANTHROPIC_DEFAULT_HAIKU_MODEL="deepseek-flash"
+$env:CLAUDE_CODE_SUBAGENT_MODEL="deepseek-flash"
+$env:CLAUDE_CODE_EFFORT_LEVEL="max"
+$env:CLAUDE_CODE_AUTO_COMPACT_WINDOW="786432"
+claude
+
+# Mac (Terminal)
+mkdir deepseek-test
+cd deepseek-test
+export ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic
+export ANTHROPIC_AUTH_TOKEN=YOUR_DEEPSEEK_API_KEY
+export ANTHROPIC_MODEL="deepseek-flash[1m]"
+export ANTHROPIC_DEFAULT_OPUS_MODEL="deepseek-flash[1m]"
+export ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek-flash[1m]"
+export ANTHROPIC_DEFAULT_HAIKU_MODEL=deepseek-flash
+export CLAUDE_CODE_SUBAGENT_MODEL=deepseek-flash
+export CLAUDE_CODE_EFFORT_LEVEL=max
+export CLAUDE_CODE_AUTO_COMPACT_WINDOW=786432
+claude
+
+# In Claude Code: if it asks whether you trust this folder, choose yes. Then type /status:
+# the Anthropic base URL line should show https://api.deepseek.com/anthropic, and an Auth token line should name ANTHROPIC_AUTH_TOKEN.
+# No base URL line? The variables didn't reach Claude Code: quit it and start it from the window where you pasted them.
+# A 400 error saying "Extra inputs are not permitted"? Anthropic's fix is one more line before claude:
+#   Windows: $env:CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS="1"
+#   Mac:     export CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1
+# To go back to Claude: quit this terminal window (the variables go with it), then log in to Claude again if needed.
