@@ -1,0 +1,23 @@
+# Windows: open PowerShell and type these two lines.
+# If Notepad asks whether to create the file, click Yes.
+# On a Mac, paste the settings block rather than typing it: TextEdit can turn typed quote marks curly,
+# which breaks the file. To stop that, turn off Smart Quotes under Edit, then Substitutions.
+mkdir kimi-test\.claude
+notepad kimi-test\.claude\settings.local.json
+
+# Mac: open Terminal and type these two lines.
+mkdir -p kimi-test/.claude
+touch kimi-test/.claude/settings.local.json && open -e kimi-test/.claude/settings.local.json
+
+# After saving settings.local.json (section 2), start Claude Code in the folder:
+cd kimi-test
+claude
+# If Claude Code asks whether you trust this folder, choose yes: the folder's settings switch on after that.
+# Then type /status and look for the base URL line with https://api.moonshot.ai/anthropic
+# A sign-in screen instead? Anthropic's docs say a folder's settings wait for Claude Code's first setup,
+# and the fix is your main settings file, the one Kimi's guide uses:
+# ~/.claude/settings.json (Mac) or %USERPROFILE%\.claude\settings.json (Windows).
+# If that file doesn't exist, paste the whole block from section 2 into it.
+# If it exists, don't paste over it: add the "env": { ... } part inside its outer braces,
+# with a comma after the entry before it, and keep everything else.
+# It then changes every folder, not only kimi-test, until you delete that "env" part, then /logout and /login.
