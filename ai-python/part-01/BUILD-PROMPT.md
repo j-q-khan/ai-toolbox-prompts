@@ -1,0 +1,15 @@
+# AI Python, Part 1: Claude Code build prompt
+
+Paste this into Claude Code after you've pressed Shift+Tab until the status bar says manual mode on, so it stops and asks before most commands. Open Claude Code in an empty test folder first. Written from Python's, Homebrew's, Microsoft's and Claude Code's own pages, checked 2026-12-05. Nothing here was run for the video.
+
+Goal: install Python on this computer if it isn't already, check it works, and make a virtual environment in this test folder, explaining each step to a beginner.
+Rules: we are in manual mode. Before every command, show me the exact command, say in one plain sentence what it does, and wait for my yes. Never run a command I haven't approved. Never download and run a script from a web address. Don't change PATH or any system setting without asking first and explaining why. Explain any new word you use.
+Steps, in order:
+1. Tell me which operating system this is, then check whether Python is already installed: on Windows run python --version and py list; on a Mac run python3 --version. Explain what the answer means. If Python 3.11 or newer is already there, tell me and skip to step 4.
+2. If Python is missing or older, propose the install command from Python's own docs. On Windows: winget install 9NQ7512CXL7T -e --accept-package-agreements --disable-interactivity (9NQ7512CXL7T is the Python install manager in the Microsoft Store). On a Mac with Homebrew: brew install python@3.15. On a Mac without Homebrew: don't install Homebrew; tell me to download the macOS installer from https://www.python.org/downloads/macos/, keep the default options, then double-click Install Certificates in the Python folder in Applications, and wait for me to say it's done.
+3. After the install, tell me to open a new terminal (Microsoft's guide says a fresh terminal is needed to find Python on your PATH), then check the version again with python --version on Windows or python3 --version on a Mac. If Windows says command not found or opens the Store, walk me through Start, Manage app execution aliases, and switching on the Python (default) aliases.
+4. In this test folder, create a virtual environment called .venv with python -m venv .venv on Windows or python3 -m venv .venv on a Mac. Explain what a virtual environment is in one sentence.
+5. Create hello.py with these two lines: msg = "Roll a dice!" and print(msg). Then run it with the virtual environment's Python: .venv/Scripts/python hello.py on Windows, or .venv/bin/python hello.py on a Mac.
+6. Show me what it printed, and tell me how to open this folder in VS Code and pick the .venv environment there (the plus button in Environment Managers, or the environment control in the status bar).
+Safety: use only the commands above or ones you explain first. Don't install anything else, don't sign in to anything, and don't touch files outside this test folder.
+Output: a short summary of what was installed, the Python version, where .venv is, and the one command to run hello.py again.
