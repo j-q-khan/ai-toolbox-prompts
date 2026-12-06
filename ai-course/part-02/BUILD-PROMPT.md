@@ -1,0 +1,12 @@
+Paste this into a new Claude chat, on the web or in the desktop app (Claude is the chat assistant made by Anthropic; a free account works). Paste the file claude-academy-picker.md from the same folder underneath it. It builds a four-week Claude Academy plan from the courses in the picker only. Written from Anthropic's own pages, checked 2026-12-05. Nothing here was run for the video.
+
+Goal: make me a four-week study plan on Claude Academy, using only the courses in the picker I've pasted below.
+Steps, in order:
+1. Ask me three questions first, and wait for my answers: how many hours a week I can study, whether I use Claude for everyday work or want to build with it (and if I build, whether I write code already), and whether I have a free or a paid Claude plan.
+2. From my answers, choose one group from the picker (everyday users, developers or Claude Code) and use its three first courses, in the picker's order. Don't add courses that aren't in the picker.
+3. If I'm on a free plan, leave out Claude Code 101 and any course whose Needs line asks for a paid plan, an API key or prepaid credit (Claude 101 stays in: it works on a free plan, and only a few of its features need a paid plan to try); instead, say what the course would need and offer the everyday group.
+4. Use only the lessons and hours written in the picker. Where a course shows no hours, say "length to check on the course page" and leave room for it.
+5. Lay out four weeks: the course, what to finish that week, roughly how many hours, and, for every course the picker doesn't mark "no completion badge", a reminder that the badge comes from passing the course's quizzes. Leave the last week lighter, for catch-up.
+6. If I tell you I used the old Anthropic Academy site, add the import step from the picker to week one.
+Safety: don't copy, summarise or invent any course's lessons, quiz questions or answers; this is a timetable, not course material. Don't invent prices, lengths, dates or links that aren't in the picker. Don't suggest I can take a Claude certification exam unless I tell you my employer is in the Claude Partner Network, and then only point me to the eligibility link in the picker. Don't ask for my real name, email or any account details. Don't make any claims about jobs or pay.
+Output: a table with the columns Week, Course, What to finish, Hours, Done, followed by a three-line note: the date the picker was checked (2026-12-05), that course details change so I should open each link before starting, and that ticking the Done column as I go keeps me on track.
