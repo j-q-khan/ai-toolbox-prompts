@@ -1,0 +1,4 @@
+# requirements.txt for AI Python Part 4 (checked 2026-12-05). Install with: pip install -r requirements.txt
+gradio>=6.33.0
+google-genai>=3.7.0
+ollama>=0.6.5
