@@ -1,0 +1,38 @@
+# Claude Code on Amazon Bedrock and Google Cloud's Agent Platform: the lines from Anthropic's docs (checked 2026-12-06).
+# Mac Terminal shown. On Windows, the wizard (claude, then 3rd-party platform) writes the same values for you,
+# or put them in the env block of %USERPROFILE%\.claude\settings.json (see bedrock-settings-env-block.json).
+
+# --- Amazon Bedrock: sign in (pick one) ---
+# Single sign-on: replace your-profile-name with your AWS profile's name.
+# No profile yet? Create one first with: aws configure sso
+aws sso login --profile=your-profile-name
+export AWS_PROFILE=your-profile-name
+
+# No single sign-on: AWS CLI 2.32.0 or later; the session lasts up to 12 hours.
+aws login
+
+# --- Amazon Bedrock: the wizard ---
+# Run claude, choose 3rd-party platform, then Amazon Bedrock.
+# Already signed in? Type /setup-bedrock in full (the command menu hides it until CLAUDE_CODE_USE_BEDROCK=1 is set).
+
+# --- Amazon Bedrock: by hand ---
+export CLAUDE_CODE_USE_BEDROCK=1
+export AWS_REGION=us-east-1
+
+# List the inference profiles your account can use, then copy their IDs into your model lines.
+aws bedrock list-inference-profiles --region us-east-1
+
+# Check inside Claude Code: type /status and look for your region.
+# Error "on-demand throughput isn't supported": use the inference profile ID (us.anthropic...), not the bare model ID.
+
+# --- Google Cloud's Agent Platform (formerly Vertex AI) ---
+# Replace YOUR-PROJECT-ID with your Google Cloud project ID. Then request Claude in Model Garden (approval may take 24-48 hours).
+gcloud config set project YOUR-PROJECT-ID
+gcloud services enable aiplatform.googleapis.com
+
+export CLAUDE_CODE_USE_VERTEX=1
+export CLOUD_ML_REGION=global
+export ANTHROPIC_VERTEX_PROJECT_ID=YOUR-PROJECT-ID
+
+# Or: claude, then 3rd-party platform, then Google Vertex AI (reopen later with /setup-vertex).
+# Check inside Claude Code: /status, the API provider line shows Google Vertex AI.
