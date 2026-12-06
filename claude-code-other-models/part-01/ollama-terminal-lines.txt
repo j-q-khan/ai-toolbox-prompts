@@ -1,0 +1,38 @@
+# Claude Code with Ollama: the lines from Ollama's Claude Code and Context length pages (checked 2026-12-06).
+# Ollama's page gives Mac and Linux lines only. On Windows, use settings-env-block.json instead.
+
+# The quick way (Windows PowerShell or Mac Terminal): Ollama's own command, then pick a model from the menu.
+ollama launch claude
+
+# The same, with no menu: --yes needs --model, and pulls the model when needed.
+ollama launch claude --model qwen3.5 --yes
+
+# By hand (Mac Terminal): Ollama's three variables, then start Claude Code with a local model that supports tools.
+export ANTHROPIC_AUTH_TOKEN=ollama
+export ANTHROPIC_API_KEY=""
+export ANTHROPIC_BASE_URL=http://localhost:11434
+claude --model qwen3.5
+
+# Check inside Claude Code: type /status. The Anthropic base URL line should show http://localhost:11434.
+# No change? A settings file beats the terminal: remove any old ANTHROPIC_ lines from ~/.claude/settings.json.
+
+# Context length: coding tools need 64000 tokens or more. Easiest: the Context length slider in the Ollama app's settings.
+# The terminal way (Mac): start Ollama's server with a bigger context length.
+# Quit the Ollama app first: it already runs a server, and a second one can't use the same port.
+OLLAMA_CONTEXT_LENGTH=64000 ollama serve
+
+# Check, in a second terminal window while Claude Code runs: CONTEXT should be 64000 or more, PROCESSOR 100% GPU.
+ollama ps
+
+# Cloud, with no Ollama install (Mac Terminal): every request goes to Ollama's servers.
+# Replace YOUR_OLLAMA_API_KEY with a key from your Ollama account. Terminal may keep a history of what you type, key included.
+# To keep it instead, put the key itself (a settings file doesn't fill in $OLLAMA_API_KEY) in the env block of ~/.claude/settings.json,
+# never in a code folder's .claude/settings.json:
+#   "ANTHROPIC_BASE_URL": "https://ollama.com", "ANTHROPIC_AUTH_TOKEN": "YOUR_OLLAMA_API_KEY", "ANTHROPIC_API_KEY": ""
+export OLLAMA_API_KEY=YOUR_OLLAMA_API_KEY
+ANTHROPIC_BASE_URL=https://ollama.com \
+ANTHROPIC_AUTH_TOKEN="$OLLAMA_API_KEY" \
+ANTHROPIC_API_KEY="" \
+claude --model glm-5.3-flash
+
+# Back to Claude: quit this terminal window (the variables go with it), start Claude Code again and check /status.
