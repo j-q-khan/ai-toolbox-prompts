@@ -1,0 +1,26 @@
+INVENTED SPECIFICATION FOR PRACTICE ONLY. Not a real building, client or site.
+Two-storey car park, Test Site A: structural works specification (extract)
+
+Page 1
+1 General
+1.1 This extract covers the reinforced concrete frame and the upper deck.
+1.2 The contractor shall submit a method statement for each activity before starting it.
+
+Page 2
+3 Concrete
+3.1 All concrete shall be supplied by a certified ready-mixed supplier.
+3.2 Deck and column concrete shall be strength class C32/40.
+3.3 The contractor shall make and test cube samples for every 50 cubic metres placed, and submit the results within 7 days of testing.
+3.4 Nominal cover to the top reinforcement of the upper deck shall be 45 mm.
+
+Page 3
+4 Upper deck
+4.1 The upper deck shall receive a waterproofing membrane from the approved list.
+4.2 Expansion joints shall be placed where the drawings show them.
+5 Drainage
+5.1 The upper deck shall drain to the outlets shown on the drawings.
+
+Page 4
+6 Handover
+6.1 The contractor shall give 14 days' notice before handover.
+6.2 Handover documents shall include as-built drawings, test certificates and the membrane warranty.
