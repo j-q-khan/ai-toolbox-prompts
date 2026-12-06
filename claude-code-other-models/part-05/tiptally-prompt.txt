@@ -1,0 +1,8 @@
+Build a small iPhone app called TipTally in this Xcode folder, using SwiftUI.
+One screen: a bill amount, a tip percentage (10, 15, 18 or 20),
+the number of people, and what each person pays.
+Show me your plan first and change nothing until I say yes.
+Round each share to cents, and keep the identifier com.example.tiptally for now.
+No sign-in, no analytics, no ads and no network calls.
+When it's written, tell me to press the Run button in Xcode and what I should see in the simulator.
+If I paste an Xcode error, fix it and tell me what you changed.

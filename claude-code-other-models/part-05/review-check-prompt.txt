@@ -1,0 +1,4 @@
+Read app-store-checklist.md in this folder, then check TipTally's code against it.
+For each guideline, tell me: looks fine, needs work, or only I can check it (like testing on my iPhone).
+Look for placeholder text, a missing privacy policy link, and any personal data sent anywhere without asking.
+Don't change any file until I say yes, and never say the app will pass review: Apple decides.
