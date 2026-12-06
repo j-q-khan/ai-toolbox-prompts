@@ -1,0 +1,26 @@
+# config-unity.toml: Codex with Unity, CoplayDev's MCP for Unity v10.3.0 (facts checked 2026-12-06)
+# Codex's settings file is config.toml in the .codex folder in your home folder
+# (Windows: C:\Users\YOU\.codex\config.toml, Mac and Linux: ~/.codex/config.toml).
+# The ChatGPT desktop app, the Codex CLI and the IDE extension all share this one file.
+# Step 1, in Unity: Window, MCP for Unity, Settings, pick stdio, then Configure on the Codex row.
+#   The add-on then writes the [mcp_servers.unityMCP] section itself. Keep what it wrote.
+# Step 2: in that section, add the lines marked ADD. Don't paste a second unityMCP section.
+#   Clicking Configure again rewrites the section, so add them again afterwards.
+# Step 3: save, quit Codex and open it again, then type /mcp to check.
+# Only if Configure fails: paste this whole section (the add-on's docs' stdio lines, as TOML).
+# Configure writes the server version that matches the add-on; this fallback may not match.
+
+[mcp_servers.unityMCP]
+command = "uvx"
+args = ["--from", "mcpforunityserver", "mcp-for-unity", "--transport", "stdio"]
+# The add-on's own value: uvx may download the server on its first run (Codex's default is 10).
+startup_timeout_sec = 60
+# ADD: ask before any tool that isn't marked read-only (Codex docs: the "writes" mode).
+default_tools_approval_mode = "writes"
+# ADD: keep the run-any-C#-code tool away from Codex, even if its group is switched on.
+disabled_tools = ["execute_code"]
+# ADD: telemetry off (the add-on's code sends usage data unless this is set).
+env = { DISABLE_TELEMETRY = "true" }
+# On Windows the add-on already writes an env line with SystemRoot. TOML allows one env
+# line per section, so put the switch inside the same braces instead, like this:
+# env = { SystemRoot = "C:\\WINDOWS", DISABLE_TELEMETRY = "true" }
