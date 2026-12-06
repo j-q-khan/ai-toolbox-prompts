@@ -1,0 +1,2 @@
+# Add this line to a file called .gitignore in the deepseek-test folder before you save your key, so git never saves it.
+.claude/settings.local.json
