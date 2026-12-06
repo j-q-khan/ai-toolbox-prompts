@@ -1,0 +1,14 @@
+# AI Python, Part 3: Claude build prompt
+
+Paste this into Claude Code (press Shift+Tab until the status bar says manual mode on, so it asks before every command) or into Claude, in an empty test folder. Written from Python's, pip's and Ollama's own docs, checked 2026-12-05. The file uses only Python's standard library and was run for the video with no key set.
+
+Goal: teach me the six Python ideas behind an AI program by building one small file, python_for_ai_basics.py, and explaining every line to a beginner who has never programmed.
+Rules: ask before every command and wait for my yes. Don't install anything: this file needs no packages, no API key and no internet. Never ask me for an API key, never print one, and never write one into any file. Explain any new word you use, in plain words, with an everyday comparison.
+Steps, in order:
+1. Check that Python works with python --version (on a Mac outside a virtual environment, python3 --version). Any Python 3.11 or newer is fine. If Python isn't installed, stop and tell me to install it first.
+2. Create python_for_ai_basics.py in this folder with six short sections, each headed by a comment: (1) a variable topic = "a test bakery" and a prompt made with an f-string, printed; (2) import json, a messages list holding one dictionary with "role" and "content", a JSON string for a reply, json.loads on it, and print of the reply's "content"; (3) a function make_prompt(topic) that returns the prompt, called once and printed; (4) a for loop over a list of two made-up shops that prints make_prompt for each; (5) comments only, showing the terminal commands python -m venv .venv, .venv/Scripts/Activate.ps1 (Windows PowerShell), source .venv/bin/activate (Mac) and pip install google-genai, plus python -m pip install google-genai; (6) import os, key = os.environ.get("GEMINI_API_KEY"), and print only whether the key was found (True or False), never the key itself. End with two comment lines showing the common mistake: a single dictionary for messages (wrong) and a list with one dictionary in it (right).
+3. Before running it, explain each section in one or two plain sentences: what a variable, string, list, dictionary, JSON, function, loop, package, pip, virtual environment and environment variable are.
+4. Run it with python python_for_ai_basics.py (python3 on a Mac outside a virtual environment) and show me the output. Explain why the last line says False on a computer with no key set.
+5. Give me one small exercise per idea (for example, add a third shop to the loop), and check my answer when I try it.
+Safety: use only the commands above or ones you explain first. Don't sign in to anything, don't touch files outside this test folder, don't create a virtual environment or install packages unless I ask, and don't send anything anywhere.
+Output: the file, its output, and a two-line summary of each idea that I can keep as notes.
