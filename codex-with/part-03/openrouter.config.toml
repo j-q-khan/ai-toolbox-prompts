@@ -1,0 +1,35 @@
+# openrouter.config.toml: Codex on OpenRouter (facts checked 2026-12-06)
+# From OpenRouter's Codex pages: openrouter.ai/docs/cookbook/coding-agents/codex-cli
+# and .../codex-desktop. Needs an OpenRouter account and key (OpenRouter Tutorial:
+# https://youtu.be/0FacZxWOMUE). Never paste the key into this file.
+# 1. Put the key in the OPENROUTER_API_KEY environment variable first (switch-models.md
+#    has the lines), then quit Codex completely and open it again.
+# 2a. Terminal: save this file as openrouter.config.toml in the .codex folder in your
+#     home folder, then start Codex with:   codex --profile openrouter
+# 2b. ChatGPT desktop app: the docs describe profiles for the terminal, so put these
+#     lines in config.toml itself (OpenRouter: model_providers are "only honored in the
+#     user-level ~/.codex/config.toml"). Back config.toml up first. The model_provider
+#     and model lines go at the very TOP, above the first line in [square brackets],
+#     replacing any model line already there; the two blocks go at the end.
+#     Then every Codex session (desktop app, terminal and editor) uses OpenRouter,
+#     until you remove those lines.
+# Your prompts go through OpenRouter, which "can fail over to another" provider.
+
+model_provider = "openrouter"
+# Any model name from openrouter.ai/models. OpenRouter's own examples; the first is
+# still OpenAI's model (through OpenRouter), so swap in another company's model name:
+model = "~openai/gpt-sol-latest"
+# model = "~anthropic/claude-sonnet-latest"
+
+[model_providers.openrouter]
+name = "openrouter"
+base_url = "https://openrouter.ai/api/v1"
+
+# The sign-in block: Codex runs this command to get your key from the variable.
+[model_providers.openrouter.auth]
+# Mac and Linux:
+command = "sh"
+args = ["-c", "echo $OPENROUTER_API_KEY"]
+# Windows: put a # in front of the two lines above, and remove the # from these two:
+# command = "powershell"
+# args = ["-NoProfile", "-Command", "Write-Output $env:OPENROUTER_API_KEY"]

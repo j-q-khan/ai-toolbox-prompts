@@ -1,0 +1,26 @@
+# ollama-launch.config.toml: Codex on Ollama, as a profile (facts checked 2026-12-06)
+# From Ollama's page, docs.ollama.com/integrations/codex ("Profile-based setup").
+# If you use "ollama launch codex", you don't need this file: Ollama manages its own
+# Codex profile, and "ollama launch codex --restore" removes the launch profile. If a file
+# with this name already exists, back it up instead of overwriting it.
+# Needs: Ollama 0.13.4 or newer (Codex checks), the model pulled first
+# (ollama pull gpt-oss:20b, a 14GB download), and the context slider in Ollama's
+# settings at 64k or more ("Use a context window of at least 64k tokens for Codex.").
+# To keep a copy: save this file as ollama-launch.config.toml in the .codex folder in
+# your home folder (Windows: C:\Users\YOU\.codex\, Mac and Linux: ~/.codex/).
+# Start it from a terminal:   codex --profile ollama-launch
+# Ollama's own example also sets model_catalog_json to a catalog file that
+# "ollama launch codex" makes; without it, Codex may show a model warning.
+
+model = "gpt-oss:20b"
+model_provider = "ollama-launch"
+
+# Web search through this profile is run by Ollama's service and needs "ollama signin".
+# To turn web search off in every session with this profile, remove the # from the next line (or start with
+# codex --profile ollama-launch -c 'web_search="disabled"').
+# web_search = "disabled"
+
+[model_providers.ollama-launch]
+name = "Ollama"
+base_url = "http://localhost:11434/v1/"
+wire_api = "responses"

@@ -1,0 +1,14 @@
+# lmstudio.config.toml: Codex on LM Studio, as a profile (facts checked 2026-12-06)
+# From Codex's docs (OSS mode) and LM Studio's page, lmstudio.ai/docs/integrations/codex.
+# Before you start: LM Studio running as a server (default port 1234), from the app or:
+#   lms server start --port 1234
+# Give the model more than about 25k context in LM Studio
+# ("Tools like Codex can consume a lot of context.").
+# To keep a copy: save this file as lmstudio.config.toml in the .codex folder in your
+# home folder (Windows: C:\Users\YOU\.codex\, Mac and Linux: ~/.codex/).
+# Start it from a terminal:   codex --oss --profile lmstudio
+# (the same as: codex --oss --local-provider lmstudio)
+# With no model named, Codex downloads and uses openai/gpt-oss-20b in LM Studio.
+# Another model you have in LM Studio:   codex --oss --profile lmstudio -m MODEL-NAME
+
+oss_provider = "lmstudio"
