@@ -1,27 +1,24 @@
-# AI Python, Part 3: Sources
+# Sources: Python for AI: The Python You Need First, and What to Skip
 
-## Sources, checked 2026-12-05
+Part 3 of the AI Python series.
 
-Background, the watch notes and the re-check table: `guide/ai-python-research/part-03.md`. The series fact sheet is `guide/ai-python-facts.md` (2026-12-05: rows 1.9–1.11, 2.12, 2.13, 3.6, 3.7, the new rows 9.1–9.9, and Corrections). Every page below was fetched with curl on 2026-12-05 (tags stripped for HTML pages, raw markdown for docs.ollama.com, JSON for PyPI) and the quoted words compared. Nothing was signed up for, signed in to or installed. `python_for_ai_basics.py` was compiled and run with Python 3.13.2 (the newest Python on the checking machine; 3.15 isn't installed there) in a scratch folder outside the repo, with no key set and no network use; its output on the boards is that run's.
-
-- Python docs, An Informal Introduction to Python (fetched 2026-12-05): https://docs.python.org/3/tutorial/introduction.html "The equal sign (=) is used to assign a value to a variable."; "The most versatile is the list, which can be written as a list of comma-separated values (items) between square brackets."
-- Python docs, Data Structures (fetched 2026-12-05): https://docs.python.org/3/tutorial/datastructures.html "It is best to think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary). A pair of braces creates an empty dictionary: {}."
-- Python docs, More Control Flow Tools (fetched 2026-12-05): https://docs.python.org/3/tutorial/controlflow.html "The keyword def introduces a function definition. It must be followed by the function name and the parenthesized list of formal parameters. The statements that form the body of the function start at the next line, and must be indented."; "Python's for statement iterates over the items of any sequence (a list or a string), in the order that they appear in the sequence."
-- Python docs, json (fetched 2026-12-05): https://docs.python.org/3/library/json.html "JSON (JavaScript Object Notation), specified by RFC 7159 (which obsoletes RFC 4627) and by ECMA-404, is a lightweight data interchange format inspired by JavaScript object literal syntax".
-- Python docs, os.environ (fetched 2026-12-05): https://docs.python.org/3/library/os.html "A mapping object where keys and values are strings that represent the process environment."
-- Python docs, Virtual Environments and Packages (fetched 2026-12-05): https://docs.python.org/3/tutorial/venv.html "The solution for this problem is to create a virtual environment, a self-contained directory tree that contains a Python installation for a particular version of Python, plus a number of additional packages." "Activating the virtual environment will change your shell's prompt to show what virtual environment you're using" (re-fetched by the critic, 2026-12-05).
-- Python docs, venv (fetched 2026-12-05, fact 1.9–1.10): https://docs.python.org/3/library/venv.html python -m venv; PowerShell .venv\Scripts\Activate.ps1; bash/zsh source .venv/bin/activate.
-- pip, User Guide (fetched 2026-12-05): https://pip.pypa.io/en/stable/user_guide/ "python -m pip executes pip using the Python interpreter you specified as python."; "py -m pip executes pip using the latest Python interpreter you have installed."; "The most common scenario is to install from PyPI".
-- Python Packaging User Guide, Installing Packages (fetched 2026-12-05, fact 1.11): https://packaging.python.org/en/latest/tutorials/installing-packages/ "In all these cases, virtual environments can help you. They have their own installation directories and don't share libraries with other virtual environments."
-- Google, API keys (fetched 2026-12-05, raw .md): https://aistudio.google.com/docs/api-key "Treat your Gemini API key like a password."
-- Google, Gemini API Getting started (fetched 2026-12-05, raw .md; facts 2.12–2.13): https://aistudio.google.com/docs/get-started pip install -U google-genai; from google import genai.
-- Microsoft, Terminal basics (fetched by the critic, 2026-12-05): https://code.visualstudio.com/docs/terminal/getting-started menu path "Terminal" → "New Terminal" (from the menu bar).
-- Microsoft, Getting started with Python in VS Code (fetched 2026-12-05): https://code.visualstudio.com/docs/python/python-tutorial "Click the Run Python File play button in the top-right side of the editor."
-- AI Python, Part 2's first_ai.py (re-checked 2026-12-05): guide/ai-python-github/part-02/first_ai.py, 15 lines; its only import is from google import genai.
-- PyPI, ollama (JSON and README, fetched 2026-12-05): https://pypi.org/project/ollama/ version 0.6.5; messages=[ { 'role': 'user', 'content': 'Why is the sky blue?', }, ]; print(response['message']['content']).
-- Ollama, API introduction (fetched 2026-12-05): https://docs.ollama.com/api/introduction "messages": [{"role": "user", "content": "Why is the sky blue?"}]; "Read the answer from message.content."
-- Ollama, Generate a chat message (fetched 2026-12-05): https://docs.ollama.com/api/chat response '200': "Chat response", application/json; message role "Always assistant for model responses".
-- NumPy (fetched 2026-12-05): https://numpy.org/ "The fundamental package for scientific computing with Python"; "Latest release: NumPy 2.5". PyPI (https://pypi.org/project/numpy/): numpy 2.5.5, "Fundamental package for array computing in Python".
-- pandas (fetched 2026-12-05): https://pandas.pydata.org/ "pandas is a fast, powerful, flexible and easy to use open source data analysis and manipulation tool, built on top of the Python programming language."; "Latest version: 3.1.2".
-- PyTorch documentation (fetched 2026-12-05): https://docs.pytorch.org/docs/2.15/index.html "PyTorch is an optimized tensor library for deep learning using GPUs and CPUs." PyPI (https://pypi.org/project/torch/): torch 2.15.0, "Tensors and Dynamic neural networks in Python with strong GPU acceleration".
-- AI Engineer series, Part 1 (checked public with yt-dlp, 2026-12-05): https://youtu.be/gioYvIXSv3k "AI Engineer Roadmap 2026: How to Become an AI Engineer, Skills in Order".
+- Python docs, An Informal Introduction to Python (fetched 2026-12-05): https://docs.python.org/3/tutorial/introduction.html
+- Python docs, Data Structures (fetched 2026-12-05): https://docs.python.org/3/tutorial/datastructures.html
+- Python docs, More Control Flow Tools (fetched 2026-12-05): https://docs.python.org/3/tutorial/controlflow.html
+- Python docs, json (fetched 2026-12-05): https://docs.python.org/3/library/json.html
+- Python docs, os.environ (fetched 2026-12-05): https://docs.python.org/3/library/os.html
+- Python docs, Virtual Environments and Packages (fetched 2026-12-05): https://docs.python.org/3/tutorial/venv.html
+- Python docs, venv (fetched 2026-12-05, fact 1.9–1.10): https://docs.python.org/3/library/venv.html
+- pip, User Guide (fetched 2026-12-05): https://pip.pypa.io/en/stable/user_guide/
+- Python Packaging User Guide, Installing Packages (fetched 2026-12-05, fact 1.11): https://packaging.python.org/en/latest/tutorials/installing-packages/
+- Google, API keys (fetched 2026-12-05, raw .md): https://aistudio.google.com/docs/api-key
+- Google, Gemini API Getting started (fetched 2026-12-05, raw .md; facts 2.12–2.13): https://aistudio.google.com/docs/get-started
+- Microsoft, Terminal basics (fetched by the critic, 2026-12-05): https://code.visualstudio.com/docs/terminal/getting-started
+- Microsoft, Getting started with Python in VS Code (fetched 2026-12-05): https://code.visualstudio.com/docs/python/python-tutorial
+- PyPI, ollama (JSON and README, fetched 2026-12-05): https://pypi.org/project/ollama/
+- Ollama, API introduction (fetched 2026-12-05): https://docs.ollama.com/api/introduction
+- Ollama, Generate a chat message (fetched 2026-12-05): https://docs.ollama.com/api/chat
+- NumPy (fetched 2026-12-05): https://numpy.org/
+- pandas (fetched 2026-12-05): https://pandas.pydata.org/
+- PyTorch documentation (fetched 2026-12-05): https://docs.pytorch.org/docs/2.15/index.html
+- AI Engineer series, Part 1 (checked public with yt-dlp, 2026-12-05): https://youtu.be/gioYvIXSv3k

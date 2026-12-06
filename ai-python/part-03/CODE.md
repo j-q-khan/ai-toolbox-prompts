@@ -1,9 +1,9 @@
-# AI Python, Part 3: Full code
+# Full code: Python for AI: The Python You Need First, and What to Skip
 
 Python's standard library only: no packages, no key, no internet. Run for this video on 2026-12-05 with no key set.
 
 ### 1. python_for_ai_basics.py
-```python
+```
 # python_for_ai_basics.py: the six Python ideas behind an AI program (checked 2026-12-05).
 # Plain Python 3.11 or newer: no packages, no key, no internet. Nothing is sent anywhere.
 # Run it with: python python_for_ai_basics.py   (Mac, outside a virtual environment: python3)
