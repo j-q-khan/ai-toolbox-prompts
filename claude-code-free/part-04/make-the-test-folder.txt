@@ -1,0 +1,24 @@
+# Windows: open PowerShell and type these two lines.
+# If Notepad asks whether to create the file, click Yes.
+# On a Mac, paste the settings block rather than typing it: TextEdit can turn typed quote marks curly,
+# which breaks the file. To stop that, turn off Smart Quotes under Edit, then Substitutions.
+mkdir glm-test\.claude
+notepad glm-test\.claude\settings.local.json
+
+# Mac: open Terminal and type these two lines.
+mkdir -p glm-test/.claude
+touch glm-test/.claude/settings.local.json && open -e glm-test/.claude/settings.local.json
+
+# After saving settings.local.json (section 2), quit Claude Code, open a NEW PowerShell or Terminal window
+# (Z.ai: "A new window is required for the changes to take effect."), then:
+cd glm-test
+claude
+# If Claude Code asks whether you trust this folder, choose yes: the folder's settings switch on after that.
+# Then type /status and look for the base URL line with https://api.z.ai/api/anthropic
+# A sign-in screen instead? Anthropic's docs say a folder's settings wait for Claude Code's first setup,
+# and the fix is your main settings file, the one Z.ai's page uses:
+# ~/.claude/settings.json (Mac) or %USERPROFILE%\.claude\settings.json (Windows).
+# If that file doesn't exist, paste the whole block from section 2 into it.
+# If it exists, don't paste over it: add the "env": { ... } part inside its outer braces,
+# with a comma after the entry before it, and keep everything else.
+# It then changes every folder, not only glm-test, until you delete that "env" part, then /logout and /login.

@@ -1,0 +1,2 @@
+# Add this line to a file called .gitignore in the glm-test folder, so git never saves your key.
+.claude/settings.local.json
