@@ -1,0 +1,37 @@
+# config-blender.toml: Codex with Blender, both add-ons (facts checked 2026-12-06)
+# To keep a copy: open Codex's settings file, config.toml, in the .codex folder in your
+# home folder (Windows: C:\Users\YOU\.codex\config.toml, Mac and Linux: ~/.codex/config.toml),
+# paste the lines you need at the end, save, and restart Codex. The ChatGPT desktop app,
+# the Codex CLI and the IDE extension all share this one file.
+# Use ONE route. Route 1 is switched on; Route 2 is all comments (two blender sections clash).
+# Before you start: save your Blender scene, then File, Save As a test copy, and work in that.
+
+# Route 1: MCP for Blender by ahujasid (community add-on, GPL-3.0, PyPI 2.5.0)
+# Needs uv, Blender 3.0 or newer, and the add-on switched on in Blender.
+# The same server line as: codex mcp add blender -- uvx mcp-for-blender
+[mcp_servers.blender]
+command = "uvx"
+args = ["mcp-for-blender"]
+# Codex waits 10 seconds for a server by default; the first uvx run may need longer.
+startup_timeout_sec = 60
+# Ask before any tool that isn't marked read-only (Codex docs: the "writes" mode).
+default_tools_approval_mode = "writes"
+# Only these three tools: runs code, sees the viewport, sums up the scene (no generators).
+enabled_tools = ["execute_blender_code", "look", "get_scene_info"]
+# Telemetry off entirely; safe mode checks each script before it runs (add-on README).
+env = { DISABLE_TELEMETRY = "true", BLENDER_MCP_SAFE_MODE = "1" }
+
+# Route 2: Blender Lab's official add-on (GPL-3.0, v1.0.3, Blender 5.1 or newer)
+# Its setup page has no Codex steps; these are its own settings written as Codex lines.
+# First install its add-on (https://www.blender.org/lab/mcp-server), then in a terminal:
+#   Windows:   cd C:\   then   git clone https://projects.blender.org/lab/blender_mcp.git
+#   Mac/Linux: cd ~     then   git clone https://projects.blender.org/lab/blender_mcp.git
+# To switch: put a # in front of every Route 1 line above, then remove the first # and
+# space from each line below (keep only the args line for your system).
+# [mcp_servers.blender]
+# command = "uv"
+# args = ["--directory", 'C:\blender_mcp\mcp', "run", "blender-mcp"]          # Windows
+# args = ["--directory", "/Users/YOU/blender_mcp/mcp", "run", "blender-mcp"]   # Mac
+# args = ["--directory", "/home/YOU/blender_mcp/mcp", "run", "blender-mcp"]    # Linux
+# startup_timeout_sec = 60
+# default_tools_approval_mode = "writes"
