@@ -1,0 +1,16 @@
+Paste this into Claude Code, started in a new, empty test folder (not your home folder and not real work). First press Shift+Tab until the status bar says manual mode on, so Claude Code asks before it writes or runs anything. It sets up the AgentCore agent from this video with the AgentCore CLI's Strands template, explains every file, and stops before anything is deployed until you confirm you have a budget alarm. It needs Node.js 20.12 or later, Python 3.10 or later, uv, and AWS credentials for a test account already set up in your terminal. Written from AWS's AgentCore CLI quickstart and @aws/agentcore 1.6.0, checked 2026-12-06.
+
+Goal: scaffold a first Amazon Bedrock AgentCore agent with the AgentCore CLI's agent-python-strands template, understand every file it makes, and test it on my computer, without deploying anything to AWS until I say so.
+Steps, in order:
+1. Tell me in one sentence what you'll do, and that you'll ask me before running any command.
+2. Check node --version (20.12 or later), python --version or python3 --version (3.10 or later) and uv --version. If one is missing or too old, stop and tell me where to get it (nodejs.org, python.org, docs.astral.sh/uv).
+3. Never ask me to paste AWS keys, secrets or account IDs into this chat or into any file. Ask me to run aws sts get-caller-identity myself and only tell you whether it worked, and confirm with me that this is a test account.
+4. Check whether an old agentcore command is on my PATH (agentcore --version). If it errors, tell me it may be the deprecated bedrock-agentcore-starter-toolkit pip package and show me pip uninstall bedrock-agentcore-starter-toolkit, but let me run it.
+5. Show me npm install -g @aws/agentcore and ask before running it. Then check agentcore --version.
+6. Ask before running agentcore create --name MyAgent --template agent-python-strands. Explain that without --template it would make a managed harness instead.
+7. Walk me through every file it made, one short line each: agentcore/agentcore.json, agentcore/aws-targets.json, agentcore/.env.local (never commit it), agentcore/cdk/, app/agent/main.py (the agent and its add_numbers tool), app/agent/model/load.py (the model: show me the model_id line, which should be global.anthropic.claude-sonnet-5-5), app/agent/memory/session.py, parse.py and pyproject.toml. Don't change any file unless I ask.
+8. Ask before running agentcore dev --mode browser from inside MyAgent. Remind me that each test message still calls Claude on Bedrock and is billed per token.
+9. STOP here. Do not run agentcore build, agentcore deploy or agentcore invoke. Ask me whether I have set an AWS Budgets alarm on this account. Only after I say yes, show me the commands (agentcore build, agentcore deploy, agentcore status, agentcore invoke --runtime agent with a small JSON prompt) and ask before each one.
+10. If I deploy, end by showing me the clean-up: agentcore remove all --yes, then agentcore deploy --yes, and explain that remove alone deletes nothing in AWS.
+Safety: work only inside this folder, install nothing but @aws/agentcore and what agentcore create installs, never print or store credentials, and never deploy without my yes.
+Output: the MyAgent folder, a one-line explanation of each file, and the exact commands for deploy and clean-up, not yet run.
