@@ -3,7 +3,7 @@
 The docs' first call on the Mantle endpoint, the same call on bedrock-runtime, a minimal IAM policy and a cost checklist, written from Anthropic's and Amazon's docs (checked 2026-12-06), not run. No key, account number or real ARN appears. iam-policy-minimal.json has no room for comments, so its notes are here: save it as iam-policy-minimal.json; it allows only bedrock-mantle:CreateInference, the one action Anthropic's docs name for calls on Mantle; "Resource": "*" is the simplest form, and Anthropic's docs advise granting it "only on the allowed model ARNs", so narrow it once you know your model's ARN from AWS's model card; a Bedrock API key also needs bedrock-mantle:CallWithBearerToken; attach it to a role, not to a long-term key's user.
 
 ### 1. first-call-bedrock.py (Anthropic's Mantle example, region from your settings)
-```python
+```
 # first-call-bedrock.py: one message to Claude in Amazon Bedrock, on the bedrock-mantle endpoint.
 # From "Claude with AWS", Part 1. Written from Anthropic's page "Claude in Amazon Bedrock" (checked 2026-12-06), not run.
 # How to save it: in a new scratch folder, open a text editor, paste this file, save it as first-call-bedrock.py.
@@ -31,7 +31,7 @@ print(next(block.text for block in message.content if block.type == "text"))
 ```
 
 ### 2. first-call-bedrock-runtime.py (the same call on bedrock-runtime, the endpoint AWS recommends for most new apps)
-```python
+```
 # first-call-bedrock-runtime.py: the same message on the bedrock-runtime endpoint.
 # From "Claude with AWS", Part 1. Written from Anthropic's page "Claude on Amazon Bedrock (legacy endpoint)" and AWS's
 # "Inference endpoints" page (checked 2026-12-06), not run. AWS: "For most new applications, use the bedrock-runtime
@@ -54,7 +54,7 @@ print(next(block.text for block in message.content if block.type == "text"))
 ```
 
 ### 3. iam-policy-minimal.json (one permission for Claude on Mantle)
-```json
+```
 {
   "Version": "2012-10-17",
   "Statement": [
@@ -69,7 +69,7 @@ print(next(block.text for block in message.content if block.type == "text"))
 ```
 
 ### 4. bedrock-cost-checklist.md (what it costs and what's free, dated)
-```markdown
+```
 # Claude on Amazon Bedrock: cost checklist (facts checked 2026-12-06)
 From "Claude with AWS", Part 1. Save it as bedrock-cost-checklist.md. Prices change: open the pages on your day.
 
