@@ -1,0 +1,15 @@
+# One setup for local and cloud Qwen 4, written from LiteLLM's and Qwen Cloud's docs, checked 2026-12-11. Not run for the video.
+# Local: Qwen 4 in Ollama on your own computer (ollama run qwen4 first). Cloud: Qwen 4 Max on Qwen Cloud, Singapore.
+# Your Qwen Cloud key stays in the DASHSCOPE_API_KEY environment variable, never in this file.
+# Start it with: litellm --config litellm-config.yaml   (install: uv tool install 'litellm[proxy]')
+# Your apps then call one link, http://0.0.0.0:4000, and pick qwen4-local or qwen4-max-cloud by name.
+model_list:
+  - model_name: qwen4-local
+    litellm_params:
+      model: ollama_chat/qwen4
+      api_base: http://localhost:11434
+  - model_name: qwen4-max-cloud
+    litellm_params:
+      model: openai/qwen4-max
+      api_base: https://ap-southeast-1.maas.qwencloudapi.com/compatible-mode/v1
+      api_key: os.environ/DASHSCOPE_API_KEY
