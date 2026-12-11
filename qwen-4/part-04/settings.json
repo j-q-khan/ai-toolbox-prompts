@@ -1,0 +1,26 @@
+{
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "qwen4",
+        "name": "Qwen 4 (Ollama)",
+        "envKey": "OLLAMA_API_KEY",
+        "baseUrl": "http://localhost:11434/v1",
+        "generationConfig": {
+          "contextWindowSize": 64000
+        }
+      }
+    ]
+  },
+  "env": {
+    "OLLAMA_API_KEY": "ollama"
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  },
+  "model": {
+    "name": "qwen4"
+  }
+}
