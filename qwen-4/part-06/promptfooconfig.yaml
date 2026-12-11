@@ -1,0 +1,48 @@
+# Qwen vs Claude vs Gemma on your own prompts, through one OpenRouter key.
+# Written from promptfoo's and OpenRouter's docs, checked 2026-12-11. Not run for the video.
+# The key comes from the OPENROUTER_API_KEY environment variable (or a .env file in this folder).
+# Every run bills your OpenRouter key per token: keep the tests few and max_tokens low.
+description: Qwen vs Claude vs Gemma, same prompts
+
+prompts:
+  - '{{question}}'
+
+providers:
+  - id: openrouter:qwen/qwen4-max
+    label: Qwen4-Max
+    config:
+      apiKeyEnvar: OPENROUTER_API_KEY
+      max_tokens: 1000
+  - id: openrouter:qwen/qwen4-35b-a3b
+    label: Qwen4-35B-A3B (open)
+    config:
+      apiKeyEnvar: OPENROUTER_API_KEY
+      max_tokens: 1000
+  - id: openrouter:anthropic/claude-opus-5.5
+    label: Claude Opus 5.5
+    config:
+      apiKeyEnvar: OPENROUTER_API_KEY
+      max_tokens: 1000
+  - id: openrouter:google/gemma-4-31b-it
+    label: Gemma 4 31B
+    config:
+      apiKeyEnvar: OPENROUTER_API_KEY
+      max_tokens: 1000
+  # To add Kimi, remove the # from the five lines below.
+  # - id: openrouter:moonshotai/kimi-k3.1-pro
+  #   label: Kimi K3.1 Pro
+  #   config:
+  #     apiKeyEnvar: OPENROUTER_API_KEY
+  #     max_tokens: 1000
+
+tests:
+  - vars:
+      question: In two short sentences, explain what an API key is to someone who has never used one.
+    assert:
+      - type: icontains
+        value: key
+  - vars:
+      question: Write a Python function called largest that returns the biggest number in a list without using max().
+    assert:
+      - type: contains
+        value: def largest
