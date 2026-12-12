@@ -1,0 +1,28 @@
+# Ollama Modelfile for the fine-tuned support model (Fine-Tune an LLM, Part 2).
+# Written 2026-12-12 from Ollama's Modelfile docs (docs/modelfile.mdx); not run for the video.
+# Put this file in the same folder as support-model-q8_0.gguf, then in a terminal there:
+#   ollama create support-bot
+#   ollama run support-bot
+
+# FROM: "Build from a GGUF model". The path is relative to this Modelfile.
+FROM ./support-model-q8_0.gguf
+
+# TEMPLATE: the ChatML layout from Ollama's docs, which uses the same <|im_start|> and
+# <|im_end|> markers as Qwen's chat template. The empty <think></think> block at the end
+# is what Qwen3's own template adds when thinking is switched off (enable_thinking=False,
+# in Qwen3-0.6B's tokenizer_config.json), and the training examples were laid out the
+# same way, so the model starts its reply straight away.
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+
+# Stop at the end-of-turn marker, and keep answers fairly steady.
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0.7
