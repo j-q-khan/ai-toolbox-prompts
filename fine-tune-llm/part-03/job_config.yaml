@@ -1,0 +1,83 @@
+---
+# AI Toolkit job: a pixel-art style LoRA on Z-Image. Written 2026-12-12, NOT run for the video.
+# Built from AI Toolkit's own files (github.com/ostris/ai-toolkit, main, checked 2026-12-12):
+#   - the layout and comments of config/examples/train_lora_qwen_image_24gb.yaml
+#     (there is no Z-Image example in config/examples),
+#   - the UI's default job (ui/src/app/jobs/new/jobConfig.ts),
+#   - the UI's Z-Image defaults (extensions_built_in/diffusion_models/ui.tsx, arch "zimage").
+# Base model: Tongyi-MAI/Z-Image, licence Apache 2.0 (its Hugging Face model card).
+# Dataset: 25 pictures from Angais/krea-2-pixelart-16x16-synthetic, CC0 1.0, all AI-generated.
+# Run it with AI Toolkit's CLI: python run.py config/job_config.yaml
+# or set the same values in the UI's New Job form (the values below are what the video shows).
+job: extension
+config:
+  # this name will be the folder and filename name
+  name: "pixicon_zimage_lora_v1"
+  process:
+    - type: 'diffusion_trainer'  # the job type the UI writes
+      # root folder to save training sessions/samples/weights
+      training_folder: "output"
+      device: cuda:0
+      # if a trigger word is specified, it will be added to captions of training data if it does not already exist
+      # alternatively, in your captions you can add [trigger] and it will be replaced with the trigger word
+      # Trigger words will not work when caching text embeddings (so cache_text_embeddings stays false below)
+      trigger_word: "pixicon"
+      network:
+        type: "lora"
+        linear: 32  # "Linear Rank" in the UI; the UI's default
+        linear_alpha: 32
+      save:
+        dtype: bf16  # precision to save
+        save_every: 250  # save a checkpoint every this many steps
+        max_step_saves_to_keep: 4  # how many checkpoints to keep
+        push_to_hub: false
+      datasets:
+        # datasets are a folder of images. captions need to be txt files with the same name as the image
+        # for instance 0001.png and 0001.txt
+        - folder_path: "/path/to/pixicon-dataset"  # the folder on the pod; the UI's Datasets page fills this in
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05  # will drop out the caption 5% of time
+          cache_latents_to_disk: true  # leave this true unless you have a large dataset
+          resolution: [ 512, 768, 1024 ]
+      train:
+        batch_size: 1
+        steps: 3000  # total number of steps to train; the example config says 500 - 4000 is a good range
+        gradient_accumulation: 1
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true  # need the on unless you have a ton of vram
+        noise_scheduler: "flowmatch"  # for training only
+        optimizer: "adamw8bit"
+        timestep_type: "weighted"  # the UI's Z-Image default
+        lr: 1e-4
+        cache_text_embeddings: false  # keep false so the trigger word works
+        dtype: bf16
+      model:
+        # huggingface model name or path
+        name_or_path: "Tongyi-MAI/Z-Image"
+        arch: "zimage"
+        quantize: true  # the UI's Z-Image defaults: 8-bit, low VRAM
+        qtype: "qfloat8"
+        quantize_te: true
+        qtype_te: "qfloat8"
+        low_vram: true
+      sample:
+        sampler: "flowmatch"  # must match train.noise_scheduler
+        sample_every: 250  # sample every this many steps
+        sample_start_step: 0
+        width: 1024
+        height: 1024
+        samples:
+          - prompt: "pixicon, a lantern, dark outline, plain magenta background"
+          - prompt: "pixicon, a red mushroom, dark outline, plain magenta background"
+          - prompt: "pixicon, a wooden chair, dark outline, plain magenta background"
+          - prompt: "pixicon, a teapot, dark outline, plain magenta background"
+        neg: ""
+        seed: 42
+        walk_seed: true
+        guidance_scale: 4
+        sample_steps: 30  # the UI's Z-Image default
+# you can add any additional meta info here. [name] is replaced with config name at top
+meta:
+  name: "[name]"
+  version: '1.0'

@@ -1,0 +1,18 @@
+# Captions for an AI Toolkit LoRA (written 2026-12-12, not run for the video).
+# One .txt file per picture, with the same name: 0001.png goes with 0001.txt.
+# AI Toolkit's example config: "captions need to be txt files with the same name as the image".
+# These two are the dataset's own captions (Angais/krea-2-pixelart-16x16-synthetic, CC0 1.0, AI-generated icons):
+
+0000.txt: pixel art 16x16 game icon, skull with candle, dark outline, plain magenta background
+0001.txt: pixel art 16x16 game icon, battle axe, dark outline, plain magenta background
+
+# With trigger_word: "pixicon" set in the job, AI Toolkit adds "pixicon" to each caption that lacks it,
+# so you can leave the dataset's captions as they are.
+# Or put the trigger in yourself, with AI Toolkit's [trigger] placeholder:
+
+0001.txt: [trigger], battle axe, dark outline, plain magenta background
+
+# Rules for your own captions:
+# - describe what's in the picture (the thing, its colour, the background), one picture per caption file;
+# - keep every picture in one style (Unsloth's docs: "Keep the set to one style or one subject");
+# - no people, faces or characters in this set: it's a style LoRA.
