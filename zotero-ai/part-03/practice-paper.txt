@@ -1,0 +1,8 @@
+TEST ITEM, not a real source: Practice paper about taking notes
+TEST ITEM. Made-up text, not a real source.
+
+This practice paper exists only so you can try highlighting in Zotero. Notes that point back to their source are easier to trust later. Highlight that sentence if you like.
+
+A second paragraph gives you something else to mark. Writing your own words next to a quote helps you remember why you kept it. Try a different colour here.
+
+The last paragraph is here so the page has a bit more text. When you're done practising, move this item to the Trash in Zotero and delete the test vault.
