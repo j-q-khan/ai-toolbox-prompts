@@ -1,0 +1,15 @@
+MADE-UP PRACTICE CITATIONS: NOT REAL PAPERS
+Invented for practising the five checks in ai-citation-check.txt. The authors, titles, journals and quotes are all made up.
+Every DOI here starts with 10.0000, a prefix doi.org reports as not found (checked 2026-12-12), so doi.org finds nothing and Zotero's magic wand adds nothing to your library.
+
+1. Example, T., & Placeholder, P. (2025). A made-up study of moon phases and spreadsheet errors. Journal of Imaginary Findings (not real), 12(3), 45-67. https://doi.org/10.0000/example
+   Try: check 1 (doi.org) and check 2 (Add Item by Identifier).
+
+2. Placeholder, R. (2024). Invented results on how houseplants grade essays. Practice Review of Pretend Studies (not real), 3(1), 1-9.
+   No DOI given. Try: check 3 (search the title at search.crossref.org; no result should match its title, authors and year).
+
+3. Example, T. (2023). A pretend survey of socks that vanish in the wash. Journal of Imaginary Findings (not real), 7(2), 101-110. https://doi.org/10.0000/example-3
+   The made-up quote an AI might give with it: "Ninety percent of socks vanish on Tuesdays."
+   Try: checks 1 and 2, then ask yourself where you would search for that sentence (check 5).
+
+When you're done: nothing was added to Zotero, so there is nothing to remove. If anything did appear, right-click only that one item and choose "Move Item(s) to Trash...". Delete this file whenever you like.

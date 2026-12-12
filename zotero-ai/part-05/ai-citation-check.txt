@@ -1,0 +1,55 @@
+AI CITATION CHECK: FIVE CHECKS FOR EVERY REFERENCE AN AI TOOL GIVES YOU
+Facts checked 2026-12-12 (Zotero 10.0.10), from the makers' own pages. Written for this video, not run.
+
+To keep a copy: paste this into Notepad and save it with the box called Save as type set to All files. On a Mac, open TextEdit, choose Format, then Make Plain Text, before you paste and save.
+
+WHY CHECK
+- AI tools can make up sources that look real. Anthropic's docs: "Even the most advanced language models, such as Claude, can sometimes generate text that is factually incorrect or inconsistent with the given context."
+- A failed check is a warning sign, not proof: a copying slip can fail a check too. Keep the reference out of your paper until you find the real source.
+
+FOR EACH REFERENCE
+[ ] 1. THE DOI AT DOI.ORG
+      A DOI is a paper's permanent ID. It starts with "10." and has a slash in it.
+      Copy it exactly, paste it into the box at https://www.doi.org/ and submit.
+      A real DOI opens the paper's page. Check it is the same paper.
+      "This DOI cannot be found in the DOI System." means a warning sign. First check you copied every character (doi.org lists "The DOI was copied incorrectly" as one possible reason).
+
+[ ] 2. ADD ITEM BY IDENTIFIER IN ZOTERO
+      In Zotero's toolbar, click the magic-wand button (Add Item by Identifier).
+      Paste the DOI (or an ISBN, PubMed ID or arXiv ID) and press Enter (Return on a Mac).
+      Compare the new item with the AI's version: title, authors, year, journal. All four must match.
+      Nothing added, and a "Lookup Failed" message? The identifier didn't resolve: a warning sign.
+      Added the wrong paper? Right-click only that one new item and choose "Move Item(s) to Trash...". Touch nothing else in your library.
+
+[ ] 3. NO IDENTIFIER? SEARCH CROSSREF
+      Search the exact title at https://search.crossref.org/
+      Look for one result whose title, authors and year all match.
+      None? Try the first author's surname plus a few unusual words from the title.
+      Still none? Leave it out of your paper for now.
+
+[ ] 4. RETRACTED?
+      A retracted paper is one its journal has withdrawn.
+      Zotero checks your items against Retraction Watch data. A retracted item is flagged in the items list, with a warning at the top of the item pane, and Zotero warns you before you cite it with its word processor plugin.
+      This works only for items with a DOI or PMID (in the DOI field, or in Extra as "DOI:", "PMID:" or "PubMed ID:").
+
+[ ] 5. OPEN THE PAPER AND FIND THE SENTENCE
+      Search the paper for the exact sentence or claim the AI quoted.
+      Not there? Don't cite this paper for that claim.
+
+ASK THE AI FOR PROOF UP FRONT (add this to your prompt)
+For every source you cite, give its DOI and one exact quote from it that supports the claim. If you can't find a real source with such a quote, say "I don't know" instead of guessing.
+
+- Anthropic's docs suggest having Claude "cite quotes and sources for each of its claims", and: "If it can't find a quote, it must retract the claim."
+- They also say: "although these techniques significantly reduce hallucinations, they don't eliminate them entirely." So still run the five checks.
+
+MANY DOIS AT ONCE
+- Paste several identifiers into the magic wand at once, separated by spaces, commas or line breaks. Then compare each new item.
+
+Sources (checked 2026-12-12):
+- https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations
+- https://www.doi.org/
+- https://www.zotero.org/support/adding_items_to_zotero
+- https://search.crossref.org/
+- https://www.zotero.org/blog/retracted-item-notifications/
+- https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/
+- https://www.zotero.org/support/collections_and_tags
