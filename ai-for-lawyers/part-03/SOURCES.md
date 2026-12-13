@@ -1,6 +1,6 @@
 # Sources: AI for Lawyers: AI Agents and Automation for Law Firms
 
-Part 3 of the AI for Lawyers series. Checked 2026-12-12.
+Part 3 of the AI for Lawyers series.
 
 - State Bar of California, Practical Guidance (re-fetched 2026-12-12, PDF text extracted locally; "APPROVED BY THE STATE BAR BOARD TRUSTEES ON MAY 14, 2026"): https://www.calbar.ca.gov/Portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf
 - Mata v. Avianca, No. 22-cv-1461 (PKC), opinion and order on sanctions, June 22, 2023 (fact sheet [F], a dated court order): https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_1.pdf
@@ -13,4 +13,9 @@ Part 3 of the AI for Lawyers series. Checked 2026-12-12.
 - Paperless-ngx README (re-read 2026-12-12): https://github.com/paperless-ngx/paperless-ngx
 - n8n legal ops templates README (re-read 2026-12-12): https://github.com/lorenzespinosa/n8n-legal-ops-templates
 
-Images (guide/ai-for-lawyers-images/CREDITS.md): docassemble-playground.png and docassemble-document-ready.png (docassemble.org, CC BY 3.0, Jonathan Pyle), lexdays-deadline.png (DoGood-Studio/legal-deadline-calculator, AGPL v3) and paperless-documents.png (paperless-ngx/paperless-ngx, GPL v3). Every other screen is drawn for this video.
+## Images
+
+- docassemble-playground.png: https://docassemble.org/img/playground.png (CC BY 3.0, docassemble.org by Jonathan Pyle (docassemble))
+- docassemble-document-ready.png: https://docassemble.org/img/examples/attachment-simple.png (CC BY 3.0, docassemble.org by Jonathan Pyle (docassemble))
+- paperless-documents.png: https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/main/docs/assets/screenshots/documents-smallcards.png (GPL v3, paperless-ngx/paperless-ngx by Paperless-ngx contributors)
+- lexdays-deadline.png: https://raw.githubusercontent.com/DoGood-Studio/legal-deadline-calculator/main/docs/images/hero-light.png (AGPL v3, DoGood-Studio/legal-deadline-calculator by DoGood Studio (lexdays contributors))
