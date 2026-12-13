@@ -1,0 +1,18 @@
+# Build prompt: check a machine against Vast.ai's host minimums (Rent a GPU for AI, Part 5)
+
+Paste everything below the line into Claude Code or another assistant that can run commands on your computer. It compares a machine against Vast.ai's published minimum requirements for a verified host, from numbers you type in and, only if you say yes and the machine runs Linux, a few read-only commands. It installs nothing, changes nothing, never touches your router and never asks for a Vast.ai key.
+
+---
+
+Use this in Claude Code or any A.I. assistant that can run commands on my computer. Written from the pages in the checklist's Sources, checked 2026-12-13. Nothing here was run for the video.
+
+Goal: find out, before I set anything up, whether a machine I own meets Vast.ai's published minimum requirements for a verified host, and write the result as a dated table with what's missing.
+Steps, in order:
+1. Make a new empty folder called `vast-ai-host-check` in my home folder, and work only inside it. Tell me its full path.
+2. Ask me whether the machine I'm checking is the one you're running on, and which operating system it runs. If it's this machine and it runs Linux, ask me before running anything, then run only these read-only commands, one at a time, and show me each output: `cat /etc/os-release`, `nproc`, `free -g`, `lsblk -d -o NAME,SIZE,ROTA,TYPE`, `df -h /`, and, only if the `nvidia-smi` command exists, `nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv`. If any command is missing or fails, note it and go on. If it's another machine or not Linux, run nothing and ask me for the same facts instead.
+3. Ask me, one at a time, and accept "don't know" for any of them: my download and upload speeds in Mbps (from my provider or a speed test I run myself); whether the machine is on a wired connection; whether my internet provider gives me my own public IPv4 address or a shared one (CGNAT), and if I don't know, tell me to ask my provider rather than guessing; how many ports I could forward per GPU on my router; whether this machine is the computer I use every day.
+4. Copy `vast-ai-host-checklist.md` (it comes with this prompt, in the files linked from the video's description; if you can't find it, ask me for its path) into `vast-ai-host-check/`, and use its "Minimums to be verified" table as the list to check against. Don't fetch any web page.
+5. Write `vast-ai-host-check/result.md`: today's date, a table with one row per minimum (the requirement, the value from the checklist, my machine's value, and Meets / Doesn't meet / Unknown), then a short list of what's missing. Add these notes under it, word for word: "Meeting the minimums makes a machine eligible for verification; Vast.ai says it does not guarantee it. Vast.ai says earnings cannot be guaranteed. A machine behind CGNAT or a shared ISP IP cannot be used for hosting. Renters run their own code on a hosting machine, with network access: keep it on its own network, and don't host on the computer you use every day."
+6. If my answer to "the computer I use every day" was yes, say so plainly at the top of the result, with the checklist's reasons.
+Safety: work only inside `vast-ai-host-check`. Run only the read-only commands in step 2, and only after I say yes. Don't install, update or uninstall anything, don't run Vast.ai's installer, don't change the network, firewall or router, and don't sign up or list anything. Never ask for, read or store a Vast.ai API key or any other key or password. If a step fails, stop, say what failed and leave nothing half-written outside the folder.
+Output: the folder path, the result table, and the list of what's missing.
