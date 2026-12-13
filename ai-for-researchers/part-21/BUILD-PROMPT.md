@@ -1,0 +1,16 @@
+# Claude build prompt: AI for Psychology (Part 21)
+
+Paste this into Claude Code in a new, empty test folder. It writes a tiny jsPsych experiment, fixed to one release, that runs in your own web browser from a test folder of its own, with invented stimuli and a plain checklist for the first run. Nothing is installed, and no data is saved or sent anywhere; the results only show on your own screen.
+
+Goal: make a safe test folder for jsPsych (a free, open-source JavaScript framework, MIT licence, for behavioural experiments that run in a web browser) so I can try one short reaction-time task on myself, with invented stimuli, before I build anything real.
+Inputs: none from me. Use only jsPsych's own pages (https://github.com/jspsych/jsPsych, https://github.com/jspsych/jsPsych/releases, https://www.jspsych.org/latest/tutorials/hello-world/ and https://www.jspsych.org/latest/tutorials/rt-task/) and the npm registry's page for the jspsych package, and no data or results of mine.
+Steps, in order:
+1. Check the folder is empty apart from this conversation's files. If experiment.html, README-FIRST.md or FIRST-RUN.md already exists, stop and tell me.
+2. Read the hello world and reaction time tutorials and the releases page. Fix jsPsych to release 8.5.0 (checked 2026-12-13) in every line that loads it, and fix each plugin to the exact version the tutorials or the npm registry give for use with that release. Never "latest" or an unpinned address, never a pre-release. If the pages disagree, stop and tell me instead of guessing.
+3. Write experiment.html: a reaction-time task in the shape of the reaction time tutorial, with a welcome screen, one instruction screen, eight trials of two invented coloured circles (press F for one colour, J for the other), and an end screen. Put a comment above each part saying what it does. At the end, show the data on screen only; don't save a file, don't send anything to a server and don't ask for a name, age or any other personal detail.
+4. In README-FIRST.md, say in plain words where each library file is loaded from (the pinned address), that the page needs an internet connection the first time for that reason unless I download the release files into this folder, and how to open experiment.html in a web browser by double-clicking it.
+5. Write FIRST-RUN.md: a numbered checklist, in my words to tick off: which jsPsych release and plugin versions I used; that I ran it on myself only; that the data appeared on screen at the end and nothing was saved or sent; what each column in that data means, in one line each, taken from the tutorials; and what I would check before using it with real participants (my ethics approval, where the data would be stored, and my institution's rules for online studies).
+6. At the end of FIRST-RUN.md, write: "This is a test on invented stimuli. Real participants only once your ethics approval covers the study, and never send their data to a tool your institution hasn't approved."
+7. Don't install anything, don't run a server and don't open a browser yourself. I'll do it myself.
+Safety: invented stimuli only; nothing installed or run; one fixed release; no data of mine or anyone else's; don't overwrite any file.
+Output: experiment.html, README-FIRST.md and FIRST-RUN.md in this folder, and a three-line note saying what you made and how to use it.
