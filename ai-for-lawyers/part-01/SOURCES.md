@@ -1,6 +1,6 @@
 # Sources: AI for Lawyers: Legal Research and Drafting Without Fake Cases
 
-Part 1 of the AI for Lawyers series. Checked 2026-12-12.
+Part 1 of the AI for Lawyers series.
 
 - Mata v. Avianca, No. 22-cv-1461 (PKC), opinion and order on sanctions, June 22, 2023 (fact sheet [F], a dated court order): https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_1.pdf
 - Noland v. Land of the Free, L.P., No. B331918, filed 9/12/25 (fact sheet [F], a dated court opinion): https://www4.courts.ca.gov/opinions/archive/B331918.PDF
@@ -17,4 +17,7 @@ Part 1 of the AI for Lawyers series. Checked 2026-12-12.
 - CiteWarden README (re-read 2026-12-12): https://github.com/umar418/citewarden
 - us-eli-mcp README (re-read 2026-12-12): https://github.com/matematicsolutions/us-eli-mcp
 
-Images (guide/ai-for-lawyers-images/CREDITS.md): courtlistener-search-notes.png (cropped to the search bar) and courtlistener-api-v4.png, both from freelawproject/courtlistener, AGPL v3, by Free Law Project. Every other screen is drawn for this video.
+## Images
+
+- courtlistener-search-notes.png: https://raw.githubusercontent.com/freelawproject/courtlistener/main/cl/assets/static-global/png/screenshots/notes_tab.png (AGPL v3, freelawproject/courtlistener by Free Law Project)
+- courtlistener-api-v4.png: https://raw.githubusercontent.com/freelawproject/courtlistener/main/cl/assets/static-global/png/api_setup_container.png (AGPL v3, freelawproject/courtlistener by Free Law Project)
