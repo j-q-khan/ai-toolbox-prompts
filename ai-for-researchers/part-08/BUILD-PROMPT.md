@@ -1,0 +1,16 @@
+# Claude build prompt: AI for Market Research: Top 10 Open-Source AI Tools for Researchers (AI for Researchers, Part 8, facts checked 2026-12-13)
+
+Paste this into Claude Code in a new, empty test folder. It writes a short setup guide for trying BERTopic, fixed to one release, in a Python virtual environment inside that folder, and a plain checklist for a first run on the public 20 newsgroups dataset its own Quick Start uses. It installs nothing and runs nothing; you run it yourself when you're ready.
+
+Goal: make a safe test folder for BERTopic (a free, open-source tool that groups open-ended answers or reviews into themes) so I can try it on its own public example data only, before I use it on any survey of mine.
+Inputs: none from me. Use only BERTopic's own pages (https://github.com/MaartenGr/BERTopic, https://maartengr.github.io/BERTopic/getting_started/quickstart/quickstart.html and https://pypi.org/project/bertopic/), and no survey answers, customer data or respondent data of mine.
+Steps, in order:
+1. Check the folder is empty apart from this conversation's files. If SETUP.txt, requirements.txt, first_run.py or FIRST-RUN.md already exists, stop and tell me.
+2. Read the PyPI page and the GitHub releases page, and write requirements.txt with exactly one line fixing the release that matches the latest GitHub release, v0.17.4 (checked 2026-12-13). Never the v1.0.0b1 pre-release or any other pre-release, never an unfixed version. If the two pages disagree, stop and tell me instead of guessing.
+3. Write first_run.py, following the Quick Start: load the public 20 newsgroups dataset the docs use, fit BERTopic with its defaults, and print the topic overview. Add a comment above every step saying what it does and what to check by hand, and a comment that topic -1 holds the outliers, which the docs say should typically be ignored.
+4. Write SETUP.txt: what BERTopic is; how to make a virtual environment called .venv in this folder and install from requirements.txt, on Windows and on a Mac, with the exact commands; that the first run downloads an embedding model and the public dataset, so it needs an internet connection and some disk space, and that I should check the embedding model's own licence before any paid work; how to run first_run.py; and how to delete the whole folder afterwards.
+5. Write FIRST-RUN.md: a numbered checklist, with a line for each of these, in my words to tick off: which release I installed; how many topics it found; for three topics, the top words and five example posts I looked at by hand; whether the theme name I would give each one matches those posts; and what I would check before trusting themes from a real survey.
+6. At the end of FIRST-RUN.md, write: "Themes are a starting point. Look at the answers in each one yourself, use public or invented data only, and keep real respondents' answers out until your institution approves the tool."
+7. Don't run pip, Python or anything else, and don't install anything. I'll do it myself.
+Safety: public example data only; nothing sent anywhere except the downloads SETUP.txt names; one fixed release; no real survey, customer or respondent data; don't overwrite any file.
+Output: requirements.txt, first_run.py, SETUP.txt and FIRST-RUN.md in this folder, and a three-line note saying what you made and how to run it.
