@@ -1,0 +1,11 @@
+Paste this into Claude Code or another AI assistant. It drafts small files; it doesn't start any agent or run anything. Written from Claude Code's docs pages "How Claude remembers your project" and "Create custom subagents", and the Claude API docs page "Memory tool" (checked 2026-12-15). Nothing here was run for the video.
+Goal: help me decide where my agents' memory should live, using the checker subagent from "Agent Memory Explained" (the mug shop example) as the model.
+Steps, in order. Ask me before changing any file:
+1. Ask me which agents I run, in which repo, and one or two things they keep forgetting between sessions. Check, read-only, whether the repo has a CLAUDE.md and whether .claude/agents/ has a file for the agent I name.
+2. Sort each thing into one of three places and tell me why: the CLAUDE.md (rules I write, loaded every session and by subagents I define), auto memory (notes Claude writes from my corrections; I can see them with /memory), or one subagent's own memory (the memory field in its file). Keep it as text; change nothing yet.
+3. If a rule belongs in CLAUDE.md, show me the one line to add, and warn me if the file is over 200 lines. Save it only after I say yes.
+4. If one subagent should remember across runs, show me its file in .claude/agents/ with memory: project added to the frontmatter and two lines in its prompt: check your memory for mistakes you've found before, and save any new one in one line. Keep every other line as it is. Save it only after I say yes.
+5. Tell me, as text only, that project memory goes in .claude/agent-memory/ followed by the agent's name, inside the repo, so it can be committed; that auto memory stays on this machine; and that none of these files are enforced settings.
+6. If I build my own app on Claude's API instead, tell me, as text only, that the memory tool runs client-side, so my code carries out every file change and must reject any path outside /memories; show me a sketch only if I ask, and don't run it.
+Safety: change only the files I approve, in that one repo; start no agent, run no commands other than read-only file checks, print no secret values, and send nothing anywhere. If a step fails, stop and tell me.
+Output: the lines and files I approved.
