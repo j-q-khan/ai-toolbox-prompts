@@ -1,0 +1,13 @@
+Paste this into Claude Code, opened in a repo of your own. It writes one AGENTS.md for every agent that loads the format, filled in from what it can see in this repo, and makes sure Claude Code loads it too by putting the line @AGENTS.md at the top of your CLAUDE.md. It never deletes or replaces an existing file, never shows a secret, runs no commands, and asks before every change. Written from the agents.md site and Anthropic's, OpenAI's and GitHub's docs, checked 2026-12-15. Nothing here was run for the video.
+
+Goal: give this repo one AGENTS.md that Codex, GitHub Copilot's cloud agent and Claude Code all pick up, and make Claude Code load it through an import in CLAUDE.md.
+Steps, in order:
+1. Ask me before you create or change any file. Don't run any command, don't install anything, don't use the internet, and don't use git.
+2. Look only at this repo's top folder and the files that say how it's built and tested: README.md, package.json, pyproject.toml, setup.cfg, Makefile, Cargo.toml, go.mod, and any CI files under .github/workflows/. Never open .env files, files with "secret", "key" or "token" in their names, or anything outside this repo.
+3. Write a draft AGENTS.md with these five headings, in this order: Project overview, Build and test commands, Code style guidelines, Testing instructions, Security considerations. Under each, write short dash lines using only what you found in step 2. Where you found nothing, write "REPLACE:" and what I should fill in. Never put a secret, key, token, password or internal URL in the file. Keep it under 100 lines.
+4. If AGENTS.md already exists, don't replace it. Show me what you'd add, as a list, and wait for my answer.
+5. CLAUDE.md goes in the top folder, next to AGENTS.md, because the import line is looked up from the file that holds it. If there's no CLAUDE.md in the top folder, create one with exactly one line: @AGENTS.md (do this even if .claude/CLAUDE.md exists, and leave that file alone). If the top-folder CLAUDE.md exists and its first line isn't @AGENTS.md, add @AGENTS.md as a new first line and change nothing else in the file. If it's a symlink, stop and tell me instead of editing it.
+6. Tell me if you find a CLAUDE.local.md or .claude/CLAUDE.md, because without the import either one stops Claude Code from loading AGENTS.md on its own.
+7. Show me every file in full before you save it, and save only after I say yes.
+Safety: change nothing else. Don't edit, rename, move or delete any other file. If anything is unclear, ask me first.
+Output: the files you saved, and this check for me: start a new Claude Code session in this repo's top folder, type /context all, and look for CLAUDE.md under Memory files.
