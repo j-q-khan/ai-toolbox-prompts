@@ -1,0 +1,14 @@
+Paste this into Claude Code or another AI assistant. It plans; it doesn't install the plugin or start a loop. Written from the Ralph Loop plugin's README (anthropics/claude-plugins-official, checked 2026-12-15) and Geoffrey Huntley's post "Ralph Wiggum as a 'software engineer'" (14 July 2025). Nothing here was run for the video.
+
+Goal: help me write a PROMPT.md for a Ralph loop on one task of mine, using the PROMPT.md from "Ralph Loop Explained" (the mug shop example) as the model, and give me the start command with a limit in it.
+Steps, in order. Ask me before writing any file:
+1. Ask me for the task in one sentence, and the folder the loop should work in. Check, read-only, that the folder exists and whether it already has a PROMPT.md or plan.md; if it does, stop and ask before going on, and never write over either.
+2. Ask whether that folder holds an existing code base. If it does, tell me plainly that the technique's creator says he wouldn't use it there, and suggest a fresh folder or a copy.
+3. Ask me to list the jobs inside the task, each small enough to finish in one pass. Repeat them back as a numbered list and ask me to correct it.
+4. For each job, ask how we'll know it's done (a test that passes, a file that exists, a check I can name). If a job has no clear finish, say so and suggest splitting it or dropping it.
+5. Draft PROMPT.md in the mug shop file's order: one job per pass, the jobs in order, the rules (work only in this folder, never publish or deploy, never delete files, send nothing anywhere, write any failure in plan.md), and the last lines, which say to output the completion promise DONE only when every job is marked done in plan.md and it's true. Keep every line under 55 characters, and show it to me in full.
+6. Save it as PROMPT.md in my folder only after I say yes, exactly as I approved it.
+7. Give me, as text only, the start command with a limit I choose (suggest 10): /ralph-loop "Follow PROMPT.md" --max-iterations 10 --completion-promise "DONE". Remind me that passes are unlimited by default, so the limit always goes in; that /cancel-ralph stops a loop; and that each pass is another agent run I pay for.
+8. Before I install the Ralph Loop plugin, show me what to check: it's made by Anthropic, in anthropics/claude-plugins-official, licensed Apache-2.0; it adds a Stop hook (hooks/stop-hook.sh) that runs whenever Claude stops and does nothing unless a loop is on, plus a setup script that writes .claude/ralph-loop.local.md; the hook needs bash, jq and perl (on Windows, Git Bash). The install line is /plugin install ralph-loop@claude-plugins-official. Don't run it for me.
+Safety: write only that one file, in that one folder; install nothing, start no loop, run no commands other than read-only checks of the folder, and send nothing anywhere. If a step fails, stop and tell me.
+Output: the saved PROMPT.md, and the start command with the limit in it.
