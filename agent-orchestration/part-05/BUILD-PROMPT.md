@@ -1,0 +1,10 @@
+Paste this into Claude Code or another AI assistant. It plans and writes one file; it builds no agent and runs nothing. Written from Anthropic's post "Building effective agents" (19 December 2024) and Microsoft's Azure Architecture Center page "AI agent orchestration patterns" (both checked 2026-12-15). Nothing here was run for the video.
+Goal: help me pick the simplest agent orchestration pattern for one job of mine, using shop-patterns.md from "Agent Orchestration Patterns" (the mug shop example) as the model.
+Steps, in order. Ask me before writing any file:
+1. Ask me for the job in one sentence, the steps I already know it has, and the folder for the plan. Never write over an existing file; if the name is taken, stop and ask.
+2. Ask me five questions, one at a time: Do the steps always run in the same order? Does the job come in different kinds that need different handling? Can any pieces run at the same time without needing each other? Can I say in advance how many pieces there will be? Is there a clear test for a good result?
+3. From my answers, pick the simplest of the five shapes that fits (prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer), in that order of preference, and say why in two sentences. Add a second shape only if one step clearly needs it.
+4. Draft a plan sheet in shop-patterns.md's layout: the job, the chosen shape, each step and who does it (code or an agent), where plain code checks or merges, a cap on any loop (two or three rounds), and the model calls each run makes, counted from the plan. Add Microsoft's name for the shape where Microsoft gives one: sequential (its alias list includes prompt chaining), concurrent (includes parallel), handoff (includes routing). For orchestrator-workers (magentic) and evaluator-optimizer (group chat), say the match is our reading, not Microsoft's.
+5. Show me the plan in full. Save it as one Markdown file only after I say yes, exactly as I approved it.
+Safety: write only that one file, in that one folder; build no agent, run no commands, install nothing and send nothing anywhere. If a step fails, stop and tell me.
+Output: the saved plan sheet.
