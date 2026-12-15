@@ -1,0 +1,5 @@
+.env
+.env.local
+
+# Example from "Parallel Agents in Claude Code". The shop is invented.
+# From Claude Code's docs, 2026-12-15. Not run.
