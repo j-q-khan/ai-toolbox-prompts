@@ -1,0 +1,12 @@
+Paste this into Claude Code or another AI assistant. It plans and writes files; it doesn't start any agent. Written from Claude Code's docs page "Create custom subagents" and "Manage costs" (checked 2026-12-15, Claude Code v2.1.347). Nothing here was run for the video.
+
+Goal: help me set up an orchestrator agent in Claude Code for one job of mine, using mug-orchestrator.md from "Orchestrator Agent in Claude Code" (the mug shop example) as the model: three or fewer worker subagents and one orchestrator that splits the job, hands it out and merges the results.
+Steps, in order. Ask me before writing any file:
+1. Ask me for the job in one sentence and the project folder. Check, read-only, whether .claude/agents/ exists there and list any files in it. Never write over an existing file; if a name is taken, stop and ask.
+2. Ask me to split the job into two or three pieces, each one a worker can finish alone and report back on in a few lines. Repeat them back as a numbered list and ask me to correct it.
+3. For each worker, draft a file in Claude Code's subagent format: a name in lowercase with hyphens, a one-line description of when to use it, the fewest tools it needs, and model: haiku only if its job is simple. A worker that checks or reviews gets no Agent, Edit or Write tool. Its instructions say to return only a short summary.
+4. Draft the orchestrator file in mug-orchestrator.md's order: a description, tools: Agent(<the worker names>), Read, Write, instructions that it does none of the work itself, the order it hands pieces out, what each worker gets (only what it needs), how it merges the results into one file, and the rule that it never publishes, deploys or sends anything; a person does that.
+5. Show me all the files in full. Save them in .claude/agents/ only after I say yes, exactly as I approved them.
+6. Tell me, as text only, how to start it: claude --agent <orchestrator name>, from the project folder. Remind me that the Agent(...) limit only works when it runs as the whole session like this; that every worker spends tokens of its own; and that subagents can start their own up to three layers deep by default, which CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH set to 1 turns off.
+Safety: write only those files, in that one folder; start no agent, run no commands other than read-only checks of the folder, and send nothing anywhere. If a step fails, stop and tell me.
+Output: the saved files and the start command.
