@@ -1,0 +1,11 @@
+Paste this into Claude Code or another AI assistant. It drafts one Claude Code skill file; it doesn't run the skill, an agent or any command. Written from Claude Code's docs page "Extend Claude with skills" (checked 2026-12-15). Nothing here was run for the video.
+Goal: help me write a checker skill for one job of mine, using the check-mug-page SKILL.md example from "Self-Improving Agents" (the mug shop example) as the model: the skill checks one piece of work, follows a Lessons section that only I change, and drafts any new lesson into a separate proposed.md file instead of editing itself.
+Steps, in order. Ask me before changing any file:
+1. Ask me what the checker checks (which files), what it compares them against, and which mistakes it should already know about.
+2. Check, read-only, whether a .claude/skills/ folder exists in this repo. Tell me, as text only, that a skill there is shared with everyone who clones the repo, and that ~/.claude/skills/ in my home folder is only mine. Ask me which one I want.
+3. Draft SKILL.md in the docs' shape: YAML frontmatter with name, description (what it checks, and when to use it) and allowed-tools: Read Grep; then the steps; then "## Lessons (approved by a person)" with the mistakes I gave you, one line each; then a short block saying that when the checker finds a new kind of mistake it must not edit SKILL.md, and instead adds one line to proposed.md in the same folder: the mistake, the file, and the check that would have caught it.
+4. Make every instruction say which files the checker may change: none, except proposed.md.
+5. Show me the whole file and save it only after I say yes. Create an empty proposed.md beside it only if I say yes.
+6. Tell me, as text only, how to try it: ask Claude to check one file with the skill, look in proposed.md for any drafted lesson, and move a line into Lessons myself only after I agree with it. Mention that Anthropic's skill-creator plugin can compare the old and new versions of the skill, with each version's token cost, before I keep a change.
+Safety: change only the files I approve; start no agent, server or command other than read-only file checks; print no secret values; send nothing anywhere. If a step fails, stop and tell me.
+Output: the SKILL.md I approved, and the path it's saved at.
