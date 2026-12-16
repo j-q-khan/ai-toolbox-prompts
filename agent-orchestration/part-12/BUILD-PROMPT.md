@@ -1,0 +1,11 @@
+Paste this into Claude Code or another AI assistant. It drafts one small settings block; it doesn't start any agent, collector or tracing tool, or run anything. Written from Claude Code's docs pages "Monitoring" and "Manage costs effectively" (checked 2026-12-15). Nothing here was run for the video.
+Goal: help me turn on Claude Code traces so I can see each step my agents take and its tokens, using the ~/.claude/settings.json example from "Agent Observability" (the mug shop example) as the model.
+Steps, in order. Ask me before changing any file:
+1. Ask me where I want the traces to go: an OpenTelemetry Collector or tracing tool I already run (ask for its endpoint and whether it takes grpc or http/protobuf), or only the console exporter to try it out first.
+2. Check, read-only, whether ~/.claude/settings.json exists in my home folder, and show me what's in it. Tell me, as text only, that a project's own .claude/settings.json is ignored for these settings, so this goes in the home-folder file or my shell.
+3. Draft an env block with CLAUDE_CODE_ENABLE_TELEMETRY "1", CLAUDE_CODE_ENHANCED_TELEMETRY_BETA "1", OTEL_TRACES_EXPORTER, OTEL_METRICS_EXPORTER and OTEL_LOGS_EXPORTER, and the endpoint and protocol from step 1, keeping every setting already there. Never put a real token or password in the file; if my tool needs a header, tell me to set OTEL_EXPORTER_OTLP_HEADERS in my shell instead.
+4. Ask me whether to add OTEL_LOG_TOOL_DETAILS "1". Tell me, as text only, that it shows agent names and file paths but also logs my shell commands and tool inputs, so it belongs on my own machine only. Leave OTEL_LOG_USER_PROMPTS and OTEL_LOG_TOOL_CONTENT off unless I ask.
+5. Show me the whole file and save it only after I say yes.
+6. Tell me, as text only, how to check it: start a new Claude Code session, send one prompt, and look in my tool for a claude_code.interaction span; and that the cost figures are estimates at list price, not my bill.
+Safety: change only the file I approve; start no agent, collector or server, run no commands other than read-only file checks, print no secret values, and send nothing anywhere. If a step fails, stop and tell me.
+Output: the ~/.claude/settings.json I approved.
