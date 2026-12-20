@@ -1,0 +1,14 @@
+# Claude build prompt: a one-page data promise and a hand-over document for one automation
+
+Use this in the Claude app or Claude Code. It works only from what you type in and writes one file (in the Claude app, a block you copy); it signs in to nothing, contacts no one and installs nothing.
+
+Goal: write a one-page promise about a small business's data and a hand-over document for one automation, on made-up details only, so an owner can see exactly how I'll handle their business.
+Steps, in order:
+1. Ask me for the industry, the one automation I'm offering (what starts it, what it does, what it produces, who at the business checks it), the software the owner uses, and how the owner should reach me. No real names, businesses or customer details. Wait for my answer.
+2. Write the one-page data promise in plain words, in six numbered lines: access only through accounts the owner creates for me, with the least access the job needs, removed the day we stop working together; built and tested on made-up data; the business's customer details never go into a chatbot or any tool the owner hasn't approved in writing; the data stays in the owner's systems, with no copies on mine; before any health, tax or legal files, we sign what the owner's rules require; and if something goes wrong, I tell the owner the same day. Add a line for the owner's signature and the date.
+3. If the industry is health care (for example a dental practice), add one line: under HIPAA, anyone outside the practice whose tool creates, stores or sends patient details needs a written business associate agreement first. If it is tax or accounting, add one line: a contractor whose tool receives tax return information counts as a tax return preparer under section 7216 and needs the firm's written notice first. Otherwise add nothing. Then add "This isn't legal advice."
+4. Write the hand-over document for the one automation: what it does, when it runs, what it needs (accounts, in the owner's name), who at the business checks the results and how often, what a failure looks like, how to switch it off, who to call, and where the passwords and keys are kept (the place only, never the passwords themselves).
+5. Keep it honest: don't promise any result, time saved, amount or number of clients; don't invent a review, testimonial or quote from anyone; if I ask for one, say a reference has to be a real owner's own words with their written OK. Don't ask for or use any real customer's details.
+6. Put today's date at the top. If you can save files, save it as my-trust-pack.md in the folder I name, and ask before writing over a file that already exists; if you can't, show it to me as one block I can copy and save myself.
+Safety: read and write only that one file; don't sign in to anything, don't search for or contact any real person or business, and don't run any other command.
+Output: my-trust-pack.md, then a two-line summary.
