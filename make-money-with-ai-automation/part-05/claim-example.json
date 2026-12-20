@@ -1,0 +1,28 @@
+{
+  "carrier": "Cedar Run Trucking (made up)",
+  "broker": "Pinegate Logistics (made up)",
+  "load_number": "4471",
+  "stop_type": "Receiver",
+  "facility": "Dock 14, made-up warehouse",
+  "appointment": "2026-12-18 8:00 am",
+  "events": [
+    {"event": "Arrived", "time": "2026-12-18 8:02 am", "source": "form start (phone clock)"},
+    {"event": "Arrived", "time": "2026-12-18 8:02 am", "source": "arrival.jpg (time saved in the photo, same phone)"},
+    {"event": "Arrived", "time": "2026-12-18 8:03 am", "source": "ODK Central, time the form was received"},
+    {"event": "Left", "time": "2026-12-18 1:17 pm", "source": "form start (phone clock)"},
+    {"event": "Left", "time": "2026-12-18 1:16 pm", "source": "departure.jpg (time saved in the photo, same phone)"},
+    {"event": "Left", "time": "2026-12-18 1:18 pm", "source": "ODK Central, time the form was received"}
+  ],
+  "free_time": "2 hours (made up)",
+  "detention_starts": "from arrival (made up)",
+  "rate": "40 USD an hour (made up)",
+  "cap": "200 USD (made up)",
+  "time_at_facility": "5 h 15 m",
+  "time_past_free_time": "3 h 15 m",
+  "amount": "130 USD (3.25 h x 40 USD an hour; cap not reached)",
+  "calc_note": "Worked out by the workflow's own steps from the form times; the owner checked it against the rate confirmation.",
+  "photos": [
+    {"file": "arrival.jpg", "taken": "2026-12-18 8:02 am", "location_saved": "yes"},
+    {"file": "departure.jpg", "taken": "2026-12-18 1:16 pm", "location_saved": "yes"}
+  ]
+}
