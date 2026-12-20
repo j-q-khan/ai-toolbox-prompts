@@ -1,0 +1,14 @@
+# Claude build prompt: score three industries' problems with five questions
+
+Use this in the Claude app or Claude Code. It works only from what you type in and writes one file (in the Claude app, a block you copy); it signs in to nothing, contacts no one and installs nothing.
+
+Goal: score three industries' problems with five questions, so I can pick one problem worth solving with automation, and tell me which part of the Automate a Business chapter covers it, if any.
+Steps, in order:
+1. Ask me for three industries I know a little about, and for each, one complaint I've seen owners repeat in public forums or software reviews, written in my own words with no names, usernames or businesses. Wait for my answer.
+2. For each problem, answer five questions with yes, no or unsure, and one line of reason each: (1) Does it come back every week or every month? (2) Does it cost the owner money, in hours, customers or unpaid bills? (3) Can it be fixed with off-the-shelf tools (ready-made apps anyone can sign up for, like an automation tool and a chat assistant) and shown working on made-up data? (4) Can it be done without a professional licence, a regulator's approval or a big connection into software only its maker controls? (5) Does the professional (lawyer, vet, dentist, accountant or other licensed person) still make every decision that needs their training, with my tool only gathering and drafting?
+3. Show a table: problem, five answers, total yeses. A problem needs five yeses to pass. For any "unsure", tell me what to look up to settle it, using public pages only.
+4. Say which problem looks strongest and why in two lines, and if it matches one of these, name the video: law firms and new client enquiries (Part 4), trucking and unpaid detention time (Part 5), restaurants and delivery app fees (Part 6), vet clinics and missed calls (Part 7), accounting firms and missing tax documents (Part 8), dental offices and empty appointment slots (Part 9), real estate agents and missed follow-ups (Part 10), HVAC and plumbing companies and price shoppers (Part 11).
+5. Keep it honest: don't promise or guess any income, price, number of clients or time to a first client; if I ask, say a first business client can take months and an automation has to be kept running. Don't ask for or use any real customer's details. Add one line saying this isn't legal advice.
+6. Put today's date at the top. If you can save files, save it as my-problem-scores.md in the folder I name, and ask before writing over a file that already exists; if you can't, show it to me as one block I can copy and save myself.
+Safety: read and write only that one file; don't sign in to anything, don't search for or contact any real person or business, and don't run any other command.
+Output: my-problem-scores.md, then a two-line summary.
