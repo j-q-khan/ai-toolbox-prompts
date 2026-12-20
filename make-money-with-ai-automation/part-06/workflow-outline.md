@@ -1,0 +1,16 @@
+# Workflow outline: true take-home per app (2026-12-20)
+
+From "How to Make Money with AI Automation: Restaurants and Delivery App Fees (Part 6)".
+Test with made-up files only. Every account is the restaurant's own. This isn't legal advice; the report shows fees, it doesn't lower them.
+
+1. **Reminder (n8n Schedule Trigger, Months interval).** On the 2nd of each month, n8n emails the owner: save last month's payout file from each delivery app and the till's sales file into the month's folder on the restaurant's computer. The dish-cost list (dish_costs.csv) is filled in once and updated when prices or portions change.
+2. **Tidy (csvkit, on the restaurant's computer).** A short script runs csvstat on each new file (a missing week shows in the date range), csvcut -n to list columns, and csvcut -C to drop any column with customer names, phone numbers or delivery details. Originals stay untouched; the script works on copies.
+3. **Match and sum (DuckDB, on the restaurant's computer).** The same script runs take-home.sql: every match by app and order number and every sum happen here, and the results go to the out folder. Why a script and not n8n: n8n's Execute Command node is disabled by default from n8n 2.0, and with n8n in Docker a command runs inside the n8n container, which has no DuckDB. Run the script by hand or with the computer's own task scheduler. If n8n should pick up the results, save them where its Read/Write Files from Disk node may look (from n8n 2.0 that's ~/.n8n-files unless N8N_RESTRICT_FILE_ACCESS_TO says otherwise).
+4. **Explain the fees (n8n → Claude).** n8n sends only out/fee_lines.csv, the app's own fee notes the owner pasted in once, and out/unmatched.csv with nearby ticket numbers, to Claude (a small model such as Claude Haiku, on the restaurant's own paid account; n8n has an Anthropic node) with matching-prompt.md. Only the owner's written OK lets real fee lines go to Claude. Flagged fees and suggested matches go to the owner.
+5. **Confirm (the owner).** The owner confirms or rejects each suggested match. Confirmed matches go into a small fixes file, and the script runs DuckDB again, so the sums always come from the query.
+6. **Report (Evidence, or a plain page).** report-template.md filled from the out folder: kept from every $100 of sales per app, the fee lines in plain words, losing dishes and order sizes, the checks, and a draft offer for regulars. Self-host it on the restaurant's own computer or send it as a file; never publish a restaurant's sales on a public page.
+7. **Draft, never sent.** n8n emails the report to the owner as a draft (for example Gmail's Draft → Create). The offer to regulars is for the counter, the menu and the restaurant's own website or phone line; it never uses any app's customer details. The owner checks each app's terms first.
+8. **The owner decides.** Any price, menu or offer change is the owner's call, approved in writing. Nothing changes by itself.
+9. **Off switch.** Deactivate the n8n workflow and stop the script; the files stay on the restaurant's computer. Write this in the hand-over document.
+
+Monthly (the retainer): run the report, check a sample of matches against the till, update the column names when an app changes its file, and fix the steps when the till, email or n8n changes.

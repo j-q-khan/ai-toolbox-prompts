@@ -1,0 +1,19 @@
+# Sources: How to Make Money with AI Automation: Restaurants and Delivery App Fees (Part 6)
+
+Part 6 of the How to Make Money with AI series (Chapter 3, Automate a Business).
+
+- DuckDB, duckdb/duckdb (2026-12-20): https://github.com/duckdb/duckdb
+- DuckDB docs, CSV import (2026-12-20): "Read a CSV file from disk, auto-infer options: SELECT * FROM 'flights.csv';"; "The DuckDB CSV reader can automatically infer which configuration flags to use by analyzing the CSV file using the CSV sniffer.": https://duckdb.org/docs/2.0/data/csv/overview
+- csvkit, wireservice/csvkit (2026-12-20): https://github.com/wireservice/csvkit
+- csvkit docs (2026-12-20): csvstat "Prints descriptive statistics for all columns in a CSV file. Will intelligently determine the type of each column and then print analysis relevant to that type (ranges for dates, mean and median for integers, etc.)": https://csvkit.readthedocs.io/en/latest/scripts/csvstat.html
+- Evidence, evidence-dev/evidence (2026-12-20): https://github.com/evidence-dev/evidence
+- n8n, n8n-io/n8n (2026-12-20): https://github.com/n8n-io/n8n
+- n8n licence FAQ (2026-12-20; facts A 1.4, [F]): "Consulting and automation services are explicitly permitted under the Sustainable Use License. The key condition is that n8n remains your internal tool, where clients receive outputs, not access."; installing for a client "is allowed as long as you don't offer hosting as well, which would compete with n8n's own Cloud offering.": https://docs.n8n.io/n8n-community-license/community-license/license-faq.md
+- n8n docs (2026-12-20): Schedule Trigger, trigger intervals include "Months": https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger
+- Uber Eats U.S. merchant pricing (fetched 2026-12-20; facts A 5.1, [F]): "20% Marketplace Fee" (Lite), "25% Marketplace Fee" (Plus), "30% Marketplace Fee" (Premium); "The Lite package features a lower marketplace fee in select cities."; "A 7% Pickup Fee is conditioned on submission of proof that pricing for in-app pickup is the same as in-store."; "Without validated in-store pricing your Pickup Fee will be 10%."; "For your first 30 days on the platform you won't be charged Delivery or Pickup fees on orders.": https://merchants.ubereats.com/us/en/pricing/
+- WOWT, "Omaha restaurant owner drops third-party delivery apps after $188K in fees", Apr. 19, 2026 (fetched 2026-12-20): "said he paid $188,000 in commission fees to delivery apps like DoorDash, Grubhub and Uber Eats across his five restaurants last year.": https://www.wowt.com/2026/04/19/omaha-restaurant-owner-drops-third-party-delivery-apps-after-188k-fees/
+- Entrepreneur, Apr 28, 2026 (fetched 2026-12-20): "told local news station First Alert 6 earlier this month that he shelled out $188,000 in commissions to delivery platforms last year. The charges were spread across his five restaurants".: https://www.entrepreneur.com/business-news/188k-in-delivery-fees-forced-this-restaurant-owner-to-ditch-doordash-and-uber-eats-thats-losses-on-us
+- Claude models overview (fetched 2026-12-20): Claude Haiku 5.5 "For high-volume, latency-sensitive tasks such as classification, extraction, and routing".: https://platform.claude.com/docs/en/about-claude/models/overview
+- Claude API pricing (fetched 2026-12-20; facts A 1.8): Haiku 5.5 $0.10 / MTok input and $0.50 output for prompts up to 100,000 tokens (not spoken).: https://platform.claude.com/docs/en/about-claude/pricing
+- Anthropic, "Is my data used for model training?" (fetched 2026-12-20; facts A 2.3): "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models.": https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training
+- Claude pricing, claude.com/pricing (fetched 2026-12-20): Pro "$20 if billed monthly."; Pro includes Claude Code.: https://claude.com/pricing
