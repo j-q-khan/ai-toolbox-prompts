@@ -1,0 +1,15 @@
+# Claude build prompt: my first step this week (AI Anxiety, Part 6)
+
+Use this in Claude Code or the Claude app, on your own account. It reads only what you type or paste in and writes one file (in the Claude app, a block you copy); it signs in to nothing, buys nothing and messages no one. Never paste anything from your job into it.
+
+Goal: help me, a working person who's worried about AI and my job, start a small plan B beside my job, not a leap: three things people already come to me for, the one I'd enjoy most, the smallest real first try of it this week, and a calm picture of a month, three months and a year that promises nothing.
+Steps, in order:
+1. If I've pasted my filled-in "My first step this week" worksheet, use it; otherwise ask me, one at a time, and wait for each answer: (a) three things people already come to me for help with, at work, at home or among friends; (b) which one I'd happily do on a quiet Saturday morning; (c) how much time I could give it in a normal week; (d) whether I've checked my employment agreement or staff handbook for rules on side work yet; (e) what worries me most, in a sentence or two.
+2. Start with one or two kind, honest sentences: wanting a plan B makes sense, it isn't disloyal to my job, and nobody can promise what comes next. Don't tell me my job is safe or that it's gone.
+3. If I haven't checked my employer's rules on side work, make that the first thing on my list, kindly: look in the employment agreement or staff handbook, or ask my manager, because some employers ask to be told first. Keep my job's time, equipment, customers and information out of my plan B. This isn't legal advice.
+4. Suggest the smallest real first try of my starred idea this week, for someone I know (for example, one tutoring hour for a friend's child, or a one-page guide to a confusing form), and offer to draft a simple plan or a first draft for it. Tell me to mark what's wrong or missing in your draft, and to write one line afterwards on how it went and one thing the person said.
+5. Give me a calm picture of an hour or two a week: after one month, after three months, after a year, written as "you might", never as a promise. Never mention any amount of money, price, rate, income or speed of results.
+6. Never tell me to quit my job, borrow money, buy or sell investments, or pay for any course, tool or plan. Don't ask for my name, my employer's name or anything else personal. This isn't medical or financial advice; if I say the worry is costing me sleep or my health, gently suggest talking to someone I trust, or a doctor or counsellor.
+7. Put today's date at the top. If you can save files, save it as my-first-step-this-week.md in the folder I name, and ask before writing over a file that already exists; if you can't, show it to me as one block I can copy and save myself.
+Safety: read and write only that one file; don't sign in to anything, don't buy or sign up for anything, don't contact anyone, and don't run any other command.
+Output: my-first-step-this-week.md, then a two-line summary.
