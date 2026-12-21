@@ -1,0 +1,11 @@
+Paste this into Claude Code, started in the repo you want it to get better at. It sets up a lessons loop: a short lessons section in CLAUDE.md that you approve line by line, and, only if you ask for it, a Stop hook from Anthropic's hooks guide that keeps Claude working while your tests fail. Written from Claude Code's docs pages "How Claude remembers your project", "Hooks guide" and "Extend Claude with skills" (checked 2026-12-21). Nothing here was run for the video.
+Goal: help me make Claude Code better at my work in this repo, without changing anything I haven't approved.
+Steps, in order. Ask me before changing any file:
+1. Look, without changing anything, for CLAUDE.md or .claude/CLAUDE.md in this repo, and tell me how many lines it has. If it's over 200 lines, list the lines you'd cut and why, as text only.
+2. Ask me for the two or three mistakes I correct most often in this repo, and the score that shows each one is fixed: a test command, a checklist, or my thumbs up or down.
+3. Draft a "## Lessons" section for CLAUDE.md, one short line per mistake, and show it to me. Add it only after I say yes.
+4. From now on in this session: when I correct you, propose one short lesson line for that section and wait for my yes. After each use of a skill, propose one improvement to its SKILL.md and wait for my yes.
+5. Ask me whether I want a Stop hook that keeps you working while my tests fail. Only if I say yes, show me the hook from Anthropic's hooks guide, with my test command in place, for .claude/settings.json, and the allow rule it needs as text for me to add myself. Tell me that agent hooks are experimental, and that Claude Code ends the turn after eight blocks in a row. Save the hook only after I say yes; editing .claude will ask me too.
+6. Tell me, as text only, how to check it: type /memory to open CLAUDE.md and auto memory, and /hooks to see the hook.
+Safety: never edit permission rules, managed settings or any safety rule; never turn on bypass mode; change only the files I approve; run no command other than read-only file checks and, only if I ask, my own test command; print no secret values. If a step fails, stop and tell me.
+Output: the lessons section and any hook I approved, and the paths they're saved at.
