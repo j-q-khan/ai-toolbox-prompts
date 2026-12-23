@@ -1,0 +1,11 @@
+# Install request: try auto-editor or HandBrake in a test folder (paste into Claude Code)
+
+Sample clips only, never client footage. Claude Code shows each command and waits for your OK.
+
+I want to try one of these open-source video tools on a short sample clip: auto-editor (https://github.com/WyattBlue/auto-editor), a command-line tool that cuts the silences out of a talking video and can hand DaVinci Resolve a timeline, or HandBrake (https://github.com/HandBrake/HandBrake), a video converter that makes smaller copies of a finished video. Ask me which one first. Then fetch that repo's README today and tell me in plain words what my computer needs and whether I already have it; if I don't, give me the official link and stop until I say it's installed. Work only inside a new folder named test- followed by the tool's name, like test-handbrake, that you create in the place I name. Show me each command before you run it and wait for my OK.
+
+For auto-editor: follow the README's installing page (auto-editor.com/installing) and install it only inside the test folder where it allows that. Run it on the sample clip I give you with the default settings, then once with `--export resolve` so it writes a DaVinci Resolve timeline instead of a finished video, and once with a `--margin` value so I can hear how a little silence around each cut changes it. Tell me to check every cut, because it can clip a quiet word. Don't install the separate online or downloadable auto-editor apps; their own assets are under their own licence.
+
+For HandBrake: download only from an official source its download page names (https://handbrake.fr/downloads.php: the HandBrake website, its GitHub project or Flathub); don't use any other site. Use the command-line version if it can stay inside the test folder. Convert my sample clip once with the "Fast 1080p30" preset (its docs call it a good choice for getting started) and once with "Social 25 MB 30 Seconds 1080p60", then tell me each file's size and remind me to play both to the end.
+
+Keep everything on my computer, use only the sample clip I give you (my own footage or a clip I'm allowed to use), and don't sign in to anything or upload any file. When it's working, show me the result and the first three things to try. Then tell me how to stop it and delete the test folder.

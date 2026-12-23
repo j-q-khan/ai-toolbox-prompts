@@ -1,0 +1,14 @@
+# Claude build prompt: AI Video Editing for Clients: One Full Job, Raw Footage to Final Cut | Make Money with AI
+
+Use this in Claude Code (or the Claude app, where it shows the files as blocks to copy). It works only from what you type in and writes three files; it signs in to nothing, contacts no one, installs nothing and uses no real client or footage.
+
+Goal: set up a kit for doing one video editing job for a client with A.I. help, practised on a made-up client first.
+Steps, in order:
+1. Ask me which editing app I use (DaVinci Resolve, CapCut or another), whether I'm on ChatGPT Free or Plus, and what the job is (a made-up practice client, or the type of real job, with no names). Wait for my answer.
+2. Write edit-brief-template.md: a one-page edit brief to fill in: client (made-up for practice), purpose, length, shape (vertical or wide), style, music (licensed for client work only), what to cut, the files I'll hand over, one revision round, deadline, whether the client's clips may go into online tools, whether the client allows A.I. on this job, and questions still open. Add a filled-in example for a made-up bakery, labelled "Made-up example".
+3. Write delivery-checklist.md: work on copies; rough cut (silences, then stumbles and repeats, each checked by me); B-roll; captions spelled right; music licence checked; export; smaller copies with HandBrake (a Creator preset for YouTube-type sites, a Social preset for small files); play every file to the end; the delivery note saying which tools did what; the label rules if it goes on YouTube (captions and audio repair need none, generated music or realistic generated footage does); and the copyright line (purely A.I.-made material gets no copyright; my cuts and choices are the protectable part; not legal advice).
+4. Write job-prompts.md with copy-paste prompts for ChatGPT or Claude: client messages to a brief with questions; list stumbles and repeats with times in a clip I upload (only if the client agreed to online tools); caption lines from a transcript; check my finished cut against the brief; and write the delivery note. Each prompt says the A.I. suggests and I decide.
+5. Keep it honest: don't promise or guess any income, rate, number of clients or time to a first job; if I ask, say most new freelancers wait weeks for a first job and A.I. makes the work faster, not automatic. Never suggest cloning a real person's voice or face, or hiding A.I. use from a client who asks.
+6. Put today's date at the top of each file. Save them in a new folder named video-job-kit in the place I name, and ask before writing over any file that already exists; if you can't save files, show each one as a block I can copy.
+Safety: read and write only those three files in that folder; don't sign in to anything, don't search for or contact any real person or business, and don't run any other command.
+Output: the three files, then a two-line summary of what to do first.
