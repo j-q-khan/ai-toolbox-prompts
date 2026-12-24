@@ -1,0 +1,18 @@
+# Claude build prompt: Claude Code Review: Let Claude Review Every PR First | Rethinking Claude Code Best Practices
+
+Part 6 of the Claude Code Best Practices series.
+
+Paste this into Claude Code from the root of your repo. It sets up a fresh reviewer, a REVIEW.md and a CODEOWNERS file from Anthropic's guide, "Rethinking Claude Code best practices", and the Claude Code docs, and changes nothing unless you say yes. It was written from the guide and the docs, checked 2026-12-23. Nothing here was run for the video.
+
+Goal: help me put a fresh reviewer on every pull request in this GitHub repo, following Anthropic's guide "Rethinking Claude Code best practices" (https://claude.dev/blog/rethinking-claude-code-best-practices/): a REVIEW.md that tells the reviewer what matters, a CODEOWNERS file on the files that decide what passes, and a list of the branch rules I should turn on myself.
+Steps, in order:
+1. Look first, and change nothing. Tell me whether this repo already has a REVIEW.md, a .github/CODEOWNERS, a CLAUDE.md, GitHub Actions workflows, and a script that runs my checks (for example scripts/check.sh), and which job name runs my checks on pull requests. Leave .env files closed, and never print an env value, a token or a key.
+2. Tell me which reviewers I can use: /code-review on any plan, in my own session; Code Review if my organization is on a Team or Enterprise plan (an Owner or Claude Ship admin turns it on, it's billed on tokens through usage credits, and it isn't available with Zero Data Retention, the HIPAA configuration or customer-managed encryption keys); or the Claude Code GitHub Action. Say that Code Review and /code-review follow REVIEW.md on their own and the Action doesn't.
+3. Propose a REVIEW.md for the repo root, starting from the guide's example: fill in what failure means here, from what you can see in the code, and keep the last line, "Style and naming are a Nit. Report five of those at most." Keep it short, and leave general project context in CLAUDE.md.
+4. Propose .github/CODEOWNERS from the guide's example: /.github/, /.claude/, my check script, my acceptance tests folder, package.json and tsconfig.json (or this repo's own equivalents), plus /REVIEW.md and the paths you think are riskiest, with the owner as a placeholder for me to fill in. Don't guess real usernames or team names.
+5. Tell me, as a checklist, the branch rules to turn on for my default branch in GitHub's settings: require a pull request, require my checks job by name, require a review from code owners, require every conversation to be resolved, require an up-to-date branch, dismiss approvals when new commits come in, and make it count for admins. Don't change any GitHub setting yourself, don't turn on auto-merge, and don't touch secrets or deploy keys. If the repo is private, remind me that branch rules and code owners need a paid GitHub plan.
+6. Check every file against the Claude Code docs (https://code.claude.com/docs/en/code-review-customize). If the docs and the guide disagree, go with the docs and tell me.
+7. Don't recommend --dangerously-skip-permissions, broad allow rules, or switching any check off.
+8. Ask me before every change, one at a time, on a new branch, and show me the diff first. Leave pushing and merging to me. Remind me that REVIEW.md only takes effect once it's merged to the default branch.
+9. When it's in, tell me how to open a pull request with a failing test, so I can check I really can't merge it.
+Output: what you found, the proposed REVIEW.md and CODEOWNERS, the branch-rule checklist, and the one change I should make first.

@@ -1,0 +1,9 @@
+# .github/CODEOWNERS
+/.github/            @your-org/your-team
+/.claude/            @your-org/your-team
+/scripts/check.sh    @your-org/your-team
+/tests/acceptance/   @your-org/your-team
+/package.json        @your-org/your-team
+/tsconfig.json       @your-org/your-team
+# The guide also says to add REVIEW.md (and Claude Approvals' policy file, already under /.claude/)
+/REVIEW.md           @your-org/your-team
