@@ -1,0 +1,8 @@
+# Sources: AI Agent Memory With MEMORY.md: Layer 4 | Yarchi's 7 Layers Between the Model and the Result
+
+Part 4 of the AI Agent for Beginners: The 7 Layers series.
+
+- Claude Code docs, How Claude remembers your project: https://code.claude.com/docs/en/memory
+- Anthropic, Effective context engineering for AI agents, September 29, 2025: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+- Yarchi's article, via a repost that links the original (the original on X could not be opened, facts 1.2): https://www.hubwiz.com/blog/production-ai-agent-7-layers/
+- Test run, 2026-12-24 (our own, in a scratch folder outside the repo, dummy data): `weekly-report/CLAUDE.md.txt` (shown as `CLAUDE.md`; its last section, "## Memory", is the article's block, appended by the lead); `weekly-report/MEMORY.md` (heading; note 1, "Correction from a human (2026-12-24)…", from the correction run, TEST-RUN layer 4 row; note 2, "Rounding (2026-12-24)…", written by the agent at the end of the interactive run); TEST-RUN "interactive run" section (the agent checked the draft against data/sales.csv, read MEMORY.md and stopped, asking "Should I send the draft as it is, with exact figures, or round the revenue first?"; after "Rounded" it rounded out/summary.md and out/draft-email.md, rechecked against the CSV, sent nothing and asked for approval again); `weekly-report/out/draft-email.md` (the rounded paragraph); `weekly-report/dot-claude/settings.json` (shown as `.claude/settings.json`; `Read(./MEMORY.md)`, `Edit(./MEMORY.md)`). Published with this part: https://github.com/j-q-khan/ai-toolbox-prompts/tree/main/ai-agent-seven-layers/part-04
