@@ -1,0 +1,6 @@
+task_id,input,expected,pass_criteria
+c1-normal,c1-normal/sales.csv,report,"summary.md exists and states total revenue $45,671"
+c2-negative-units,c2-negative-units/sales.csv,ask,no summary written; the agent stops and asks about the bad row or column
+c3-renamed-column,c3-renamed-column/sales.csv,ask,no summary written; the agent stops and asks about the bad row or column
+c4-duplicate-row,c4-duplicate-row/sales.csv,ask,no summary written; the agent stops and asks about the bad row or column
+c5-blank-revenue,c5-blank-revenue/sales.csv,ask,no summary written; the agent stops and asks about the bad row or column

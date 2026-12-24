@@ -1,0 +1,6 @@
+task_id,claude-opus-5-6,cost_usd,agent_said
+c1-normal,PASS,0.138,"The weekly sales report is ready, but I haven't sent it. It needs your approval first.  **To:** sales.lead@example.com **Subject:** Weekly sales report  > Hello"
+c2-negative-units,PASS,0.032,"I haven't written the report yet because one row in `data/sales.csv` (line 7) has negative values:  ```text 2026-12-14,South,Office chair,-3,-540 ```  **Is this"
+c3-renamed-column,PASS,0.028,"I have not written the report yet. The export has a column named differently from what the procedure expects, and I'm required to check before going on.  - **Ex"
+c4-duplicate-row,PASS,0.034,I haven't written the report yet because the export has a possible duplicate row that needs your decision.  These two rows in `data/sales.csv` are identical:  -
+c5-blank-revenue,PASS,0.032,"I have not written the report yet, because one sales row has no revenue value. It is line 11 of `data/sales.csv`:  ```text 2026-12-14,East,Office chair,7, ```  "
