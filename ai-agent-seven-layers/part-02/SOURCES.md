@@ -1,0 +1,8 @@
+# Sources: AI Agent Instructions From Your SOP: Layer 2 | Yarchi's 7 Layers Between the Model and the Result
+
+Part 2 of the AI Agent for Beginners: The 7 Layers series.
+
+- Claude Code docs, How Claude remembers your project: https://code.claude.com/docs/en/memory
+- Anthropic, Effective context engineering for AI agents, September 29, 2025: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+- Yarchi's article, via a repost that links the original (the original on X could not be opened, facts 1.2): https://www.hubwiz.com/blog/production-ai-agent-7-layers/
+- Test run, 2026-12-24 (our own, in a scratch folder outside the repo, dummy data): `rewrite-prompt.txt`, `weekly-report/SOP.md`, `CLAUDE-as-generated.md.txt` (154 lines, 17 numbered steps, 3 edge-case tables, 2 "REQUIRES HUMAN APPROVAL" marks, 3 examples, 2 NOT SET settings), `weekly-report/CLAUDE.md.txt` (the two filled settings), `run-evidence.json` `step2-rewrite` (`total_cost_usd` 0.1515); the exact command, run by the lead from inside weekly-report/ in Git Bash, the reply's `result` saved as CLAUDE.md (TEST-RUN, "Exact Layer 2 command"): `{ cat ../rewrite-prompt.txt; cat SOP.md; printf '\nThe export is the file data/sales.csv with columns date, region, product, units, revenue_usd. The summary goes in out/summary.md and the draft email in out/draft-email.md. Reply with only the finished instructions, in Markdown. Do not create any files.\n'; } | claude -p --model claude-opus-5-6 --max-turns 6 --max-budget-usd 1 --permission-prompts none --output-format json`; the sample week prompt and the out-of-date stop (TEST-RUN, our interactive run). Published with this part: https://github.com/j-q-khan/ai-toolbox-prompts/tree/main/ai-agent-seven-layers/part-02
