@@ -1,0 +1,16 @@
+# Claude build prompt: Claude Code Sandbox and Cloud: Run Long Tasks Safely | Rethinking Claude Code Best Practices
+
+Part 4 of the Claude Code Best Practices series.
+
+Paste this into Claude Code from the root of your repo. It checks your setup against the sandbox and cloud sections of Anthropic's guide, "Rethinking Claude Code best practices", and the Claude Code docs, and changes nothing unless you say yes. It was written from the guide and the docs, checked 2026-12-23. Nothing here was run for the video.
+
+Goal: help me leave long Claude Code tasks running with less risk, following Anthropic's guide "Rethinking Claude Code best practices" (https://claude.dev/blog/rethinking-claude-code-best-practices/): the Bash sandbox on my own machine, and a cloud session for long runs.
+Steps, in order:
+1. Look first, and change nothing. Tell me my operating system and Claude Code version (claude --version). If this is native Windows, stop the sandbox steps and tell me the docs say to use WSL2; never add failIfUnavailable there, because Claude Code wouldn't start. On Linux or WSL2, check whether bubblewrap and socat are installed, without installing them.
+2. Show me the sandbox keys in ~/.claude/settings.json, .claude/settings.json and .claude/settings.local.json, keys and values only. Leave .env files and ~/.claude.json closed, and never print an env value, a token or a key. Tell me if this repo's .claude/settings.json loosens the sandbox or turns it off.
+3. Compare my sandbox settings with the guide's example (claude-settings-sandbox-example.json in this folder) and the docs (https://code.claude.com/docs/en/sandbox-setup). List the tokens I export in my shell by name only, so I can add each to credentials.envVars. If the docs and the guide disagree, go with the docs and tell me.
+4. Tell me how to turn on strict sandbox mode (the Overrides tab of /sandbox, or allowUnsandboxedCommands false) and how to test the sandbox for one session the guide's way (claude --settings with the sandbox on and allowUnsandboxedCommands false, then touch ../hello.txt, which should fail), and remind me that in auto mode I should restart Claude Code after turning the sandbox on. Don't run it yourself.
+5. For cloud sessions, check: is this branch pushed to GitHub, is the Claude GitHub App installed on the repo (without it, claude --cloud uploads the local repo, uncommitted changes to tracked files included), and which of my setup lives only in ~/.claude/ (settings, skills, plugins) and won't reach a cloud session? Tell me what I'd need to commit to the repo, and which hosts and keys the tests need, so I can set network access and network secrets myself. Don't put secrets in environment variables.
+6. Don't recommend --dangerously-skip-permissions, autoAllowBashIfSandboxed, a broad excludedCommands entry such as "docker *", or switching any check off. The docs say Bash sandboxing isn't a security boundary: say so wherever you suggest it.
+7. Ask me before every change, one at a time, on a new branch, and show me the diff first. Leave pushing to me.
+Output: a table of my sandbox settings against the guide's, what won't reach a cloud session, the hosts and keys a cloud environment would need, and the one change I should make first.
