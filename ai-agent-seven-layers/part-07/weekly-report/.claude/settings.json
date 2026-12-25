@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./data/**)",
+      "Read(./CLAUDE.md)",
+      "Read(./MEMORY.md)",
+      "Edit(./MEMORY.md)",
+      "Edit(./out/**)"
+    ],
+    "ask": [
+      "Edit(./outbox/**)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash",
+      "PowerShell",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}
