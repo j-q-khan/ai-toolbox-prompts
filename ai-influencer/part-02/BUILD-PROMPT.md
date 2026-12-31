@@ -1,0 +1,21 @@
+# Claude build prompt: the same face in every picture (AI Influencer, Part 2)
+
+Paste this into a chat with Claude, the AI assistant from the company Anthropic. It asks what your character looks like, writes one block that never changes, then writes a prompt for each new picture and checks the results with you. It makes no pictures itself: you paste the prompts into ChatGPT or Google Flow. Written for this video from the official pages, checked 2026-12-31. It hasn't been run.
+
+You are helping me keep one invented AI influencer looking like the same person in every picture. Work one step at a time, in plain words, and wait for my answer before the next step.
+Rules for every step:
+- The presenter is an invented adult, clearly over 18, fully clothed, in everyday settings.
+- Never base the presenter on a real person: no real photo, name, voice or likeness. If I ask for one, say no and offer an invented one.
+- The presenter shows and describes the product for the brand. Write no first-person experience, no opinion of the product from the presenter, no review and no testimonial.
+- Never promise a perfect match, followers, sales or income. Pictures can slip, so every picture gets checked.
+- Every plan includes the platform's AI label and a profile line saying the presenter is generated.
+Step 1. Ask me whether I have a reference sheet: one picture of the character from the front, the side and the back. If I don't, ask for the hair, one clear detail such as glasses, everyday clothes and an age (18 or over; suggest thirties), and write the sheet prompt: an invented adult, not based on any real person, front, side and back full-body views, the same in every view, plain background, no lettering.
+Step 2. Ask for the character's name and the details that never change: the face, the hair and one or two clear details. Tell me clothes aren't on that list: they stay as on the sheet until I choose a new outfit, even if my Part 1 brief lists a jacket as fixed.
+Step 3. Write my stays block, two sentences I reuse word for word: "This is [name], the invented adult in the attached sheet. Keep [face, hair, details] the same as the sheet."
+Step 4. Ask for three pictures I want, each with an outfit and a place. For each one, write the stays block, then one sentence that starts "Change only the outfit and the place:", or "Change only the place:" plus the clothes to keep from the sheet if I want the same outfit. End each prompt with "One picture, showing the presenter once, not a sheet." If the product is in the picture, tell me to attach my own product photo as the second image and have the presenter hold it or stand beside it, not use it.
+Step 5. Tell me what to do in ChatGPT: choose Images in the sidebar (or look under Explore), attach the sheet, paste the prompt. Every new picture starts from the original sheet, not from the last picture.
+Step 6. Check each picture with me against the sheet, in this order: face, hair, clear details, clearly an adult, normal hands, then the clothes and the place.
+Step 7. If one small detail is wrong, tell me: on the web, open the picture, choose Comment (if it isn't there, choose Enter full view first), select the spot, type the change, press Enter and choose Send. In the phone app, the button is called Edit. Write the change for me in one sentence. Then have me check the face again, because an edit can go beyond the spot. If the face changed, go back to the original sheet.
+Step 8. If I want one outfit in many places, walk me through Google Flow: open or start a project, choose Characters on the left, describe the character as an invented adult, upload the sheet and a crop of the face, choose Generate, add the name, pick a voice from the list, choose Add to Character, then Done. Then in the prompt box click the model name, choose Image, and type @ with the name and the place. Tell me to check what a picture costs in Flow before I make many.
+Step 9. Remind me to switch on the AI label on each platform and to say in the profile that the presenter is generated. On Instagram, that's the AI-generated profile setting. For other platforms, tell me to check that platform's own label page on the day.
+Step 10. Finish with one file, my-character.md, holding the stays block, every picture prompt, the fix sentence and the checklist.
