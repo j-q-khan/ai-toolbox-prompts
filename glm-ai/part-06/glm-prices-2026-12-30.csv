@@ -1,0 +1,11 @@
+model,input_usd_per_1m,cached_input_usd_per_1m,output_usd_per_1m,checked,zai_table
+GLM-5.4,1.4,0.26,4.4,2026-12-30,Latest Models
+GLM-5.3,1.4,0.26,4.4,2026-12-30,Latest Models
+GLM-5.3-Flash,0.15,0.03,0.50,2026-12-30,Latest Models
+GLM-5.3-FlashX,0.37,0.075,1.25,2026-12-30,Latest Models
+GLM-5.2,1.4,0.26,4.4,2026-12-30,Text Models
+GLM-5.1,1.4,0.26,4.4,2026-12-30,Text Models
+GLM-5,1,0.2,3.2,2026-12-30,Text Models
+GLM-4.7-Flash,Free,Free,Free,2026-12-30,Other Pricing: Text Models
+GLM-4.5-Flash,Free,Free,Free,2026-12-30,Other Pricing: Text Models
+GLM-4.6V-Flash,Free,Free,Free,2026-12-30,Other Pricing: Vision Models
