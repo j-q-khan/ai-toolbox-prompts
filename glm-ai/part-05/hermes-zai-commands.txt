@@ -1,0 +1,4 @@
+hermes config env-path
+hermes config set model.provider zai
+hermes config set model.default glm-5.2
+hermes status
