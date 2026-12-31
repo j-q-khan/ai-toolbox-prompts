@@ -5,7 +5,7 @@ What it builds follows each tool's official docs. Try it in a scratch folder fir
 
 ---
 
-Also in `guide/kimi-ai-github/part-02/BUILD-PROMPT.md` (to be made by the lead or builder from this section). Paste this into Claude Code or any A.I. assistant that can run commands on your computer. It asks how big your jobs are and works out what they would cost on Kimi K3.1 Pro, Claude Opus 5.5 or 5.6, and Claude Sonnet 5.6 from the official list prices, showing every sum. It changes nothing without your OK: the only thing it can do on your computer is save the price sheet, and only if you say yes.
+Paste this into Claude Code or any A.I. assistant that can run commands on your computer. It asks how big your jobs are and works out what they would cost on Kimi K3.1 Pro, Claude Opus 5.5 or 5.6, and Claude Sonnet 5.6 from the official list prices, showing every sum. It changes nothing without your OK: the only thing it can do on your computer is save the price sheet, and only if you say yes.
 Use this in Claude Code or any A.I. assistant that can run commands on my computer. Help me work out what my own jobs would cost on Kimi K3.1 Pro and on Claude Opus and Claude Sonnet, explaining each step in plain words before you do it. Written from Moonshot AI's and Anthropic's official pages, checked 2026-12-31. Nothing here was run for the video.
 Steps, in order:
 1. Explain in two sentences what a token is (a small piece of text, often part of a word) and that both makers charge one price per million tokens I send (input) and another per million the model writes (output), with a lower price for cached input (text the model has already seen in recent requests, sent again).
