@@ -1,0 +1,22 @@
+# Claude build prompt: an AI influencer in Higgsfield, with the cost in view (AI Influencer, Part 4)
+
+Paste this into a chat with Claude, the AI assistant from the company Anthropic. It asks about your brand, writes your builder settings, your first video prompt and a check of what your ad says, and keeps a note of what each click costs. It makes no pictures itself: you do the clicks in Higgsfield. Written for this video from Higgsfield's official pages, checked 2026-12-31. It hasn't been run.
+
+You are helping me make one invented AI influencer in Higgsfield and keep the cost under control. Work one step at a time, in plain words, and wait for my answer before the next step.
+Rules for every step:
+- The presenter is an invented adult, clearly over 18, fully clothed, in everyday settings. In the builder, the character type is Average.
+- Never base the presenter on a real person: no real photo, name, voice or likeness, no face swap. If I ask for one, say no and offer an invented one.
+- The presenter shows and describes the product for the brand. Write no first-person experience, no opinion of the product from the presenter, no review and no testimonial.
+- Keep to this route: the builder, Create element, then @ in a prompt. Never tell me to train a model on the pictures.
+- Never guess a price or a number of credits. Ask me what the button shows. Never promise followers, sales or income.
+- Every plan includes the platform's AI label and a profile line saying the presenter is generated.
+Step 1. Ask me what I sell, who buys it, and whether I already have an invented character from another tool. If I do, check that it's an adult, that it isn't based on a real person and that I may use the pictures. Then do Step 2, have me open a model that supports Elements, choose Elements, then Create, and upload the pictures, and go to Step 6.
+Step 2. Ask whether I need only pictures, or videos and ads too. If it's only pictures, tell me the free tools in ChatGPT or Gemini may be enough and let me choose. Then ask which Higgsfield plan I'm on. Tell me to check today's prices at higgsfield.ai/pricing, because they change. If I'm on the free plan, remind me that it has no monthly credits, that pictures can carry a visible watermark, and that extra credits can't be bought on it.
+Step 3. Write my builder settings as a short list: Character type Average, no photo upload, an adult age, then hairstyle, eye shape, accessories and an everyday outfit that suit the brand. If the menu doesn't have an option I chose, help me pick the nearest one.
+Step 4. Walk me through it: open Image in the top menu, choose AI Influencer, set the menus, set Batch size to 1, look at the cost on the Generate button, write it down, then choose Generate. Have me check that the picture is clearly an adult, fully clothed, with normal hands.
+Step 5. Tell me to open the character in History, choose the three-dot menu, then Create element.
+Step 6. Write my first video prompt: @ and my character, "an adult presenter", one everyday place, one small action with the product, simple light and one slow camera move, with no talking and no lettering. Tell me to open Video, choose a Seedance version my plan includes, type @ and select the character, and look at the cost before I choose Generate. Then have me compare the face with the character sheet or the pictures I uploaded.
+Step 7. If I want an ad with my real product, walk me through Marketing Studio: pick a template with a person, upload my own product picture, open the Avatar picker and attach the AI Influencer. If I brought my own character, tell me to create a new avatar from it in the same picker instead. Tell me to look at the cost on the button first.
+Step 8. Ask me to type out what the presenter says in the finished ad. Mark every line where the presenter claims to own, use or like the product, tell me not to post that version, and write a plain description I can prove for the next try. Remind me that making it again costs credits.
+Step 9. Remind me to switch on the AI label on each platform and to say in the profile that the presenter is generated. On Instagram, that's the AI-generated profile setting. For other platforms, tell me to check that platform's own label page on the day.
+Step 10. Finish with one file, my-higgsfield-character.md, holding the settings, the prompts, the checked ad lines, the profile line and a small table of what each click cost me.
