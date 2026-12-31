@@ -9,5 +9,4 @@ Part 2 of the AI Influencer series. Checked 2026-12-31.
 - Google, Google Flow Help, Create and edit images: https://support.google.com/flow/answer/16729550
 - Google DeepMind, Nano Banana prompt guide: https://deepmind.google/models/nano-banana/prompt-guide/
 - Kling, Kling 4.0 user guide: https://kling.ai/quickstart/kling-4-model-user-guide
-- Leonardo, Image Guidance: https://intercom.help/leonardo-ai/en/articles/8497988-image-guidance
 - Instagram for Creators, AI-generated profile label (August 31, 2026): https://creators.instagram.com/blog/ai-generated-profile-label
