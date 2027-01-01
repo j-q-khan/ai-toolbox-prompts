@@ -1,0 +1,45 @@
+WEEKLY SEARCH CONSOLE CHECK (your own site)
+Checked against Google's help pages on January 1, 2027. Nothing here promises a place in Google.
+
+EXPORT
+[ ] 1. Search Console, Performance, Search results. Click the date, choose Compare.
+        Set the last 28 days against the 28 days before. Press Apply.
+[ ] 2. Take out your own name: click the filter bar, choose the query filter, then Non-branded.
+        Not there? Add filter, Queries, Queries not containing, your business name, Apply.
+        Google leaves that option out for sites with few impressions.
+[ ] 3. Switch on all four boxes above the chart: clicks, impressions, CTR, position.
+[ ] 4. Press Export and choose Microsoft Excel. The table holds 1,000 rows at most.
+
+CLEAN
+[ ] 5. Delete any line with a name, a phone number or anything else private.
+
+ASK
+[ ] 6. Attach the file to your saved Claude project, and paste prompt 1 if it isn't saved there.
+[ ] 7. CHECK THESE ON SCREEN (seen plenty in one period, 0 in the other): click that search in Search Console.
+        Google says you should then see values for both periods.
+
+DECIDE
+[ ] 8. Seen less, same position: look in Google Trends before you touch the page.
+        Use a broad phrase. Trends shows 0 for searches few people make.
+        https://trends.google.com/trends/explore
+[ ] 9. Same position, clicked less: search for it yourself and look at what's above you.
+        Then ask whether your title answers that search.
+        If you have the Generative AI performance report, see whether that page is in it.
+        It shows clicks and impressions by page, not what people asked.
+[ ] 10. Small slip: Google says small moves happen at any time and advises against
+        radical changes to a page that's already doing well. Look again next week.
+[ ] 11. Big slide: this is the page to work on. Click the search, open Pages to find it.
+        Two of your pages there? Decide which one should answer that search.
+        Lots of searches down together? Google says to look at your whole site, not one page.
+[ ] 12. Do ONE job. Write it in your weekly note.
+
+ONCE A MONTH
+[ ] 13. Swap your name filter for Custom (regex) and paste the A.I. replies filter from prompts.md.
+        Turn Compare off and pick a longer date range, because these searches are rare.
+
+BIGGER DROP (one page down 20 clicks or more, and by 30% or more)
+[ ] 14. https://github.com/Ryze-AI-Adgent/seo-skills/releases/tag/v1.1.0
+        Download search-console-traffic-drop.zip and upload it to Claude as a skill.
+        Type: Why did my clicks drop? I'm using files only. It tells you which files to export.
+        Leave your business name in for this one: no name filter.
+        It may still mention its maker's own service. You don't need it. Not run by us.
