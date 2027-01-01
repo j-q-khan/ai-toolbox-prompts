@@ -1,6 +1,6 @@
 # Example answers (invented)
 
-Dana Whitlock, Marlow & Finch and Harbor Lane Supplies are invented. The questions, the answers and the feedback were written by hand, so on screen they're always labelled "Example output". No app produced them.
+Dana Whitlock, Marlow & Finch and Harbor Lane Supplies are invented. The questions, the answers and the feedback were written by hand. On screen, Dana's answers are labelled "Invented example", and the questions and feedback "Example output". No app produced them.
 
 ```
 QUESTION
