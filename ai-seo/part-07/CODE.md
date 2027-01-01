@@ -1,6 +1,6 @@
 # Full code: 10 Open-Source Repos for AI SEO
 
-Three files from this video: the repo list with every line to copy, the prompts, and the safety checklist. Nothing was installed or run.
+Three files from this video: the repo list with every line to copy, the prompts, and the safety checklist. Written from each repo's own page, checked 2027-01-01. Nothing was installed or run.
 
 ### repo-list.md
 ```
