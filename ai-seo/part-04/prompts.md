@@ -3,7 +3,7 @@ I'm writing one page for my website about [the job], for [who it's for].
 Interview me, one question at a time.
 For each question, first guess how most people in my trade would answer.
 Say if you're not sure what's usual, and let me correct you.
-Ask about the price, the time, a job that went wrong and when someone shouldn't hire me.
+Ask about the price, the time, a job that went wrong and when someone shouldn't pick me.
 Don't write the page yet.
 
 The guess-first idea comes from Chris Lema: https://chrislema.com/claude-interview-build-skills

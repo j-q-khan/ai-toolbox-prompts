@@ -12,7 +12,7 @@ Nothing here promises a place in Google or its approval.
 [ ] 2. Open Claude on your phone, tap the microphone and say prompt 1.
        Leave out customers' names and anything private.
 [ ] 3. Correct each guess. Write down what you corrected:
-       Price ____   Time ____   A job that went wrong ____   When not to hire me ____
+       Price ____   Time ____   A job that went wrong ____   When not to pick me ____
 [ ] 4. Check every name and price the microphone typed.
 [ ] 5. Ask for the draft with prompt 2. Fill in each ASK ME yourself.
 [ ] 6. Open Google's rater guide and go to page 42:
@@ -40,7 +40,7 @@ I'm writing one page for my website about [the job], for [who it's for].
 Interview me, one question at a time.
 For each question, first guess how most people in my trade would answer.
 Say if you're not sure what's usual, and let me correct you.
-Ask about the price, the time, a job that went wrong and when someone shouldn't hire me.
+Ask about the price, the time, a job that went wrong and when someone shouldn't pick me.
 Don't write the page yet.
 
 The guess-first idea comes from Chris Lema: https://chrislema.com/claude-interview-build-skills

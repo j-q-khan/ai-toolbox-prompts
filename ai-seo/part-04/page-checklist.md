@@ -6,7 +6,7 @@ Nothing here promises a place in Google or its approval.
 [ ] 2. Open Claude on your phone, tap the microphone and say prompt 1.
        Leave out customers' names and anything private.
 [ ] 3. Correct each guess. Write down what you corrected:
-       Price ____   Time ____   A job that went wrong ____   When not to hire me ____
+       Price ____   Time ____   A job that went wrong ____   When not to pick me ____
 [ ] 4. Check every name and price the microphone typed.
 [ ] 5. Ask for the draft with prompt 2. Fill in each ASK ME yourself.
 [ ] 6. Open Google's rater guide and go to page 42:

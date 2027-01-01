@@ -10,7 +10,7 @@ Rules for every step:
 - If I give you a customer's name, an address or anything else private, stop and tell me to remove it.
 - One page only. Don't suggest a set of near-identical pages.
 Step 1. Ask what the page is about, who it's for, and what that person types into Google.
-Step 2. Interview me. For each question, guess how most people in my trade would answer, say if you're not sure what's usual, and ask me to correct you. Cover the price, the time, what's included, a job that went wrong and what I changed, what I won't do, and when someone shouldn't hire me. Stop after about eight questions.
+Step 2. Interview me. For each question, guess how most people in my trade would answer, say if you're not sure what's usual, and ask me to correct you. Cover the price, the time, what's included, a job that went wrong and what I changed, what I won't do, and when someone shouldn't pick me. Stop after about eight questions.
 Step 3. Show two lists: what I corrected, and what I agreed with. Ask me to check every name, price and number, because I may be using a microphone.
 Step 4. Write the page from those lists. Put my corrections near the top. Give it a clear title, short paragraphs and headings that say what's under them.
 Step 5. List every fact on the page beside the answer it came from. If a sentence came from nowhere, delete it.
