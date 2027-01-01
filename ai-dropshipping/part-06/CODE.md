@@ -85,7 +85,8 @@ Two files from this video: the repo list and the safety checklist. Written from 
    Job: take the background off a whole folder of product photos.
    Difficulty: medium. Python 3.12, 3.13 or 3.14, and typed commands.
    Install: pip install "rembg[cpu,cli]"
-   Run on a folder of copies:
+   Run on a folder of copies. Swap path/to/input for the folder with your copies, and path/to/output
+     for a new, empty folder. Put quotes around a path with spaces:
      rembg p -m u2net path/to/input path/to/output
    Softer edges:
      rembg p -m birefnet-general path/to/input path/to/output
@@ -128,6 +129,8 @@ Two files from this video: the repo list and the safety checklist. Written from 
    Install:
      docker run -d --restart always -p "127.0.0.1:5000:5000" -v datastore-volume:/datastore --name changedetection.io docker.io/dgtlmoon/changedetection.io
      Then open http://127.0.0.1:5000 and set a password in its settings before you add a page.
+     Then add the supplier's page. No email comes until you set one up: open that page's edit tab and add a notification address.
+     The README's Notifications section shows the email format. It holds that mailbox's password, so use a separate mailbox, not your main one.
    Saves: checking the supplier's page every day. The maker also runs it for you, 8.99 dollars a month when checked.
    Catch: keep it updated, and never open it to the internet. Old versions had security problems.
      Check that the supplier's terms allow it, or ask them. Once or twice a day is enough. Leave its proxy settings alone.

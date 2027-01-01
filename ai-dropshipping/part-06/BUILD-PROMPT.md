@@ -14,7 +14,7 @@ Step 6. Rules for single repos:
 - 6: every rembg command must name -m u2net or -m birefnet-general, because the default model needs a paid agreement for business use. Work on copies. Never start its web server.
 - 7: before installing, help me make the empty opt-out file the README describes, and check its name has no .txt on the end. Never run a command that changes my store without showing it to me, and never buy anything.
 - 8: work on a downloaded copy of my theme, never the live one.
-- 9: use the README's Docker command that starts with 127.0.0.1, then have me set a password in its settings before I add a page. Ask me whether the supplier's terms allow it. Check once or twice a day. Never open it to the internet.
+- 9: use the README's Docker command that starts with 127.0.0.1, then have me set a password in its settings before I add a page. Then help me set up its email alert in that page's edit tab, with a separate mailbox, and let me type the password in myself. Ask me whether the supplier's terms allow it. Check once or twice a day. Never open it to the internet.
 - 10: my own launched store only. Use the protocols command. Don't run the shopping test unless I ask, and tell me what it could cost first.
 Step 7. Never ask me for a password or key in this chat, and never open or print one, or a .env file. Tell me where it goes, and I'll add it myself.
 Step 8. Never use customers' names, addresses, emails or order numbers. If a file I give you has them, stop and ask me to take them out.
