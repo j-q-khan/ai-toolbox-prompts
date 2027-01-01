@@ -1,0 +1,10 @@
+[ ] Every job title, date and number matches my real history.
+[ ] Nothing hints at a skill or program I haven't used.
+[ ] Any AI tool it names is one I really used. The repo tells Claude to write "Claude Code".
+[ ] The company name and job title match the advert.
+[ ] Anything it says about the company is on the company's own website.
+[ ] Nothing odd from the advert, or about a different job, got in.
+[ ] The letter is in my own words.
+[ ] The resume is the length I want. The repo's own style is two pages, on A4 paper.
+[ ] My phone number and email are right, and my street address isn't there.
+[ ] I'm the one sending it.
