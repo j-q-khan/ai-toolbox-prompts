@@ -1,0 +1,29 @@
+Line,Tidewell (made-up example),Your store,Where the number comes from
+PART 1: ONE ORDER,,,
+Selling price,34.00,,You choose it
+Supplier's price for one,9.00,,Ask the supplier
+Supplier's shipping for one,5.00,,Ask the supplier. If you pay the import duty add it here
+Card fee: percent,2.9,,Shopify Basic online in the U.S. was 2.9 percent plus 30 cents on January 1 2027. Check yours
+Card fee: fixed part,0.30,,Same page as the line above
+Card fee on this order,"=ROUND(B3*B6/100+B7,2)","=IF(C3="""","""",ROUND(C3*C6/100+C7,2))",Worked out for you
+Left before refunds,"=ROUND(B3-B4-B5-B8,2)","=IF(C3="""","""",ROUND(C3-C4-C5-C8,2))",Worked out for you
+Refunds in every 100 orders,10,,A planning guess and not a statistic. Try 5 and 20 as well
+Set aside for refunds,"=ROUND(B3*B10/100,2)","=IF(C3="""","""",ROUND(C3*C10/100,2))",The full price times your guess. Assumes the supplier gives nothing back
+Left from each order before ads and duty and the store plan,"=ROUND(B9-B11,2)","=IF(C3="""","""",ROUND(C9-C11,2))",Worked out for you
+PART 2: EACH MONTH,,,
+Store plan for one month,39.00,,Shopify Basic billed monthly was 39 dollars on January 1 2027. Add any paid apps here
+Orders that only pay for the plan,"=IF(MAX(B12,0)=0,""Loses money"",ROUNDUP(B14/B12,0))","=IF(C3="""","""",IF(MAX(C12,0)=0,""Loses money"",ROUNDUP(C14/C12,0)))",Before ads
+PART 3: BEFORE THE FIRST ORDER,,,
+One sample with shipping,14.00,,Ask for it to come off your first order
+Web address for one year,16.00,,A .com was around 16 dollars a year in Shopify's guide. Renewal can differ
+Theme,0.00,,Shopify's Theme Store has free ones
+First month of the store plan,=B14,"=IF(C14="""","""",C14)",From the line above
+Money to open,"=SUM(B17:B20)","=IF(C3="""","""",SUM(C17:C20))",Worked out for you
+Supplier orders you can pay for while payouts are on the way,10,,Your choice
+Cash for those orders,"=ROUND(B22*(B4+B5),2)","=IF(C3="""","""",ROUND(C22*(C4+C5),2))",Worked out for you
+One chargeback fee,15.00,,Shopify's U.S. fee on January 1 2027. The disputed sale is taken back as well
+Money to keep aside,"=ROUND(B23+B24,2)","=IF(C3="""","""",ROUND(C23+C24,2))",Worked out for you
+Total before ads and duty,"=ROUND(B21+B25,2)","=IF(C3="""","""",ROUND(C21+C25,2))",Worked out for you
+PART 4: GET AN ANSWER BEFORE YOU PAY,,,
+Import duty and who pays it,Ask the supplier in writing,,Not in the total above
+Money for ads,Your number,,Not in the total above
