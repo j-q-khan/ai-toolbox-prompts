@@ -1,6 +1,6 @@
 # Example LinkedIn profile (invented)
 
-Dana Whitlock and Marlow & Finch are invented. This was written by hand from Dana's finished resume (`part-02/EXAMPLE-RESUME.md`), so on screen it is always labelled "Example output".
+Dana Whitlock and Marlow & Finch are invented. This was written by hand from Dana's finished resume (`part-02/EXAMPLE-RESUME.md`), so on screen it is always labelled as an example.
 
 ```
 HEADLINE BEFORE
