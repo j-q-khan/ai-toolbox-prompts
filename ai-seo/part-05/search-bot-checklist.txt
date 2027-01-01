@@ -1,0 +1,33 @@
+SEARCH BOT CHECKLIST (your own site only)
+
+[ ] 1. Open https://geoready.dev/tools/ai-crawler-robots-checker/ and paste in your link.
+        Free, no account. Run by Auriti Labs, who make geo-optimizer-skill.
+        Their privacy page says the report is kept for 24 hours and your IP address isn't in it.
+[ ] 2. Look at these three. They are SEARCH bots:
+        OAI-SearchBot      ChatGPT search
+        Claude-SearchBot   Claude search
+        PerplexityBot      Perplexity search
+[ ] 3. These are TRAINING bots. Blocking them is your choice, and it's separate:
+        GPTBot (OpenAI)    ClaudeBot (Anthropic)
+[ ] 4. There are two answers for a search bot: the robots.txt rule, and the page request.
+        robots.txt says no:      find the line that blocks it, and remove or change that line.
+                                   A new group for one bot can make it skip your general rules.
+        page request blocked:    the file is fine, but your security may be stopping it. Go to 5.
+[ ] 5. Send your host the message in prompts.md. The checker only imitates the bots,
+        so a good security system may refuse it and still let the real ones in.
+[ ] 6. Is your site on Cloudflare? Look here before you write:
+        Security, Settings, filter by Bot traffic, AI Crawler and Agent access policies.
+        Search should say Allow (do not block).
+        On the same page, look at Bot Fight Mode. Perplexity says it can still challenge its bots.
+        It also stops bad bots, so ask whoever runs your site before you turn it off.
+[ ] 7. For Google's AI answers: Search Console, Settings, Search generative AI.
+        Sites are included by default. Check nobody has changed it.
+[ ] 8. OpenAI says a robots.txt change takes about 24 hours to be picked up.
+
+Passing this doesn't mean any AI will mention you. It means the door isn't shut.
+Ignore the score in the full audit: it gives points for llms.txt, which Google Search ignores.
+
+FOR PEOPLE WHO USE A TERMINAL (from the project's own guide, not run by us)
+  uvx --from geo-optimizer-skill geo audit --url https://yoursite.com
+  uvx --from geo-optimizer-skill geo access --url https://yoursite.com
+Needs uv. The second one compares a browser's visit with an AI bot's. Leave out "geo fix --apply".
