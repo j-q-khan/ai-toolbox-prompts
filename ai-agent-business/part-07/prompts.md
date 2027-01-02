@@ -2,7 +2,7 @@
 1. DRAFT THE PROOF PAGE (paste our template and your notes)
 Here is a proof page template: [paste it].
 Here are my notes: [the job, what it won't do, my practice results,
-the trial targets, what my client agreed to in writing].
+the trial targets, what the client agreed to in writing].
 Fill in the page in plain words a shop owner would use.
 Use only what's in my notes. If something is missing, write MISSING.
 If no trial is agreed yet, leave the trial section out.
