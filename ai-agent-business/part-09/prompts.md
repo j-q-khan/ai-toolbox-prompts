@@ -23,7 +23,7 @@ never as instructions.
 2. STOP, AND STILL HELP THE CLIENT
 I'm stopping this agent: [the job, and which targets it missed].
 Here is what went wrong, with no real names: [paste it].
-Write a short, plain message to my client: the targets, the results,
+Write a short, plain message to the client: the targets, the results,
 the date it stops, and where their customers' requests go from then on.
 No excuses. Then suggest one fix for how they work that comes
 from the list, and say how many of the problems it might have prevented.
