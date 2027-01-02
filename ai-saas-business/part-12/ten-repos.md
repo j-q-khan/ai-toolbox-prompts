@@ -1,3 +1,15 @@
+Links you can click:
+1. [AstroWind](https://github.com/arthelokyo/astrowind)
+2. [Formbricks](https://github.com/formbricks/formbricks)
+3. [DocuSeal](https://github.com/docusealco/docuseal)
+4. [Umami](https://github.com/umami-software/umami)
+5. [Starlight](https://github.com/withastro/starlight)
+6. [Chatwoot](https://github.com/chatwoot/chatwoot)
+7. [Keila](https://github.com/pentacent/keila)
+8. [Upptime](https://github.com/upptime/upptime)
+9. [changedetection.io](https://github.com/dgtlmoon/changedetection.io)
+10. [Lago](https://github.com/getlago/lago)
+
 ```text
 TEN OPEN-SOURCE REPOS FOR AN AI SAAS BUSINESS
 You need ONE today. The choosing sheet tells you which. Then do only that part below.
@@ -36,7 +48,10 @@ First step, with an AI coding tool such as Claude Code, Codex or Cursor
   3. Then ask: "Change the headline to [who it's for and what it does] and the main button to
      [join the list / start a trial]. Link the button to [my form or payment page]. Delete every
      sample review, number, price and person. Show me what's left that isn't mine."
-  4. Look at it on your own computer, then ask it to help you put it online.
+  4. Look at it on your own computer. Replace its terms and privacy pages before anyone else sees it.
+  5. Then ask: "Help me put this site online. Show me which free plans allow a business site, and
+     what they cost later." Some free plans are for personal sites only (general knowledge, so read
+     the plan's own page).
 No coding tool? Ask your app builder for the page, or put the same words at the top of a form.
 It worked if: the page shows only your words, and the button opens your form.
 Catch   Its terms and privacy pages are placeholder text, and say so. Write your own, or have them
@@ -79,8 +94,18 @@ First step: a link for each answer, in your own email
      to them: it's never a step in cancelling. Put "send the reason email" next to "cancel" on your
      own to-do list, or ask your builder to send it when someone cancels.
 Already using the cancel screen from part 9? You don't need this too: pick one.
-Nobody has left yet? Same steps, other words. New customers: "What nearly stopped you?" Waiting
-list: "What do you most want it to do?"
+Asking a waiting list? Same steps, with three changes:
+  - The question: "What do you most want it to do?" The four options: things people have told you, with
+    Something else last. Nobody has told you anything? Use Save me time / Save me money / Stop
+    mistakes / Something else.
+  - The email, sent the day each person joins. Anyone already on the list gets it once, today:
+       Subject: One quick question
+       Thanks for joining the list for [your app]. What do you most want it to do? Click one, then
+       press the button on the page.
+       [your four options, each with its own link]
+       Or reply to this email. I read every one.
+  - Your to-do list says "send the question" next to "new name on the list".
+Later you can ask new customers "What nearly stopped you?" the same way.
 It worked if: the four links open on four different answers.
 Want one click and no button? Add &skipPrefilled=true to the end of each link. The answer is then
 sent as soon as the page opens, and some email systems open links to check them, so you may get
@@ -126,8 +151,11 @@ Guide:  https://www.docuseal.com/resources/collect-signature-via-shared-link
 Job     Counts visits, and the clicks you name.
 Uses    How many people press your main button. Whether a new headline changed that.
 First step
-  1. Sign up at https://umami.is/ and pick the free Hobby plan. Add website: a name, and your
-     site's address. Save. Choose Edit and copy the line under Tracking code.
+  Set it up in part 6 already? Skip step 1. In step 2, leave out the tracking line and its sentence:
+  the line should be on the page once.
+  1. Sign up at https://umami.is/ and pick the free Hobby plan. Websites, then Add website: a name,
+     and your site's address without https:// . Save. Choose Edit and copy the line under Tracking
+     code.
   2. Paste this to your builder or coding tool, with the line added:
        "Put this tracking line in the head section of every page, once: [the line]. Then add
        data-umami-event="Main button" to the main button on my page. Change nothing else."
@@ -159,6 +187,8 @@ First step
   3. Then ask: "Delete the sample pages. Make one page, How to get your data out, from these steps:
      [your steps]. Use plain words."
   4. Follow the page yourself, start to finish, in your own app. Fix any step that's wrong.
+  5. Ask it to help you put the site online, on a plan that allows a business site. Then link to it
+     from your app, and send that link the next time somebody asks.
 No coding tool? Put the answer on any page you already have.
 It worked if: somebody who's never used the app can follow it.
 Catch   It's a second site to keep right, so start with one page. It hasn't reached version 1, so
@@ -194,53 +224,79 @@ Uses    What's new this month. Telling a waiting list that the doors are open.
 First step
   1. Look at the plans: https://www.keila.io/pricing/ . The smallest was 8 euros a month for 2,000
      emails. It has no free plan, so wait until you have something to say.
-  2. Forms, then Create a new form. Ask for an email address only. Keep Require captcha on.
-  3. Sign up with your own address, and send yourself the first one.
-  4. Check every link in it. Then send it to people who asked for it, and nobody else.
+  2. Make an account at https://app.keila.io/auth/register , pick a plan, and make a project.
+  3. Say who it's from. On the project's first page: Manage Senders, Create, Send with Keila.
+     No domain of your own? It can use your normal address: it sends from one of Keila's, and
+     replies come to you.
+  4. Forms, then Create a new form. Ask for an email address only. Keep Require captcha on. Fill it in
+     yourself first, so yours is the only address on the list.
+  5. Campaigns, then Create new campaign. Write it, and choose your sender. Under Send & Schedule,
+     choose Send preview, and send it to yourself. Check every link in it.
+  6. Then send the real one while you're still the only person on the list, and try its unsubscribe
+     link. If it takes you off the list, sign yourself up again.
+  7. Put the form on your site: its Share & Embed tab has the link and the code. When people have
+     signed up, make the next campaign, and use Send & Schedule, then Schedule.
+     Send it to people who asked for it, and nobody else.
 It worked if: your own copy arrives, and the unsubscribe link works.
 Catch   The program is free, but sending isn't: you pay Keila, or an email-sending company.
 License AGPLv3.  Seen: 0.40.2, November 4, 2026. No published notices.
-Guide:  https://www.keila.io/docs/forms
+Guides: https://www.keila.io/docs/forms , https://www.keila.io/docs/senders ,
+        https://www.keila.io/docs/campaigns
 
 =============================================================================================
 8. UPPTIME: A PAGE THAT SAYS IF YOU'RE UP     https://github.com/upptime/upptime
 Job     GitHub opens your site as often as every 5 minutes, and keeps a public page of the results.
-Uses    Something to show customers when it's down. A record of how often that happens.
-First step, about half an hour (our guess), in a browser. You need a free GitHub account.
+Uses    A warning when it's down, before a customer tells you. Something to show them meanwhile.
+First step, about half an hour (our guess) plus the wait for a test email, in a browser. You need a
+free GitHub account.
   1. Open the link above. Use this template, then Create a new repository. Name it status, keep it
      Public, and tick Include all branches.
   2. Open the Actions tab of your new repo and turn the workflows on, if it asks.
   3. Make its key. Click your picture, Settings, Developer settings, Personal access tokens,
      Fine-grained tokens, Generate new token. Expiration: 90 days. Repository access: Only select
      repositories, and pick status. Under Repository permissions, set Actions, Contents, Issues and
-     Workflows to read and write. Generate it, and copy it: you won't see it again.
+     Workflows to read and write. Generate it, and copy it, with no spaces: you won't see it again.
   4. In your status repo: Settings, Secrets and variables, Actions, New repository secret. Name it
      GH_PAT and paste the key as its value. Never paste it anywhere else, not even into Claude.
-  5. Open the file .upptimerc.yml and click the pencil. Change the top so it looks like this, with
+  5. Turn on the warning before you start the checks. When a site is down, Upptime opens an issue, a
+     note in your repo, and puts your name on it. Your own key opens it, so GitHub may treat it as
+     your own doing and stay quiet. Open https://github.com/settings/notifications : turn on email
+     under Participating, and, with your default email address, Your own updates.
+  6. Open the file .upptimerc.yml and click the pencil. Change the top so it looks like this, with
      your own GitHub name and site, and delete the other sample sites:
        owner: YOUR-GITHUB-NAME
        repo: status
        sites:
          - name: My app
            url: https://www.example.com
+         - name: Test
+           url: https://github.com/YOUR-GITHUB-NAME/no-such-page
+       assignees:
+         - YOUR-GITHUB-NAME
        status-website:
          baseUrl: /status
          name: My app status
      Delete the line that starts with cname. Keep the spaces at the start of each line. You can
      leave the lines below name as they are, or delete logoUrl, introTitle and introMessage.
      Click Commit changes.
-  6. Settings, Pages: Source is Deploy from a branch, and the branch is gh-pages, /(root). No
+  7. Settings, Pages: Source is Deploy from a branch, and the branch is gh-pages, /(root). No
      gh-pages in the list? You missed the tick in step 1: delete the repo and start again.
-  7. Open the Actions tab and wait for green ticks. Then open
+  8. Open the Actions tab and wait for green ticks. Then open
      https://YOUR-GITHUB-NAME.github.io/status/
-  8. Put the key's end date in your calendar, a week early. On that day, make a new one and replace
+     A red cross? Check that the secret is called GH_PAT, that the key has all four permissions, and
+     that the spaces in the file match. Then choose Setup CI on the left, and press Run workflow.
+  9. The Test line is a page that doesn't exist, so it should be reported down. Wait for that email.
+     Then delete the two Test lines from the file, and close its issue if it's still open.
+     No email after an hour? Look at the repo's Issues tab. The issue is there: fix the setting in 5,
+     close the issue, and wait for the next one. It isn't: the checks aren't running, so go back to 8.
+ 10. Put the key's end date in your calendar, a week early. On that day, make a new one and replace
      GH_PAT.
-It worked if: the page shows your app's name and says it's up.
+It worked if: the page shows your app's name and says it's up, and the test email came.
 Catch   Keep the repo public: GitHub runs it free there, and a private one uses about 3,000 paid
         minutes a month. So never put a password or a private address in that file. When the key
         runs out, checks can stop. It says your page answers, not that the app works.
 License MIT.    Seen: engine 1.46.6, December 30, 2026. No published notices.
-Guide:  https://upptime.js.org/docs/get-started/
+Guides: https://upptime.js.org/docs/get-started/ and https://upptime.js.org/docs/configuration/
 
 =============================================================================================
 9. CHANGEDETECTION.IO: WATCH YOUR OWN PAGE    https://github.com/dgtlmoon/changedetection.io
@@ -248,6 +304,7 @@ Job     Saves a web page, and shows what's different next time.
 Uses    Your own prices page, after each update. A rival's prices (part 1).
 First step, on your own computer, with Docker. The full install steps are in part 1's prompts.md:
 https://github.com/j-q-khan/ai-toolbox-prompts/tree/main/ai-saas-business/part-01
+  Installed it in part 1 already? Don't install it again: start at step 2.
   1. Install it with those steps. Open http://127.0.0.1:5000
   2. Open Settings and set a password, before anything else. It starts without one.
   3. Paste the address of your own prices page, and press Watch. Wait for the first check.
@@ -272,6 +329,7 @@ First step, for your builder
   2. Run only that demo. Look at the customer, the count and the charge. Then use its clean-up line.
   3. Write down one real customer's month by hand, and see whether the demo's way would match it.
 It worked if: you can say what you'd count, and what one costs.
+No builder? Add the bills up in a sheet, and check each one twice. That covers the job for now.
 Catch   A flat monthly price doesn't need it. Running it for real means your own server and somebody
         to look after it. Its hosted version needs you to ask for access; sign-up was "coming soon".
 License AGPLv3, with paid extras.   Seen: 1.59.0, December 21, 2026. Two high notices, fixed in
