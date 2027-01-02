@@ -1,3 +1,4 @@
+```text
 1. QUESTIONS FILE TO QUESTION LIST (attach or paste the file)
 Here is a public office's questions and answers file about something
 it wanted to buy. Turn it into ten plain questions I can ask a buyer
@@ -26,3 +27,4 @@ Its own guide asks for Make, Node 24 and Docker.
 Use the newest release. Versions before 1.6.2 had
 serious security holes, since fixed.
 Start with one made-up contact, a note and a reminder.
+```

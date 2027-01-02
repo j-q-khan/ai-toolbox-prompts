@@ -1,3 +1,4 @@
+```text
 BUYER QUESTION LIST: ASK BEFORE YOU PITCH
 Sources checked January 1, 2027. Nothing here promises income.
 Questions marked (C) come from Coventry, Rhode Island's file, in our words.
@@ -52,3 +53,4 @@ MADE-UP EXAMPLE (Nora, a tax office)
  3. They wait until morning.
  8. It must never answer tax questions.
 Where she is: has the problem. Nobody has agreed to pay.
+```
