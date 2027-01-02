@@ -225,6 +225,7 @@ First step
   1. Look at the plans: https://www.keila.io/pricing/ . The smallest was 8 euros a month for 2,000
      emails. It has no free plan, so wait until you have something to say.
   2. Make an account at https://app.keila.io/auth/register , pick a plan, and make a project.
+     Its public code says a person checks every new account first, so allow time for that.
   3. Say who it's from. On the project's first page: Manage Senders, Create, Send with Keila.
      No domain of your own? It can use your normal address: it sends from one of Keila's, and
      replies come to you.
@@ -253,9 +254,10 @@ free GitHub account.
      Public, and tick Include all branches.
   2. Open the Actions tab of your new repo and turn the workflows on, if it asks.
   3. Make its key. Click your picture, Settings, Developer settings, Personal access tokens,
-     Fine-grained tokens, Generate new token. Expiration: 90 days. Repository access: Only select
-     repositories, and pick status. Under Repository permissions, set Actions, Contents, Issues and
-     Workflows to read and write. Generate it, and copy it, with no spaces: you won't see it again.
+     Fine-grained tokens, Generate new token. Give it any name. Expiration: 90 days. Repository
+     access: Only select repositories, and pick status. Under Repository permissions, set Actions,
+     Contents, Issues and Workflows to read and write. Generate it, and copy it, with no spaces: you
+     won't see it again.
   4. In your status repo: Settings, Secrets and variables, Actions, New repository secret. Name it
      GH_PAT and paste the key as its value. Never paste it anywhere else, not even into Claude.
   5. Turn on the warning before you start the checks. When a site is down, Upptime opens an issue, a
@@ -286,9 +288,11 @@ free GitHub account.
      A red cross? Check that the secret is called GH_PAT, that the key has all four permissions, and
      that the spaces in the file match. Then choose Setup CI on the left, and press Run workflow.
   9. The Test line is a page that doesn't exist, so it should be reported down. Wait for that email.
-     Then delete the two Test lines from the file, and close its issue if it's still open.
+     Then delete the two Test lines from the file, and close any Test issue that's still open.
      No email after an hour? Look at the repo's Issues tab. The issue is there: fix the setting in 5,
-     close the issue, and wait for the next one. It isn't: the checks aren't running, so go back to 8.
+     then change "name: Test" to "name: Test 2" and commit. That counts as a new site, so it opens a
+     new issue. Closing the old one doesn't. It isn't there: the checks aren't running, so go back to 8.
+     Still no email the second time? Don't count on the warning: open your status page each morning.
  10. Put the key's end date in your calendar, a week early. On that day, make a new one and replace
      GH_PAT.
 It worked if: the page shows your app's name and says it's up, and the test email came.
