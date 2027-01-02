@@ -31,6 +31,7 @@ ASK, IN THIS ORDER (don't describe your app)
    ______________________________________________________
 7. I'm putting together a first version. Could I show you on [day]?
    Who pays for tools here, and could they join us?
+   Pick a day that gives you time to make something to show. Part 4 covers that.
    ______________________________________________________
 8. Who do you know who used a tool for this and stopped?
    Ask them to pass your number on. Don't write down a stranger's details.
@@ -41,12 +42,15 @@ FILE  They showed me something real: a bill, a sheet,        YES  NO  UNKNOWN
       a note, a tool on screen or its old bill, or how
       they do it.
 COST  They pay or paid for it, or it takes them about        YES  NO  UNKNOWN
-      an hour or more a month. Less, and no payment, is NO.
+      an hour or more a month, now or before they stopped.
+      Less than that, and no payment, is NO. Under an hour, and my notes don't mention payment: UNKNOWN.
 DATE  They agreed a day to see the first version, with       YES  NO  UNKNOWN
-      whoever pays the bills.
+      whoever pays the bills. If they pay the bills
+      themselves, a day is enough.
 
 YES is 1 point. NO means I asked and the answer was no. UNKNOWN means I didn't ask,
 they have a file but I haven't seen it, the cost had no number ("it takes ages"),
+it's under an hour and I didn't ask about payment,
 or I don't know who pays the bills.
 Score: ____ out of 3
 
@@ -72,11 +76,24 @@ MY TEN (keep going until ten people score 3)
 | 9   |       |      |      |      |       |                 |
 | 10  |       |      |      |      |       |                 |
 Aim for about 4 by hand, 3 who pay for a tool, 3 who paid and stopped.
+Add rows as you go: people who don't count stay on the list, so you'll likely need more than ten.
 
 MADE-UP EXAMPLE (Hannah and Breadflag are invented)
   Job      When flour goes up, work out which cafes need a new price
   Spoke to 10 small bakeries: 4 by hand, 3 paying for a tool, 3 paid and stopped
   FILE     7 yes, 3 no. The 3 don't count. The 7 still need COST and DATE
+  So at most 7 of these can count. To reach ten, she needs at least 3 more owners.
+
+  ONE OF THE 7, SCORED (made up)
+  Person no. 2   Trade: bakery   Group: by hand
+  FILE  YES      Showed a flour bill, and a notebook with the new prices in pencil
+  COST  YES      About 90 minutes a month. Pays for no tool
+  DATE  UNKNOWN  Hannah forgot to ask
+  Score: 2 out of 3. NOT YET
+  Ask next: "I'm putting together a first version. Could I show you on Tuesday,
+  with whoever pays for tools here?"
+  The owner says yes to Tuesday, and she pays the bills herself.
+  DATE is now YES. Score: 3 out of 3. COUNTS
 
 EARLY SIGN IT'S GOING WRONG: lots of praise, and nobody shows you anything.
 You probably described your app too soon.
