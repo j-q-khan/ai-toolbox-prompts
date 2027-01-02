@@ -1,3 +1,4 @@
+```text
 PROOF PAGE: WHAT MY AGENT DID, WHAT IT WON'T DO, AND WHAT I DON'T KNOW YET
 One plain page for your own website. Fill it in, then delete the notes.
 Sources checked January 1, 2027. Nothing here promises sales or income.
@@ -94,3 +95,4 @@ Trial with a tax office, 4 weeks, about 48 requests
 Permission: the office said yes in writing to its targets, without its name.
 Left off on purpose: the requests she logged by hand, because they came from
 the office's customers.
+```

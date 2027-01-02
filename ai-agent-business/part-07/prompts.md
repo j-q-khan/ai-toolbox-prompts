@@ -1,3 +1,4 @@
+```text
 1. DRAFT THE PROOF PAGE (paste our template and your notes)
 Here is a proof page template: [paste it].
 Here are my notes: [the job, what it won't do, my practice results,
@@ -65,3 +66,4 @@ DOES YOUR AGENT OFFER AN MCP SERVER (a way for AI apps to connect to it)?
 The official list is the MCP Registry, still in preview:
   https://modelcontextprotocol.io/registry/about
   If it doesn't, skip this.
+```
