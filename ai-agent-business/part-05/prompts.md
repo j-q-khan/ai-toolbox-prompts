@@ -1,3 +1,4 @@
+```text
 1. FILL IN THE PROPOSAL (paste the blank template, your log, your exit sheet)
 Fill in a one-page proposal for [my agent] for [my kind of buyer]
 from the blank template, my log and my exit sheet,
@@ -32,3 +33,4 @@ Legal wording: Common Paper's AI Addendum, free, CC BY 4.0
   It attaches to either of Common Paper's own software agreements.
   You fill in its cover page. Have a lawyer check it.
 Support and uptime wording: https://github.com/CommonPaper/SLA
+```

@@ -1,3 +1,4 @@
+```text
 PROPOSAL: [what the agent does, in a few words]
 For: ____________________   From: ____________________   Date: __________
 This offer stands until: __________
@@ -65,3 +66,4 @@ MADE-UP EXAMPLE (Nora, a tax office; not typical)
 6. Nora re-runs the whole log before the old model stops.
    2 hours included. The office pays for more, at a price agreed first.
 7 and 8. Left for you: ask your buyer.
+```
