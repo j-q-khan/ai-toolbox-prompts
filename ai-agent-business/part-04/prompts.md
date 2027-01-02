@@ -1,3 +1,4 @@
+```text
 1. LOG TO JOB DESCRIPTION AND TEST LIST (paste your log)
 Here is my log from doing an agent's job by hand: [paste it, with names,
 phone numbers and private details removed].
@@ -34,3 +35,4 @@ Test list: promptfoo, https://github.com/promptfoo/promptfoo
   It needs Node.js and a key for your AI provider, who may charge.
   Put the test list in a CSV file, one test on each line.
   Start with ten. Remove real names: the tests go to your AI provider.
+```

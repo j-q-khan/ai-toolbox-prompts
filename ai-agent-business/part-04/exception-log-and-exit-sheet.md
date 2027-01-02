@@ -1,3 +1,4 @@
+```text
 EXCEPTION LOG AND EXIT SHEET: BE THE AGENT FIRST, THEN CHARGE
 An exception is a request that isn't on your list. The exit sheet says,
 before a trial starts, which results mean build, narrow or stop.
@@ -54,3 +55,4 @@ Trial: 4 weeks, about 48 requests, price $300
   Wrong bookings: 2 or fewer
   Her checking time, average: 30 seconds or less
   Results: later in this series
+```
