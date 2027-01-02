@@ -39,7 +39,8 @@ MY STOP LINE, the fewest customers that would make this worth carrying on: _____
    Less: change one thing before I spend more. Take the first that fits (5% is our rule of thumb):
      Nobody new, or 5% or less leaving: how I find customers, or who I sell to.
      Over 5% leaving: why they leave.
-   On the day in box 5, do the sum again with what you've counted. The same rule decides.
+   On the day in box 5, count three full months in the decision sheet from the "AI Startup" video.
+   That sheet decides.
 
 
 PAGE 2. THE PILOT PROPOSAL: ONE PAGE, FOR THE CUSTOMER
