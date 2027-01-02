@@ -1,3 +1,4 @@
+```text
 1. WRITE YOUR DECK (paste our deck file and your notes)
 Here is a ten-slide pitch deck file: [paste it].
 If I forgot to paste it, ask me for it before you write.
@@ -163,3 +164,4 @@ For an investor: $150 a month from a client beside about $34 a month to
 run, as planned for 52 typed chats: checking, AI model, hosting. Phone and speech would cost extra.
 Her setup, support and selling time and tax aren't in that. Nora isn't
 raising money; this only shows the difference.
+```
