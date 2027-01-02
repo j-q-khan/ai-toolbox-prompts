@@ -13,7 +13,8 @@ Part 4 of the AI SaaS Business series. Checked January 2, 2027.
 - Stripe, free trials: https://docs.stripe.com/payments/checkout/free-trials asks for a payment method by default, "to use after the trial ends"; 730 days at most
 - Stripe, trial reminders: https://docs.stripe.com/billing/subscriptions/trials/manage-trial-compliance once switched on, an email goes out 7 days before a trial ends, with a cancel link
 - Stripe, refunds: https://docs.stripe.com/refunds "Stripe's processing fees from the original transaction aren't returned"; a very early refund can go through as a reversal, with no fee kept
-- Stripe, cancelling: https://docs.stripe.com/billing/subscriptions/cancel
+- Stripe, cancelling: https://docs.stripe.com/billing/subscriptions/cancel on the Subscriptions page, the three-dot menu, "Cancel subscription", then immediately or later; "You can't cancel multiple live subscriptions at the same time in the Dashboard"
+- Stripe, switching a payment link off: https://docs.stripe.com/payment-links/share the three-dot menu, then "Deactivate"
 - AstroWind: https://github.com/arthelokyo/astrowind MIT licence; v1.0.0-beta.65, September 5, 2026; needs Node.js 22.22.3 or later; ships instructions for A.I. coding tools
 - PostHog, fake door tests: https://posthog.com/tutorials/fake-door-test "Make sure to be honest and transparent with users about what you are doing"
 - Lenny's Newsletter, waiting lists, 2022: https://www.lennysnewsletter.com/p/what-is-good-waitlist-conversion one writer's figures: about 20% pay if let in within a month, under 10% after three months
