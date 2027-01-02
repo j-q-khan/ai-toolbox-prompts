@@ -1,3 +1,4 @@
+```text
 1. TURN A WEEK OF READING INTO ONE IDEA TO CHECK (paste your tracker rows)
 Here are this week's rows from my idea tracker: [paste them, no real names].
 The trade I know best is: [your trade]. I can get an AI agent built.
@@ -74,3 +75,4 @@ Free, MIT license, no key. Newest release when checked: 2.7.0,
 September 27, 2026. Its maker lists one gap: no limit on a feed's size, so
 add only feeds you trust. Claude will see text written by strangers, so
 don't let it act on anything an article tells it to do.
+```

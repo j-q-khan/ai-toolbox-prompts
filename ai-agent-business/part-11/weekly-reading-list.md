@@ -1,3 +1,4 @@
+```text
 WEEKLY READING LIST AND IDEA TRACKER: ONE PAGE
 Use it once a week. End with one idea to check, not a longer list.
 Every link was opened on January 1, 2027. Nothing here promises income.
@@ -58,3 +59,4 @@ Early sign you're only collecting: the list grows, and the last column doesn't.
 MADE-UP EXAMPLE (Nora, a founder we invented; written by us)
 | Friday | "We retype every client form" | Tax office receptionist | a forum post | Owner | NONE YET |
 She doesn't build it. She checks first whether anyone has paid for it twice.
+```
