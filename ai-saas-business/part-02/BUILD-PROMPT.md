@@ -21,8 +21,8 @@ Step 6. List who still can't do the job, using only the limits those pages state
 Step 7. Optional second source: ask me to open https://killedbygoogle.com/ and pick one closed tool people used for work. Ask me to confirm the closure on Google's own page, whether it was ever paid for, why it closed, and what two alternatives charge today.
 Step 8. Fill in one row per idea: the job, where I found it, who asked and for how long, what they use now, what they pay now, whether it was just added, who still can't do it, and the links with dates.
 Step 9. For each row suggest one of three, and say why in two sentences.
-KEEP: there's a PRICE, and a group who already pay still can't do the job.
-PARK: there's a TOOL or WORKAROUND but no PRICE yet, or I don't know who's left out, or only people on a free plan are.
+KEEP: there's a PRICE, and a group who already pay still can't do the job. If that group is my guess, mark it GUESS and NOT SAFE YET.
+PARK: there's a TOOL or WORKAROUND but no PRICE yet, or I can't even guess who's left out, or only people on a free plan are.
 DROP: it was added for everyone who asked, or there's no proof of any kind after two sources.
 If my notes are thin, give your best suggestion anyway, mark it NOT SAFE YET, list every MISSING, and name the one page to open first.
 Step 10. Finish with the table, the best idea in one sentence, what would prove us wrong, and a date next month to check the release notes again. Then tell me to put that idea on a price ladder: every way people do the job now, cheapest first, with what each leaves out.

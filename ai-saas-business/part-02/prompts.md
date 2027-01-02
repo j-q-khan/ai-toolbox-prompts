@@ -2,6 +2,7 @@
 1. SORT A REQUEST THREAD (take the names out first)
 Here is one request thread from [company]'s public board, with names removed: [paste it].
 Today's date: [date]. The link: [link].
+If I forgot to paste it, ask me first. A blank date or link is fine.
 Use only what's in the text, and never guess.
 List, each with a short quote of 15 words or fewer and its date if shown:
 every spreadsheet or workaround somebody built, every other tool they say they use,
@@ -16,6 +17,7 @@ Here is what people asked for: [one sentence].
 Here are the company's newest release notes: [paste, with link and date].
 Here is its help page for the feature: [paste, or write "didn't find one"].
 Here are its plans and prices: [paste, or write "didn't find them"].
+If I forgot the release notes, ask me first.
 Use only these. Tell me whether it was added, when, and on which plans.
 If the notes don't mention it, say "not in the notes you pasted".
 Then list who still can't do the job, using only the limits the pages state.
