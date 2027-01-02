@@ -2,7 +2,7 @@
 IDEA TRACKER: ONE CHORE, TWO BUYERS, ONE PRICE
 Copy this page into a document or a notes app. No posts yet? Start with the job link in ten-places.md.
 Once a week: add the useful posts to list A, then give each chore one line in list B, even with one buyer.
-Open the job link by hand, never with a feed app, a script or a scheduled Claude task: Freelancer.com's
+Open the job link by hand, never with a feed app, a script, Claude or another AI: Freelancer.com's
 terms don't allow automated visits without its written permission.
 Leave out names, usernames and emails, and use your own words. A box you can't fill? Write "not known yet".
 
@@ -28,6 +28,8 @@ if each of them has the chore and wants it done.
 In "What it gets wrong", write one thing: what it can't do for this chore, your GUESS, "no complaints
 found", or "not known yet". Slow support, or a complaint about something else, isn't about this chore.
 Write "no complaints found" only when you've also checked that it does everything those buyers asked for.
+Write a GUESS only when a complaint hints that the tool may fall short on this chore, such as being hard
+to adapt. Just a hunch of your own? Leave it out, and write "no complaints found" or "not known yet".
 
 C. DECIDE (our rules of thumb, the same words as the idea log from earlier in this series)
   KEEP  there's a price, and people who already pay still can't do the job

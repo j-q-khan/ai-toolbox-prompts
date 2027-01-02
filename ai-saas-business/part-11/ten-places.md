@@ -1,4 +1,4 @@
-Links you can click. Open the first one by hand, once a week: no feed app, script or scheduled Claude task.
+Links you can click. Open the first one yourself, by hand, once a week: never with a feed app, a script, Claude or another AI.
 1. [Freelancer.com jobs](https://www.freelancer.com/rss.xml?keyword=invoice)
 2. [Hacker News](https://news.ycombinator.com/item?id=50880426)
 3. [Xero Product Ideas](https://productideas.xero.com/forums/967115-invoices-quotes/status/5361156)
@@ -7,8 +7,9 @@ Links you can click. Open the first one by hand, once a week: no feed app, scrip
 6. [PricingSaaS](https://pricingsaas.com/companies)
 7. [Tally's blog](https://blog.tally.so/tag/building-in-public/)
 8. [Startup to Last](https://share.transistor.fm/s/85e944a7)
-9. [The Panel](https://panelpodcast.com/65)
+9. [The Panel](https://panelpodcast.com/65) (one host, Brian Casel, sells a paid community and coaching)
 10. [Cory Zue](https://www.coryzue.com/writing/the-year-everything-changed/)
+
 
 ```text
 TEN PLACES TO LOOK FOR STARTUP IDEAS
