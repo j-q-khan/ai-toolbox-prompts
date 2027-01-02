@@ -4,6 +4,8 @@ Part 11 of the AI Agent Business series. Checked January 1, 2027.
 
 - Shopify Community, search: https://community.shopify.com/search?q=manually%20order%3Alatest newest first, opens without an account; among the threads: unpaid wholesale orders tracked in a spreadsheet (https://community.shopify.com/t/654028) and artwork approvals stuck in email (https://community.shopify.com/t/751988). The first was opened by a small brand about its own orders; the second asks how other shops do it, so it may be research. Most results are replies, and only 4 of the 50 newest were a thread's first post; many other posts by app makers, some marked [Offer]. Posts for "spreadsheet" and "by hand" came up the same way
 - Shopify, what it is: https://www.shopify.com/ "The All-in-One Commerce Platform for Businesses"
+- Discourse, the forum's software, its search box code: https://github.com/discourse/discourse/blob/main/frontend/discourse/app/components/search-menu/search-term.gjs the first Enter shows a short list, a second within 15 seconds opens the full results; not tried on Shopify's own site
+- Claude's desktop app: https://claude.com/download
 - Construction Dive, Technology page: https://www.constructiondive.com/topic/technology/ newest story December 23, 2026; several items on the page are marked as sponsored
 - Y Combinator, Requests for Startups: https://www.ycombinator.com/rfs Winter 2027 first, then eight older lists back to Summer 2024; "ideas we'd like to see founders tackle"; its items include robots, space and government benefits paperwork
 - Exploding Ideas, archive: https://explodingideas.beehiiv.com/ newest Sunday Edition December 27, 2026; its plan page shows Deep Dives at $15 a month or $150 a year: https://explodingideas.beehiiv.com/upgrade

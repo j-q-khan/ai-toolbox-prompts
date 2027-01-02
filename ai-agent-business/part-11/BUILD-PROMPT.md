@@ -13,7 +13,7 @@ Rules for every step:
 - An idea is a guess until somebody has paid for it. Say so each time you rank one.
 Step 1. Ask which trade or job I know from the inside, and who in it does the paperwork.
 Step 2. Tell me to open https://community.shopify.com/search?q=manually%20order%3Alatest and look through the newest posts. Most results are replies, so tell me to go up to each thread's first post. If my trade isn't online shops, ask me for a forum and a trade paper in my own trade, and tell me to search the forum for "manually".
-Step 3. Ask me to paste up to five posts, without usernames. For each, say whether an owner, a seller or a reporter is talking. Keep only the owners' chores.
+Step 3. Ask me to paste up to five posts, without usernames. For each, say whether an owner, a seller or a reporter is talking. Drop the sellers'. Keep a reporter's, but rank it below an owner's.
 Step 4. Tell me to open https://www.ycombinator.com/rfs, compare the newest list with two older ones, and tell you any problem that comes back. Mark it WISH LIST, not demand.
 Step 5. Tell me to open one free Sunday Edition at https://explodingideas.beehiiv.com/ . Ask who the new customer is, in my own words. Mark it HUNCH.
 Step 6. Put everything in a table: the chore in their words, who has it, where I saw it, owner or seller, and who has paid for it. Write NONE YET where I have no link.

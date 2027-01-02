@@ -35,6 +35,8 @@ In order: Shopify Community, Construction Dive, The Agent Idea, Growth
 Unhinged, A Smart Bear, Failory's newsletter, Michael Lynch, and Startups
 For the Rest of Us.
 Shopify's feed is every new post, not the search, so still run the search.
+Construction Dive's is all its news, not only the Technology page. Michael
+Lynch's is his monthly posts, which grade that month's goals.
 We found no feed for Exploding Ideas or for Y Combinator's list: bookmark them.
 
 3. EVERY FRIDAY
@@ -45,6 +47,9 @@ We found no feed for Exploding Ideas or for Y Combinator's list: bookmark them.
 [ ] Pick ONE idea and check whether anyone has paid for it twice.
 
 4. THE TRACKER
+To fill it in, copy it into a spreadsheet or any document, one row per chore.
+No spreadsheet? One line per chore in a notes app works too. Don't know
+something yet? Leave it blank: prompt 1 copes with blanks.
 | Date | The chore, in their words | Who has it (job, not name) | Where I saw it (link) | Seller or owner talking? | Who has paid for it, and twice? |
 |------|---------------------------|----------------------------|-----------------------|--------------------------|---------------------------------|
 |      |                           |                            |                       |                          |                                 |
