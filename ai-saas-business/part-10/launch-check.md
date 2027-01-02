@@ -18,6 +18,7 @@ No sign-in of your own, because an app builder set it up? Send the message in th
     Change both to my app's name.  Shortened, 2 to 10 characters. The longer one, 5 to 22.
       Plain letters, numbers and spaces. No apostrophe: JO'S KILN becomes JOS KILN.
       Too long? Keep whole words: THE KILN DIARY becomes KILN DIARY.
+      Your product in Stripe can have a name of its own, used first for subscriptions: notes, A1.
     NOW.  Shortened: ____________  Longer: ______________________  Support email: ________________
 
 [ ] 2. The email when a card fails (5 minutes)
@@ -39,16 +40,18 @@ No sign-in of your own, because an app builder set it up? Send the message in th
     No domain of your own yet? Write NONE.
 
 [ ] 6. Write in the dates to look (2 minutes): "Next look" under all eight rows in part B.
+    Haven't answered a row yet? Write a day this week, and answer it then.
 
-What you can answer today: rows 1, 2 and 8, and often 4 and 5. Rows 3 and 6 need your numbers, and
-row 7 needs a look at somebody else's page. Those three are extra time, so give them a day this week.
+The 20 minutes cover part A and the dates. Answering the rows is extra: paste part A into prompt 1, or
+go through part B yourself. Rows 3 and 6 need your numbers, unless it's too early for them, and row 7
+needs a look at somebody else's page.
 
 B. THE EIGHT MISTAKES
 Give each row one answer. Read down this list, and stop at the first that fits:
   NOT MINE     the row says so. Next look: three months from today
   TOO EARLY    the row says so. Next look: the day it stops being too early. Can't tell? A month
   SIGN         one sign is enough. Do the row's "Do" this week. Next look: what the row says
-  DON'T KNOW   you haven't looked, or can't tell. Next look: a day this week
+  DON'T KNOW   you haven't looked, or can't tell. Next look: a day this week, unless the row says
   FINE         you looked, and there's no sign. Next look: what the row says
 The cut-offs, such as "more than half" and "the next ten", are our own rules of thumb.
 
@@ -57,8 +60,10 @@ The cut-offs, such as "more than half" and "the next ten", are our own rules of 
    Too early   never
    Sign        the shortened descriptor wasn't your app's name, or a short form customers would
                know. Or it was empty, and the longer one isn't your app's name, or is over 10 characters,
-               so Stripe cuts it. Or somebody has asked "what's this charge?" since you last changed it
-   Don't know  no payment company yet, or an app builder has the sign-in (notes, A1)
+               so Stripe cuts it. Or your product has its own name there, and it isn't your app's.
+               Or somebody has asked "what's this charge?" since you last changed it
+   Don't know  no payment company yet: next look is the day you open the account. Or an app builder
+               has the sign-in: send the message in the notes, A1, this week
    Do          A1. Somebody asked? Answer the same day, with prompt 2
    Next look   the day after your next new customer pays. Ask them what their statement says
    ANSWER: ____________  Next look: __________  I saw: ____________________  I'll do: ________________
@@ -66,10 +71,11 @@ The cut-offs, such as "more than half" and "the next ten", are our own rules of 
 2. DAY ONE: NOBODY TELLS THE CUSTOMER THEIR CARD FAILED. Judge what you found BEFORE you changed it.
    Not mine    you'll never take cards
    Too early   never
-   Sign        the email was off. Or somebody's card failed and no email went to them, even if
-               they've gone since. One person is enough
-   Don't know  no payment company yet, or an app builder has the sign-in (notes, A1)
-   Do          A2, then write to anybody whose payment is late now
+   Sign        the email was off when you looked. Or it was on when somebody's card failed, and no
+               email went to them. One person is enough
+   Don't know  no payment company yet: next look is the day you open the account. Or an app builder
+               has the sign-in: send the message in the notes, A1, this week
+   Do          A2. Was it on already? See the notes, A2. Then write to anybody whose payment is late now
    Next look   every month
    ANSWER: ____________  Next look: __________  I saw: ____________________  I'll do: ________________
 
@@ -104,8 +110,9 @@ The cut-offs, such as "more than half" and "the next ten", are our own rules of 
 
 6. MONTH 6: ADS WHILE CUSTOMERS LEAK OUT
    Count       the last three full months added up, the same way as Part 9's decision sheet: no free
-               trials, no pilots, nobody who pays yearly (only sell yearly? See the notes, B6)
-   Too early   under three full months, or fewer than 10 customers on the day they started
+               trials, no pilots, nobody who pays yearly (most pay yearly? Use the notes, B6)
+   Too early   under three full months since your first payment, or fewer than 10 customers on the day
+               those three months started
    Sign        as many left as joined, or more. Nobody joined at all? That's a sign too
    Do          stop paying for ads, or don't start. Then fill in Part 9's sheet. It decides, not this row:
                https://github.com/j-q-khan/ai-toolbox-prompts/tree/main/ai-saas-business/part-09
@@ -133,8 +140,9 @@ The cut-offs, such as "more than half" and "the next ten", are our own rules of 
    Next look   a month before it runs out
    ANSWER: ____________  Next look: __________  I saw: ____________________  I'll do: ________________
 
-DO THIS FIRST: the SIGN with the lowest number. No SIGN? The DON'T KNOW with the lowest number.
-Neither? Nothing to fix: put the eight dates in your calendar.   Mine: row ______, by ____________
+DO THIS FIRST: the SIGN with the lowest number that you haven't fixed yet. None? The DON'T KNOW with the
+lowest number that you can look into this week. Neither? Nothing to fix: put the eight dates in your
+calendar.   Mine: row ______, by ____________
 
 MADE-UP EXAMPLE: HANNAH'S CHECK, SEPTEMBER 30, THE END OF MONTH 6
 She did it six months late. App: Breadflag, which tells bakeries which cafes need a new price.
@@ -161,7 +169,7 @@ A5  Runs out January 20. Renews by itself: yes. Reminders go to her personal ema
                            "price list". No price note to cafes
 8  FINE        Dec 20      renews by itself, and she opens the         check the card saved there still works
                            reminders
-Do this first: row 2, done the same day.
+Do this first: nothing left. Row 2 was her only SIGN, and she fixed it the same day.
 Also due today: an outside security test, 1.4 on her sheet from Part 7. Still NO. Looking again Dec 31.
 We don't say the email would have kept those two. What she saw on Square's page is invented: check
 the real page yourself.

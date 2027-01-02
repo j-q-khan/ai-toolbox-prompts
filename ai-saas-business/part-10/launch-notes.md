@@ -29,7 +29,10 @@ An app builder set up Stripe, and you have no sign-in? Send this to its support,
 built your app. Rows 1 and 2 are DON'T KNOW until they answer:
   "Whose Stripe account takes my customers' money, and how do I sign in to it myself?
   What is its shortened descriptor, and does my product have its own statement descriptor?
-  Is 'Send emails when card payments fail' switched on?"
+  Is 'Send emails when card payments fail' switched on?
+  If I can't sign in, please tell me what both are now, then set the shortened descriptor to [my app's
+  name, 10 characters at most] and switch that email on."
+The money goes into their account, not yours? Ask how to move to an account in your own name.
 
 No payment company yet? Rows 1 and 2 are DON'T KNOW. Next look: the day you open the account, before your
 first sale.
@@ -54,13 +57,16 @@ Others           Search their help for "statement descriptor" and "failed paymen
                  Ask their support both questions, and write DON'T KNOW until they answer.
 
 A5. YOUR DOMAIN
-Not found in the lookup?   Use your domain company's page.
+Not found in the lookup?   Use your domain company's page. Don't know which company? Search your email for
+                 your domain's name.
 Two reminders    Domain sellers have to send two, about a month and a week before.
 Renews by itself?   That only works while the card saved there works. Check it when you look.
-Shutting down?   Close every account first, then keep renewing the domain. Part 9 has the order.
+Shutting down?   Never delete the account that holds the domain. Close the others, and keep renewing the
+                 domain with a card you'll still have. Part 9's closing checklist has the order.
 
 B2. TWO OF FIVE
-It's only Hannah's result. You don't need five people to have left: one failed card with no email is a sign.
+It's only Hannah's result. You don't need anybody to have left: the email being off is a sign by itself. Once
+it's on, people whose cards failed before that don't count again.
 
 B3. WHO HAS THE PROBLEM?
 Ten sign-ups: 6 don't have it. SIGN. Ten sign-ups: 5 or more do. FINE. Ten sign-ups: 4 do, 4 don't and 2 you
@@ -82,8 +88,9 @@ Why a month?     One newsletter writer's 2022 estimate: about 20% pay when they'
 B6. ADS INTO A LEAK
 Full month       The first day to the last. Leave out the month you're in.
 Where to look    Your payment company's list of subscriptions, with the start and end dates.
-Only sell yearly?   Too early until ten people have reached their first renewal. The sign is five or more of
-                 the last ten not renewing. Row 2 matters more for you: one failed card can lose a year.
+Most pay yearly?   Count only those. Too early until ten people have reached their first renewal. The sign is
+                 five or more of the last ten not renewing.
+                 Row 2 matters more for you: one failed card can lose a year.
                  Stripe can also "Send emails about upcoming renewals":
                  https://dashboard.stripe.com/settings/billing/automatic
 
@@ -104,8 +111,8 @@ This isn't part of the 20 minutes.
    change sets off an alert.
 6. Save, then choose where alerts go in the Notifications tab.
 Its guide:       https://changedetection.io/tutorial/how-monitor-keywords-any-website
-Page comes back empty?   Open the Request tab and pick the Chrome option, which its guide says needs an
-                 extra part. Too much? Do it by hand.
+Page comes back empty?   Open the Request tab and pick the Chrome option. Doesn't work, or too much? Do it
+                 by hand.
 Hosted           $8.99 a month on January 2, 2027.
 
 READ ONE FAILURE AT YOUR OWN STEP (free)
