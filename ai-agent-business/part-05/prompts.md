@@ -21,6 +21,7 @@ Switch-off dates: look on the day you write the proposal, then monthly.
   Claude: https://platform.claude.com/docs/en/about-claude/model-deprecations
 PDF from a text file: Typst, https://github.com/typst/typst
   Put the prices once at the top of the file, and use them from there.
+  Install it first. Windows: winget install --id Typst.Typst  Mac: brew install typst
   The command from its own guide: typst compile file.typ
   Don't run "typst init" on a template file a stranger sends you: in
   versions 0.11.0 to 0.15.1 a bad one could copy your private files.

@@ -29,7 +29,7 @@ This offer stands until: __________
    Its maker's switch-off page, last looked at on: __________
    When the maker sets a switch-off date, [who] re-runs the log's requests
    on the replacement, against the same targets, before that date.
-   ____ hours included. Anything longer is quoted and agreed first.
+   ____ hours included. Then [who] pays, at a price agreed first.
 7. THE DATA. Kept where: ____________  Who can see it: ____________
    May anyone train AI on it? ____________________________________________
 8. ENDING IT. Notice needed: __________  Money returned if: ______________
@@ -98,6 +98,7 @@ Switch-off dates: look on the day you write the proposal, then monthly.
   Claude: https://platform.claude.com/docs/en/about-claude/model-deprecations
 PDF from a text file: Typst, https://github.com/typst/typst
   Put the prices once at the top of the file, and use them from there.
+  Install it first. Windows: winget install --id Typst.Typst  Mac: brew install typst
   The command from its own guide: typst compile file.typ
   Don't run "typst init" on a template file a stranger sends you: in
   versions 0.11.0 to 0.15.1 a bad one could copy your private files.

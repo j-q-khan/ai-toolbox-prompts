@@ -23,7 +23,7 @@ This offer stands until: __________
    Its maker's switch-off page, last looked at on: __________
    When the maker sets a switch-off date, [who] re-runs the log's requests
    on the replacement, against the same targets, before that date.
-   ____ hours included. Anything longer is quoted and agreed first.
+   ____ hours included. Then [who] pays, at a price agreed first.
 7. THE DATA. Kept where: ____________  Who can see it: ____________
    May anyone train AI on it? ____________________________________________
 8. ENDING IT. Notice needed: __________  Money returned if: ______________
