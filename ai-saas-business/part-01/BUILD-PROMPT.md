@@ -15,7 +15,7 @@ Step 1. Ask for one job somebody does, who does it, and how they do it today. If
 Step 2. Ask me to fill in the ladder, cheapest first: by hand, a paid spreadsheet, a free or cheap app, a mid-priced app, a big app. For each one I need the name, the price, the link, the date I checked, and what it leaves out for this buyer, taken from its own page. By hand needs no price or link. If I looked and found nothing for a step, "none found" is an answer, not MISSING. Tell me to look for the spreadsheet by searching Etsy for the job plus "spreadsheet".
 Step 3. Ask what I typed for my first search. Point out every word a buyer wouldn't say, such as AI, tool, platform, analysis or automation.
 Step 4. Ask me to get a real buyer to finish this sentence: I wish something would tell me when ... Ask for the answer word for word, with no name. If I have nobody to ask yet, let me write what they'd grumble about on a bad day, and mark it GUESS.
-Step 5. Write five searches using only those words. Ask me to run them, or run them yourself if you can search the web. Add what turns up to the ladder, with links.
+Step 5. Write five searches using only those words, plus "app" and the kind of buyer. Ask me to run them, or run them yourself if you can search the web. Add what turns up to the ladder, with links.
 Step 6. Show the whole ladder. List every MISSING and every GUESS.
 Step 7. Suggest one of three, and say why in two sentences.
 SKIP: nobody charges for anything at any step, after both searches.

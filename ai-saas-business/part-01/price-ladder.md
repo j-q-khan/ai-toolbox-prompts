@@ -22,18 +22,24 @@ The job: ______________________   Who does it: ______________________
 [ ] 2. Search 1, in my words: ______________________
 [ ] 3. Ask one buyer to finish this, and write it down word for word:
        "I wish something would tell me when ______________________"
-[ ] 4. Search 2, using only the buyer's words: ______________________
+       Nobody to ask yet? Write what they'd say on a bad day, and mark it GUESS.
+[ ] 4. Search 2, in the buyer's words: ______________________
+       You can add "app" and the kind of buyer. Nothing about AI, tools or analysis.
 [ ] 5. Add what turned up to the table.
 
 [ ] 6. Decide:
        SKIP    nobody charges for anything, at any step
-       NARROW  one already does the whole job for this buyer: narrower buyer, new ladder
+       NARROW  one already does the whole job for this buyer: pick a narrower buyer,
+               and start again on a fresh copy of this page
        BUILD   people pay, and they all leave out a piece a narrow buyer needs
+       None fits?  they leave out different things: pick a smaller job and check again
        The missing piece: ______________________
 
 [ ] 7. If the big app added it, I'd still offer: ______________________
        Nothing? Narrow it again.
 [ ] 8. Nearest three price pages, compared with two years ago at https://web.archive.org/
+       Paste the page's address, press Browse History, pick the year, then a day
+       with a blue dot. Some pages were never saved.
        What moved to a pricier plan: ______________________
 [ ] 9. Date to check those three pages again: ______________________
 
@@ -41,6 +47,7 @@ Early sign you stopped too soon: every word you searched was yours, not the buye
 
 MADE-UP EXAMPLE (Hannah is invented; the apps are real, prices from their own pages)
 First buyer: small cafes. Job: spot when a supplier's price goes up.
+  By hand          checks each invoice against the last one
   Paid spreadsheet search Etsy yourself   we give no price: its pages didn't open for us
   Cheap app        SparkReceipt          $5.75 a month billed yearly: says it spots price rises
   Free, then paid  VendorWatch (iPhone)  10 free scans, then $9.99 a month
@@ -48,11 +55,26 @@ First buyer: small cafes. Job: spot when a supplier's price goes up.
   Big app          MarketMan Starter     $249 a month, 50 invoice scans
   Search 1: "AI invoice analysis tool for coffee shops". Mostly restaurant systems.
   SparkReceipt was further down the same results, so look past the first few.
+  One owner's words: "tell me when my supplier puts their prices up, from a photo
+  of the invoice".
   Search 2: "app that tells me when my supplier puts their prices up, photo of the
-  invoice, small cafe". VendorWatch was near the top. Result: NARROW.
+  invoice, small cafe". VendorWatch was near the top.
+  What it leaves out for a small cafe with an iPhone: nothing we saw. Result: NARROW.
 Second buyer: small bakeries that sell to cafes. When flour goes up, a cafe may need a new price.
   Free app         Tako      free for one bakery: invoice photo, price alerts
+                   leaves out: which cafe to tell, and a note to it (none seen on its page)
   Mid-priced app   BakeOnyx  $66 a month billed yearly (Growth): which accounts are profitable
+                   leaves out: a price note to each cafe (none seen on its pages)
+  By hand, paid spreadsheet, big app: not filled in here. Fill in all of yours.
+  Search 1: "app for a small bakery that scans a supplier invoice and writes a price
+  increase note to each cafe customer". We didn't find one.
+  A baker's words (GUESS, nobody asked yet): "tell me which cafes to put prices up for,
+  from a photo of my flour invoice, and write the message".
+  Search 2: "bakery app photo of flour invoice tells me which cafes to put prices up for
+  and writes the message". We didn't find one.
   Missing piece: from the invoice photo to a note for each cafe that needs a new price.
-  We didn't find one in our searches. There may be one we missed.
+  There may be one we missed. Result: BUILD, but it isn't safe yet: ask a real baker first.
+  If the big app added it, she'd still offer: a simpler tool, under $66 a month, for a baker
+  with a few cafes. If bakers won't pay for that, she narrows again.
+  Price pages compared with two years ago: not done yet. Check again: February 1, 2027.
 ```
