@@ -8,6 +8,8 @@ Part 7 of the AI Agent Business series. Checked January 1, 2027.
 - Center for Open Science, preregistration: https://www.cos.io/initiatives/prereg researchers specify their "research plan in advance" of a study; it gives "increasing the credibility of your results" as a reason
 - promptfoo, project page: https://github.com/promptfoo/promptfoo MIT license; "now part of OpenAI"; newest release 0.128.0, December 13, 2026; no published security advisories when checked
 - promptfoo, output formats: https://www.promptfoo.dev/docs/configuration/outputs/ the HTML report is a "Shareable standalone file" with pass/fail statistics; it can show prompts, requests and full answers, includes the settings used, and hides sensitive fields on a "best-effort basis (not comprehensive)"
+- promptfoo, sharing: https://www.promptfoo.dev/docs/usage/sharing/ `--no-share` stops a run's results being uploaded
+- promptfoo, testing a web address: https://www.promptfoo.dev/docs/providers/http/ it can send requests to any HTTP endpoint
 - promptfoo, configuration guide: https://www.promptfoo.dev/docs/configuration/guide/ `defaultTest` sets details shared by every test
 - Gatus, project page: https://github.com/TwiN/gatus Apache-2.0 license; newest release v5.38.0, October 28, 2026; no published security advisories when checked; its multi-step checks are marked ALPHA
 - Rule of three: https://en.wikipedia.org/wiki/Rule_of_three_(statistics) no failures in n runs still allows a true rate of up to about 3 divided by n, at 95% confidence

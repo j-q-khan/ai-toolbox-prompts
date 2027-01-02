@@ -4,6 +4,7 @@ Here are my notes: [the job, what it won't do, my practice results,
 the trial targets, what my client agreed to in writing].
 Fill in the page in plain words a shop owner would use.
 Use only what's in my notes. If something is missing, write MISSING.
+If no trial is agreed yet, leave the trial section out.
 Then list every claim on the page, where it came from,
 and flag each one I can't back up.
 Keep the failures in. Leave results as "Not in yet" until I give you them.
@@ -25,8 +26,14 @@ promptfoo, https://github.com/promptfoo/promptfoo
   It needs Node.js, and your agent's AI model may bill you for each run.
   For each request, write down what a right answer looks like first,
   so it has something to mark against.
-  Save the results as one web page:
-    promptfoo eval --output report.html
+  Install it first: npm install -g promptfoo
+  The project page above shows how to set up the list and the model's key.
+  Then, in the folder that holds your list (promptfooconfig.yaml),
+  save the results as one web page:
+    promptfoo eval --no-share --output report.html
+  (--no-share keeps the results from being uploaded to promptfoo.)
+  Once it's checked (see below), put report.html on your website and
+  link to it from the proof page.
   Put the buyer's opening hours and name under defaultTest, as vars,
   so you change them once for each new buyer:
     https://www.promptfoo.dev/docs/configuration/guide/
@@ -35,12 +42,16 @@ promptfoo, https://github.com/promptfoo/promptfoo
   The report can show your prompts, the requests and the agent's full
   answers, along with the settings used. It tries to hide secrets, but its
   guide says that's "best-effort", so open it and look before you post it.
-  Point it at a practice calendar, never at the real one.
+  Test the agent itself, not only the AI model behind it. If the agent
+  has a web address that takes requests, this page shows how to connect it:
+    https://www.promptfoo.dev/docs/providers/http/
+  Use a practice calendar, never the real one.
 
 FOR WHOEVER BUILDS YOUR AGENT: THE STATUS PAGE
 Gatus, https://github.com/TwiN/gatus
-  Apache-2.0 license, v5.38.0, October 28, 2026. It runs in Docker
-  on your own server, which you pay for.
+  Apache-2.0 license, v5.38.0, October 28, 2026. You can run it in
+  Docker on your own server, which you pay for. Its project page also
+  links to a managed version, gatus.io.
   Check that the chat answers, not only that the web page opens.
   Its multi-step checks are marked ALPHA, so start with a simple one.
   Leave "metrics" off, as it is by default.

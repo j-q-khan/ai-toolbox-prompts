@@ -13,7 +13,7 @@ Rules for every step:
 - Publish nothing about a client without their written yes to the exact words.
 Step 1. Ask for the agent's job in one sentence, the kind of business it's for, and when it works. If I'm not sure, suggest evenings and weekends first, and say that's only a suggestion.
 Step 2. Ask what it won't do, and who steps in for each of those, and how fast.
-Step 3. Ask whether a trial is agreed. If it is, ask for its length, the number of requests and each target. If it has already started, tell me to say so on the page.
+Step 3. Ask whether a trial is agreed. If it is, ask for its length, the number of requests and each target. If it has already started, tell me to say so on the page. If no trial is agreed yet, leave the trial section off the page, skip Steps 4 and 13, and carry on with my practice run. In Step 12, don't wait for a written yes.
 Step 4. Write a permission slip for the targets only, with the exact words to be published and a choice between naming the business and "a [kind of business]". Say that a saved copy may stay online, and that if they later say no to the results, the page will say only that the trial is finished and the results aren't being published. Ask whether people could guess who the business is even without its name. Tell me to wait for the signed yes.
 Step 5. Ask for my practice run: how many requests, how many passed, what failed and what I changed. Ask if every customer in it was made up. Keep the failures in.
 Step 6. If nothing failed, divide 3 by the number of requests and explain in one sentence how high the failure rate could still be. Say it only holds if practice looks like real requests.

@@ -20,9 +20,12 @@ What this doesn't prove: _________________________________________________
   None failed? Divide 3 by the requests. That's about how high the failure
   rate could still be: 30 clean runs, up to about 10 in 100.
   (95% confidence, rough below 30, only if practice looks like real requests)
+  Some failed? Give the count, and say real requests could do worse.
 Full report: [link]
 
 TRIAL with [kind of business], ____ weeks, about ____ requests
+  No trial agreed yet? Leave this section out until one is, and post the
+  practice run on its own. With made-up customers, it's yours to publish.
 Targets agreed on: __________   Posted on: __________
 | Target                        | Agreed      | Result       |
 |-------------------------------|-------------|--------------|
@@ -69,7 +72,7 @@ SAVE A DATED COPY
 2. Paste the page's web address under Save Page Now. Press SAVE PAGE.
 3. Keep the link it gives you, and open it to see that the page saved.
 You don't need an account for this. It saves one page, not your whole
-site, and a few sites can't be saved. A chat box won't work in the copy.
+site, and some sites can't be saved. A chat box won't work in the copy.
 It shows what the page said and when. It isn't legal proof.
 Trial already started? Save it today and say so. Don't claim it was earlier.
 
@@ -80,12 +83,14 @@ and there's nothing on it to point to.
 MADE-UP EXAMPLE (Nora and Lamplatch; example, written by us; not typical)
 After-hours booking, by typed chat, for small tax offices
 Won't do: tax questions, cancelling. The office's staff take those.
+When it's wrong: Nora checks every chat. If a booking is wrong, she tells
+the office, and its staff contact the customer and fix it.
 Practice run: 30 chats with made-up customers, 0 wrong bookings.
 What this doesn't prove: up to about 1 in 10 could still go wrong.
 Trial with a tax office, 4 weeks, about 48 requests
   Booked without staff: 38 or more of 48      Result: not in yet
   Wrong bookings: 2 or fewer                  Result: not in yet
-  Nora's checking time: 30 seconds or less    Result: not in yet
+  Nora's average check: 30 seconds or less    Result: not in yet
 Permission: the office said yes in writing to its targets, without its name.
 Left off on purpose: the requests she logged by hand, because they came from
 the office's customers.
