@@ -33,8 +33,12 @@ THE SUM: new customers a month / share who leave = the most customers this plan 
    It's a limit, and getting near it takes a long time. It isn't a forecast.
 
 MY STOP LINE, the fewest customers that would make this worth carrying on: ______  Hannah: 100
-   The sum gives my stop line or more: carry on. Less: change one thing before I spend more,
-   either how I find customers or who I sell to. Hannah: 120 is over 100, so she carries on.
+   First, is number 2 lower than number 1? If not, every customer loses me money: change the price
+   or the cost before anything else. Hannah: $1.07 is lower than $19.
+   The sum gives my stop line or more: carry on. Hannah: 120 is over 100, so she carries on.
+   Less: change one thing before I spend more. Take the first that fits (5% is our rule of thumb):
+     Nobody new, or 5% or less leaving: how I find customers, or who I sell to.
+     Over 5% leaving: why they leave.
    On the day in box 5, do the sum again with what you've counted. The same rule decides.
 
 

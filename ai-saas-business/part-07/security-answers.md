@@ -110,7 +110,8 @@ BEFORE YOU SEND IT
 [ ] I've filled in "Please don't upload yet" with the files we aren't ready for, or "nothing".
 [ ] All 25 have an answer.
 Send it to the buyer, and don't post it in public: a list of gaps helps the wrong people too.
-Update it when something changes. Then it's ready for the next buyer.
+Update it when something changes or a date slips, and send the new one to every buyer who has the
+old one. Then it's ready for the next buyer.
 
 1.2 AND THE PILOT AGREEMENT: Common Paper's Pilot Agreement 1.1 doesn't let the customer run
 security tests on your app. If you answer YES to 1.2, or they ask to test, agree that in writing

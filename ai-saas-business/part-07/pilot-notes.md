@@ -60,7 +60,9 @@ Limit         Your cap for one customer x sites, in something they can count, li
               against $95.
 Success       Something they can count without you, as "at least __ times in __".
               Before you send it, ask how many there'll be by the last day. Under 10 is too few to
-              tell you much, so count something that happens more often.
+              tell you much, so count something that happens more often. Nothing does? Count smaller
+              pieces, such as each line of a report. Still under 10? Keep the number, and have
+              them go through every one with you before they decide.
               Exactly on the number is a success.
               The count helps them decide. It doesn't decide for them: see "To carry on".
 Who counts    Somebody on their side, never you.
@@ -72,6 +74,9 @@ Draft ready   Two weeks before the last day. A pilot of 28 days or less? Before 
 Files         Ask your builder first: can we give them their files, can we delete our copy, and how
               long do backups keep it? Write a day after the last backup is gone. Your agreement may
               set a limit: Common Paper's says 60 days from when they ask.
+              Can't give files back yet? Take that promise off page 2, and say what you can do.
+              Can't delete yet? Get that built before anybody signs: Common Paper's terms
+              promise it, even if page 2 doesn't.
 
 C. HANNAH'S PAGE 2 (made up, and not typical)
 Pilot of      Breadflag.   For: a bakery group with five shops.   From: Hannah.
@@ -79,7 +84,8 @@ Problem       "A supplier's price goes up, and nobody spots which cafes need a n
 You get       A list of cafes that need a new price after each bill, and a draft note to each.
 We need       Photos of suppliers' bills from all five shops, and your bookkeeper's own list.
 Left out      Sending the notes. You check and send each one yourselves.
-Dates         Starts the day both sign. Ends on day 90. (90 days) Write real dates on yours.
+Dates         Starts on a day they agree before signing. Ends on day 90. (90 days) Write real
+              dates on yours.
 Price         $285 for the whole pilot: $19 x 5 shops x 90 / 30. Paid: by invoice, on the first day.
               Any sales tax is on top.
 Limit         1,000 photos a month: 200 x 5 shops.
@@ -95,7 +101,9 @@ Common Paper's Pilot Agreement, free: https://commonpaper.com/standards/pilot-ag
 1. Under "Available formats", download the cover page. Inside, it's called the Order Form.
 2. Fill in each row, and take out the drafting notes. Don't understand one? Ask the lawyer.
    Product             your app, in one sentence
-   Effective Date      the day it starts: the day of the last signature, or a date you choose
+   Effective Date      the day it starts. Choose the custom date, and write the start date from page 2.
+                       With "last signature", a late signature moves the form's last day and not
+                       page 2's. Not signed by the start date? Change the dates on both
    Pilot Period        how long, such as 90 days. Use the same length as page 2
    Fees                the pilot's price, from page 2. Free? Choose "Free Pilot"
    Payment Process     by invoice, or a saved card charged automatically. Free? Delete this row
