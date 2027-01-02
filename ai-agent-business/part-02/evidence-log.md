@@ -15,8 +15,7 @@ My idea: ________________________   Whose chore is it: ________________________
        Look for the same first six characters of the Prime Award ID in
        different years. They're the buying office's code.
 [ ] 3. Open each match and go to Additional Information. Write down the
-       Awarding Office (Agency Details) and the Number of Offers Received
-       (Competition Details).
+       Awarding Office (Agency Details) and the Number of Offers Received.
 [ ] 4. Count one- and two-star reviews of a similar product by cause. No names.
 [ ] 5. Fill in the log. Write NONE YET where there's no proof.
 
