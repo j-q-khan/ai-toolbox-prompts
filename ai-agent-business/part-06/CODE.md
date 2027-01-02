@@ -4,7 +4,7 @@ Two files from this video: the cost sheet with its formulas, and the prompts.
 
 ### cost-sheet.csv
 ```
-"AI AGENT COST SHEET: type over the Yours column. It starts with Nora's likely month. Prices checked January 1, 2027.",,,,
+"AI AGENT COST SHEET: type over the Yours column. It starts with Nora's likely month. Prices checked January 1, 2027. To try your own bad month, type over High.",,,,
 "Low, Likely and High are a made-up example (Nora, a tax office, typed chat only). They aren't typical.",,,,
 "1. TYPE THESE IN",Yours,Low,Likely,High
 "Chats a month",52,40,52,90
