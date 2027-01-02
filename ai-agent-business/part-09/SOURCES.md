@@ -9,6 +9,7 @@ Part 9 of the AI Agent Business series. Checked January 1, 2027.
 - Flagsmith, open report about that key: https://github.com/Flagsmith/flagsmith/issues/9337 says the sample value allows forging an admin's login; still open when checked
 - Flagsmith, pricing: https://www.flagsmith.com/pricing a Free plan at $0, up to 50,000 requests a month, 1 team member; "If you're on a free plan, you'll have 7 days to upgrade your plan" after going over
 - Flagsmith, making a switch: https://docs.flagsmith.com/managing-flags/core-management Features, Create Feature, then the switch under View, one environment at a time
+- Flagsmith, quick start: https://docs.flagsmith.com/getting-started/quick-start an organisation, then a project, which comes with Development and Production environments; keys are under Environment Settings
 - Flagsmith, when it can't be reached: https://docs.flagsmith.com/integrating-with-flagsmith/sdks/server-side default flags are used when "the network request to the API fails"
 - D.C. Courts, award 95C67826P0103: https://www.usaspending.gov/award/CONT_AWD_95C67826P0103_9534_-NONE-_-NONE- "ANNUAL RENEWAL" of a chat and chatbot license, $4,945.80, for October 9, 2025 to October 8, 2026, signed January 6, 2026
 - D.C. Courts, award 95C67827P0038: https://www.usaspending.gov/award/CONT_AWD_95C67827P0038_9534_-NONE-_-NONE- "FY 27 ANNUAL RENEWAL", the same license, $4,945.80, for October 9, 2026 to October 8, 2027, signed November 2, 2026
