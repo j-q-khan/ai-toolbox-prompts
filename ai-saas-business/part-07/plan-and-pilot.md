@@ -23,7 +23,7 @@ Where each number comes from, and what to do if you have nothing yet
               your builder what one customer's AI use costs. GUESS.
               Hosting is one bill for everybody, so write it here: $ _______ a month.
               Hannah allows $20. Your own time and tax aren't in these numbers.
-3. New        Count the people who started paying last month: the Customers column in your weekly
+3. New        Count the people who started paying last month: the New customers column in your weekly
               user plan, from the video before this one. Nothing yet? Write how many owners
               you can talk to in a month, and guess how many would pay. Keep it low. GUESS.
 4. Leaving    Customers who left last month / customers you had when it started x 100.
