@@ -211,7 +211,7 @@ Guide:  https://www.keila.io/docs/forms
 8. UPPTIME: A PAGE THAT SAYS IF YOU'RE UP     https://github.com/upptime/upptime
 Job     GitHub opens your site as often as every 5 minutes, and keeps a public page of the results.
 Uses    Something to show customers when it's down. A record of how often that happens.
-First step, about half an hour, in a browser. You need a free GitHub account.
+First step, about half an hour (our guess), in a browser. You need a free GitHub account.
   1. Open the link above. Use this template, then Create a new repository. Name it status, keep it
      Public, and tick Include all branches.
   2. Open the Actions tab of your new repo and turn the workflows on, if it asks.
@@ -241,7 +241,8 @@ First step, about half an hour, in a browser. You need a free GitHub account.
   8. Put the key's end date in your calendar, a week early. On that day, make a new one and replace
      GH_PAT.
 It worked if: the page shows your app's name and says it's up.
-Catch   The repo is public, so never put a password or a private address in that file. When the key
+Catch   Keep the repo public: GitHub runs it free there, and a private one uses about 3,000 paid
+        minutes a month. So never put a password or a private address in that file. When the key
         runs out, checks can stop. It says your page answers, not that the app works.
 License MIT.    Seen: engine 1.46.6, December 30, 2026. No published notices.
 Guide:  https://upptime.js.org/docs/get-started/
