@@ -22,13 +22,15 @@ Part 12 of the AI Agent Business series. Checked January 1, 2027.
 - Langfuse, users and alerts: https://langfuse.com/docs/observability/features/users and https://langfuse.com/docs/observability/features/alerts cost for each user ID; two alerts on the free plan
 - Langfuse, cost and private details: https://langfuse.com/docs/observability/features/token-and-cost-tracking and https://langfuse.com/docs/observability/features/masking
 - Langfuse, running your own: https://langfuse.com/self-hosting/deployment/docker-compose a step creates a random value for every password marked CHANGEME
+- Langfuse, connecting the agent: https://langfuse.com/docs/observability/get-started LANGFUSE_BASE_URL is the address; the European and U.S. ones differ
 - Gatus: https://github.com/TwiN/gatus Apache 2.0; 5.38.0, October 28, 2026; no published advisories; checks on a timer, looks for words on a page, sends alerts once an alert is set up
 - Marp CLI: https://github.com/marp-team/marp-cli MIT; 4.5.2, December 31, 2026; no published advisories; PowerPoint slides are "pre-rendered background images"
-- Marp for VS Code: https://github.com/marp-team/marp-vscode "Export slide deck..."; export doesn't work in the web version
+- Marp for VS Code: https://github.com/marp-team/marp-vscode "Export slide deck..."; export doesn't work in the web version, or in a folder you haven't told VS Code to trust
 - Flagsmith: https://github.com/Flagsmith/flagsmith mostly BSD-3-Clause; 2.304.0, December 31, 2026; two high advisories, fixed by 2.298.0
 - Flagsmith, pricing: https://www.flagsmith.com/pricing Free plan, $0, one team member, 50,000 requests a month
 - Flagsmith, sample file: https://raw.githubusercontent.com/Flagsmith/flagsmith/main/docker-compose.yml two keys set to "secret", one of which protects logins; open report: https://github.com/Flagsmith/flagsmith/issues/9337
 - Flagsmith, making a switch: https://docs.flagsmith.com/managing-flags/core-management
+- Flagsmith, connecting the agent: https://docs.flagsmith.com/integrating-with-flagsmith/sdks/server-side "Override the default Flagsmith API URL if you are self-hosting"
 - Fider: https://github.com/getfider/fider AGPLv3; 0.43.0, December 28, 2026; 20 published advisories, every one with a fixed version
 - Fider, pricing: https://fider.io/pricing "No credit card required"; a fair use limit of 250 posts
 - Fider, Private Board: https://github.com/getfider/fider/blob/main/public/pages/Administration/pages/PrivacySettings.page.tsx

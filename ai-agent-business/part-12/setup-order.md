@@ -16,7 +16,7 @@ didn't install or run any of them. Nothing here promises sales.
 [ ] I have a pitch to give ........................... 8 Marp
 [ ] One bad job would mean stopping everything ....... 9 Flagsmith
 [ ] Clients have problems and don't tell me .......... 10 Fider, or a shared sheet
-Nobody has agreed to buy yet? Choose only from 1, 2, 3, 5 and 8.
+Nobody has agreed to buy yet? Skip 4, 6, 7, 9 and 10.
 ~~~
 
 2. THE TEN
