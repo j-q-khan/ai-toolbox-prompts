@@ -14,10 +14,15 @@ No line yet?     An example, not Hannah's: bills $60, and your time has to bring
 Why write it first?   After you've seen the answer, it's tempting to move the line.
 
 2. WHO COUNTS
-Everybody pays yearly?   Leave out the sheet's part 3. Use one full year in place of three months:
-                 joined in the year x customers at the start of it / people who didn't renew. Don't divide
-                 by 3. Under a year old, or fewer than 10 at the start? It's too early to say.
-Some pay yearly?   Leave them out of parts 3 to 6. In part 7, add what each pays in a year / 12.
+Most pay yearly?   Count only the yearly ones, over the last full year, in place of parts 3 to 6.
+                 Price not higher than the cost (for a year, both)? PRICE FIRST.
+                 Under a year old, or fewer than 10 yearly customers at the start? TOO EARLY. Carry on
+                 looking for customers, and count again when a full year has passed.
+                 Nobody joined? STOP BUILDING. Everybody renewed? NO CEILING YET: count again in a year.
+                 Otherwise: joined in the year x customers at the start of it / people who didn't renew.
+                 Don't divide by 3. On or over your line, BUILD FURTHER. Under it, STOP BUILDING.
+                 Write the answer in part 9. Stopping? Go to part 7.
+Only some pay yearly?   Leave them out of parts 3 to 6. In part 7, add what each pays in a year / 12.
 A handful of customers at a high price?   This sheet won't suit you: one leaving changes everything. Ask
                  each of them if they'd renew, and decide on that.
 Hannah's pilot   It's one big customer, counted on its own, so it isn't in any number here.
@@ -26,6 +31,7 @@ Hannah's pilot   It's one big customer, counted on its own, so it isn't in any n
 Full month       The first day to the last. Leave out the month you're in.
 More left than you started with?   That can happen, because somebody can join and leave in the same month.
                  But left can't be more than start + joined. If it is, a number is wrong: count again.
+Somebody came back after leaving?   Count them as joined again.
 Where to look    Your payment company's list of subscriptions, with the start and end dates.
 Why not one month?   Hannah's months alone jump about:
                  Month 4:  6 x 21 / 1 = 126      Month 5:  5 x 26 / 2 = 65      Month 6:  6 x 29 / 2 = 87
@@ -36,7 +42,7 @@ Your plan and this sheet   The plan (from the plan video) uses guesses. It write
 
 4. BEFORE THE SUMS
 A. Price first   More customers can't fix a price that's lower than the cost: each one adds to the loss.
-B. Wait          A sheet made too soon counts the old months twice, from before the emails were on.
+B. Wait          A sheet made too soon counts old months, from before the emails or the new price.
 C. Too early     With fewer than 10 customers, one person leaving can swing the answer from stop to build.
                  Keep the first sheet and its date. If you start a new one each month, three months never pass.
                  TOO EARLY twice means the trouble is finding customers, and this sum can't fix that.

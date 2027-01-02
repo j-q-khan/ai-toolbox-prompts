@@ -48,17 +48,20 @@ Less than 31 days' notice in all? Stop the renewals the day you send it.
 3. BEFORE YOU TELL ANYBODY
 [ ] The export works: do it with one account, and open the file. No export? Ask your builder to add
     one, or send each customer their own files yourself.
-[ ] The app keeps working until the last day for everybody, even after their subscription ends.
-    Ask your builder to show you.
+[ ] The app keeps working until the last day for everybody, even after their subscription ends, and
+    they can still sign in and export for 14 days after it. Ask your builder to show you.
 [ ] There's enough money in the payment account for the refunds. Stripe usually keeps its fee
     on the payment you refund.
-[ ] The domain is set to renew by itself, with a card that won't run out soon.
+[ ] The domain is set to renew by itself, with a card you'll still have after you close.
+[ ] Find where you bought the domain. Is it the same account as your hosting, app builder or email?
+    Then don't delete that account in part 6: end its paid plans, and keep the account. Want to delete
+    it? Move the domain to another company first, and start early.
 [ ] The domain company's login uses a personal email. If it uses you@yourdomain, change
     it now: you'd lose it with your work email.
 
 4. TELL CUSTOMERS, THE SAME DAY NEW SALES STOP
 [ ] Payment links and sign-up forms are off.
-[ ] Email every customer. Don't rely on a note inside the app.
+[ ] Email every customer, and everybody on a free trial. Don't rely on a note inside the app.
 
   Subject: [App] is shutting down on [last day]
   We're shutting [app] down. It works as normal until [last day].
@@ -73,8 +76,10 @@ Less than 31 days' notice in all? Stop the renewals the day you send it.
 5. STOP RENEWALS, THEN REFUND
 In Stripe: Subscriptions, the three-dot menu, Cancel subscription. Its dashboard can't cancel
 several real subscriptions at once, so do them one by one, or ask your builder.
+On a free trial                     The day you send the notice, set it to end when the trial does, so
+                                    nobody is charged for the first time after your email.
 Pays monthly                        On the "stop renewals" date, set it to end at the end of
-                                    the period. Their last few days, if any, are free.
+                                    the period. Any days after that are free, until the last day.
 Pays yearly, renews before the      The day you send the notice, set it to end at the end of the
 last day                            period. They use the app free from then until the last day.
 Pays yearly, renews after the       On the last day, cancel it immediately, and choose the
@@ -83,20 +88,24 @@ Gave less than 31 days' notice, so  The same: on the last day, cancel it immedia
 a month runs past the last day      prorated refund.
 Pays by invoice or on a pilot       Follow your agreement. Send no new invoices for time after
                                     the last day.
+[ ] The day after the last day, open your list of subscriptions. Is one still active? Cancel it now,
+    or it can charge again. Do you take payments anywhere else, such as an app store? Look there too.
 [ ] Everybody who's owed a refund has it. Keep a list.
 
 6. SWITCH OFF, IN THIS ORDER (after the export date, and once the refunds are done)
 [ ] 1. Save what you must keep: invoices, payment history, agreements, your own records.
 [ ] 2. Outside services, one at a time: delete customers' data inside it, then delete the account.
        Stopping a paid plan isn't deleting the account. Nor is removing it from Google's page.
-       Leave hosting, payments, work email and the domain for the steps below.
+       Leave hosting, payments and work email for the steps below. Never delete the account that
+       holds the domain.
 [ ] 3. Your own database, files and backups: delete customers' data.
-[ ] 4. Servers and the hosting account.
+[ ] 4. Servers and the hosting account. Is the domain in that account? Keep the account.
 [ ] 5. The payment account: wait until every refund has arrived and nobody's disputing a payment.
        A failed refund can take up to 30 days to come back, so this and step 6 can be later than your
        date in part 2: https://docs.stripe.com/refunds
        Once it's shut you may not be able to see your history, so save that first.
-[ ] 6. Work email and the Google account behind it. First check that nothing on your list still
+[ ] 6. Work email and the Google account behind it. Is the domain in that account? Keep the account,
+       and end its paid plans. If not, delete it. First check that nothing on your list still
        signs in with it, above all the domain company: its login must be a personal email by now.
 [ ] 7. The domain: keep it. Renew it every year. Put the date in your own calendar too.
 
