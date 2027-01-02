@@ -1,3 +1,4 @@
+```text
 1. FIND REPEAT BUYERS (with usaspending-mcp-server connected)
 Search U.S. contract awards for the keyword [after hours answering],
 from January 1, 2022 to today.
@@ -26,3 +27,4 @@ Claude Code (needs Node.js 24 or later):
 claude mcp add usaspending-mcp-server -- npx -y @cyanheads/usaspending-mcp-server
 The first command in its guide uses the maker's own server instead,
 so your searches would pass through it.
+```

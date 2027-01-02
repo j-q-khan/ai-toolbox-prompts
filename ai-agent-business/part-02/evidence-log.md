@@ -1,3 +1,4 @@
+```text
 EVIDENCE LOG: DOES ANYONE ALREADY PAY FOR THIS?
 Sources checked January 1, 2027. Nothing here promises income.
 An amount is one dated purchase, never what an agent costs.
@@ -41,3 +42,4 @@ MADE-UP EXAMPLE (Nora, a tax office; the purchases are real)
 US Embassy Canberra, after-hours answering | 2022, 2023, 2024, 2026 | came back | PROOF
   that the job gets paid for. It isn't typed chat, and it isn't a tax office.
 A tax office paying for after-hours booking | NONE YET | ask one
+```
