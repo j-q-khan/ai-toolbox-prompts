@@ -1,3 +1,4 @@
+```text
 1. FILL IN THE COST SHEET (paste the sheet, with your numbers in it)
 Here is my cost sheet for [my agent]: [paste it].
 Ask me about the Yours column one line at a time.
@@ -52,3 +53,4 @@ What each chat cost: Langfuse, https://github.com/langfuse/langfuse
 Pay for the person who checks: https://www.bls.gov/ooh/
   Look up the job, then divide the hourly pay by 0.70 to add benefits.
   That's the average for all private employers in the United States.
+```
