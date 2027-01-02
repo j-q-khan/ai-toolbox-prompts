@@ -1,7 +1,20 @@
+Links you can click. Open the first one by hand, once a week: no feed app, script or scheduled Claude task.
+1. [Freelancer.com jobs](https://www.freelancer.com/rss.xml?keyword=invoice)
+2. [Hacker News](https://news.ycombinator.com/item?id=50880426)
+3. [Xero Product Ideas](https://productideas.xero.com/forums/967115-invoices-quotes/status/5361156)
+4. [WordPress one-star reviews](https://wordpress.org/support/plugin/ameliabooking/reviews/?filter=1)
+5. [Signs101](https://www.signs101.com/tags/software/)
+6. [PricingSaaS](https://pricingsaas.com/companies)
+7. [Tally's blog](https://blog.tally.so/tag/building-in-public/)
+8. [Startup to Last](https://share.transistor.fm/s/85e944a7)
+9. [The Panel](https://panelpodcast.com/65)
+10. [Cory Zue](https://www.coryzue.com/writing/the-year-everything-changed/)
+
 ```text
 TEN PLACES TO LOOK FOR STARTUP IDEAS
 For each one: the link, the first thing to do today, the trick, and what it sells.
 Every link opened on January 2, 2027, without paying. None of them know us or endorse this list.
+If a link here won't click, copy it into your browser.
 
 HOW TO USE THE JOB LINK (no account, about five minutes)
 [ ] 1. Open this in your browser:  https://www.freelancer.com/rss.xml?keyword=invoice
@@ -9,17 +22,18 @@ HOW TO USE THE JOB LINK (no account, about five minutes)
        (Command+F on a Mac) and type title to jump from job to job.
 [ ] 2. Change the last word to your chore and press Enter. Two words? Put a + between them, with no
        space:  https://www.freelancer.com/rss.xml?keyword=data+entry
-[ ] 3. Save two of those links as bookmarks. Set a weekly reminder to open both.
-Open it yourself. Freelancer.com's terms, checked January 2, 2027, don't allow robots or other automated
-visits without its written permission, and don't mention feed apps. So don't put this link in a feed app
-or ask an AI to fetch it. Don't copy posts, or collect anything about the people who wrote them:
-write the chore in your own words.
+[ ] 3. Save two of those links as bookmarks. Set a weekly reminder to open both by hand.
+Open it yourself, by hand, once a week. Freelancer.com's terms, checked January 2, 2027, don't allow
+robots or other automated visits without its written permission, and don't mention feed apps. So never
+put this link in a feed app or a script, and never have Claude or another AI open it, in a chat or on a
+schedule. Don't copy posts, or collect anything about the people who wrote them: write the chore in
+your own words.
 
 WHICH WORD TO USE
 Use the chore, not the trade. What came up on January 2, 2027 (yours will differ):
   invoice       20 jobs; about 7 wanted invoices typed in or the details pulled out, some by a person
   booking       20 jobs, from about a day and a half
-  appointment   20 jobs, two of them from dog groomers, and many from people hiring salespeople
+  appointment   20 jobs, many of them from people hiring salespeople
   data entry    20 jobs, from about two and a half days
   bakery        3 to 5 jobs, including a logo, a website and a game character
 You only ever see the 20 newest, so a weekly look is a sample. You're after a chore that keeps
@@ -31,6 +45,7 @@ PEOPLE PAYING FOR A CHORE
    Link      https://www.freelancer.com/rss.xml?keyword=invoice
    First     Open it, then open it again with your own chore as the last word.
    Trick     Look for the same chore from different buyers. Skip agencies hiring salespeople.
+   Feed      Don't use one. Open the link by hand, once a week (the reason is above).
    Sells     A place to hire freelancers.
 
 2. HACKER NEWS: "WHAT ARE YOU WORKING ON?"
@@ -57,7 +72,6 @@ COMPLAINTS ABOUT A TOOL
    Trick     For another plugin, open its page on https://wordpress.org/plugins/ and look at the
              web address: the part after /plugins/ is its name. Put that in place of ameliabooking.
              Open each review to see its date. The list shows the last reply, not the review.
-   Feed      https://wordpress.org/support/plugin/ameliabooking/reviews/feed/   (every star rating)
    Sells     Plugin makers sell paid versions.
 
 5. SIGNS101, FOR PEOPLE WHO MAKE SIGNS
@@ -65,7 +79,6 @@ COMPLAINTS ABOUT A TOOL
    First     Open three threads started by a shop, not by somebody selling an app.
    Trick     Then find your own trade's forum: search for the trade, plus forum and software.
              Nothing there? Try the trade, plus "what software do you use".
-   Feed      https://www.signs101.com/forums/-/index.rss   (every new thread, not only software)
    Sells     Adverts and memberships.
 
 WHAT A TOOL CHARGES
@@ -76,7 +89,6 @@ WHAT A TOOL CHARGES
    Trick     What moved to a dearer plan hints at what people pay more for.
              Check the website shown on the page. Its "Amelia" is a different company from the
              booking plugin. Tool not there? Use the price page on the tool's own site.
-   Feed      https://pricingsaas.com/feed.xml
    Sells     Pricing advice.
 
 WHAT HAPPENS AFTER YOU BUILD IT
@@ -117,7 +129,8 @@ Steps from its own help page, checked January 2, 2027. We haven't signed up or r
 https://www.inoreader.com/help/basic/feeds-sources/how-do-i-add-a-feed
 [ ] 1. Go to https://www.inoreader.com and make a free account.
        Its free plan allowed 150 feeds and asked for no credit card when checked.
-[ ] 2. Press Add feed, and paste a link marked Feed above into the website search box.
+[ ] 2. Press Add feed, and paste a Feed link from places 7 to 10 into the website search box.
+       Never the Freelancer.com link: open that one by hand.
 [ ] 3. Press Follow. The button changes to Following.
 Rather not sign up? Open those pages yourself once a month.
 

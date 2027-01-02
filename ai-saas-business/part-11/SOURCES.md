@@ -2,8 +2,8 @@
 
 Part 11 of the AI SaaS Business series. Checked January 2, 2027.
 
-- Freelancer.com, newest jobs for one word: https://www.freelancer.com/rss.xml?keyword=invoice 20 newest jobs, January 2, 2027; about 7 of them wanted invoices typed in or the details pulled out, some by a person; booking spanned about a day and a half; appointment held two dog groomers' jobs, which we paraphrase and don't link, so nobody is singled out; bakery gave 3 to 5 jobs during the day, one for a game character
-- Freelancer.com, terms, clause 33: https://www.freelancer.com/about/terms no robots or other automated access without written permission; feeds aren't mentioned, so open the link by hand
+- Freelancer.com, newest jobs for one word: https://www.freelancer.com/rss.xml?keyword=invoice 20 newest jobs, January 2, 2027; about 7 of them wanted invoices typed in or the details pulled out, some by a person; booking spanned about a day and a half; bakery gave 3 to 5 jobs during the day, one for a game character. The two dog groomers' jobs are paraphrased, with no link, date or country, so nobody is singled out
+- Freelancer.com, terms, clause 33: https://www.freelancer.com/about/terms no robots or other automated access without written permission; feeds aren't mentioned, so open the link by hand, once a week, and never with a feed app, a script or a scheduled Claude task
 - Inoreader, adding a feed: https://www.inoreader.com/help/basic/feeds-sources/how-do-i-add-a-feed Add feed, paste the address, Follow; then Following, Add to folder
 - Inoreader, how feeds work: https://www.inoreader.com/help/basic/feeds-sources/what-is-a-feed a new feed starts with up to 20 recent articles; they stay unread for 30 days, and All articles shows older ones
 - Inoreader, prices: https://www.inoreader.com/pricing "Free forever", "No credit card required", 150 feeds
