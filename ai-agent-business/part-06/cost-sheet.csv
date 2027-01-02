@@ -1,0 +1,28 @@
+"AI AGENT COST SHEET: type over the Yours column. It starts with Nora's likely month. Prices checked January 1, 2027.",,,,
+"Low, Likely and High are a made-up example (Nora, a tax office, typed chat only). They aren't typical.",,,,
+"1. TYPE THESE IN",Yours,Low,Likely,High
+"Chats a month",52,40,52,90
+"Finished jobs a month (from your log)",42,,42,
+"Customer messages in each chat",6,4,6,12
+"Tokens in, for each message",3000,2000,3000,6000
+"Tokens out, for each message",200,120,200,400
+"Model price in, dollars per million tokens",2,0.1,2,2
+"Model price out, dollars per million tokens",10,0.5,10,10
+"Seconds to check each chat",30,15,30,90
+"Hourly cost of whoever checks, dollars",26.1,18.27,26.1,26.1
+"Hosting and other fixed bills a month, dollars (placeholder)",20,10,20,40
+"Your limit, chats a month",60,60,60,60
+"Your monthly price, dollars",150,150,150,150
+"2. THE SHEET WORKS THESE OUT (dollars)",Yours,Low,Likely,High
+"Model, each chat",=B6*(B7*B9+B8*B10)/1000000,=C6*(C7*C9+C8*C10)/1000000,=D6*(D7*D9+D8*D10)/1000000,=E6*(E7*E9+E8*E10)/1000000
+"Checking, each chat",=B11/3600*B12,=C11/3600*C12,=D11/3600*D12,=E11/3600*E12
+"Model, each month",=B4*B17,=C4*C17,=D4*D17,=E4*E17
+"Checking, each month",=B4*B18,=C4*C18,=D4*D18,=E4*E18
+"Total, each month",=B19+B20+B13,=C19+C20+C13,=D19+D20+D13,=E19+E20+E13
+"Cost of one finished job",=B21/B5,,=D21/D5,
+"Saved each month by halving the checking time",=B20/2,=C20/2,=D20/2,=E20/2
+"Total for a month that reaches your limit",=B14*(B17+B18)+B13,=C14*(C17+C18)+C13,=D14*(D17+D18)+D13,=E14*(E17+E18)+E13
+"Your price minus that total (this isn't profit)",=B15-B24,=C15-C24,=D15-D24,=E15-E24
+"3. NOT IN THE SHEET: add yours",,,,
+"Phone, speech and text messages; calendar software; card fees; tax; sales time; your setup hours and support time.",,,,
+"Low uses GPT-6 Luna and a wage with no benefits. Likely and High use Claude Sonnet 5.6. Models that think first bill it as output.",,,,
