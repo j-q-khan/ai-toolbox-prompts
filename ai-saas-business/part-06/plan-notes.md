@@ -15,10 +15,11 @@ Test sums        Most sums: an ordinary one, the smallest likely and the largest
                  A price change: an ordinary one, no change, and a fall.
                  A yes or no check: a clear yes, a clear no, and one right on the line.
 App not open?    The button joins your waiting list instead. Those people aren't users yet.
-                 On line c, count them in place of users, and stop there.
+                 On line c, count them in place of users, and skip d and e. Line c doesn't
+                 fit? Keep showing the page, and let the first ten in when the app is ready.
 No free trial?   People pay from the start? Skip lines d and e: each new user is a customer.
-                 You have a free plan? On d and e, count people who have used it for 30 days
-                 in place of ended trials.
+                 You have a free plan? On d and e, count everyone who joined 30 or more days
+                 ago in place of ended trials, even if they've stopped using it.
 No waiting list and no interviews?   Skip A. Start with B.
 Not shops, or no public list?        Look up five businesses in the trade on a map, and
                  visit or phone them, after checking your local rules.
@@ -36,7 +37,9 @@ B. PUT THE PAGE UP, AND COUNT WHO FINISHES
 Umami's Hobby plan was free for one website and 100,000 events a month on January 2, 2027.
  1. Sign up at https://umami.is/ and pick the Hobby plan.
  2. Click Websites, then Add website. Type a name, and your site's public address without
-    https:// , such as mysite.com. Click Save.
+    https:// , such as mysite.com. Click Save. No site yet? Do steps 4 and 5 first, with
+    "none yet" for the tracking line. Then do 2 and 3, give your builder the line, and
+    publish again.
  3. Click Edit for that website. Copy the line under Tracking code.
  4. Open your app builder, the tool you made your site with, such as Lovable or Replit.
     Paste prompt 3 from prompts.md into its chat. Fill in the brackets: the page from
@@ -44,12 +47,15 @@ Umami's Hobby plan was free for one website and 100,000 events a month on Januar
  5. Check its answers against yours. Then publish the site.
  6. Turn off your ad blocker. Open the public page, not the builder's preview, and finish
     one sum.
- 7. In Umami, open that website's Events page. "Calculator finished" should be there.
-    Not there? Check that the site is published and the ad blocker is off. Then tell your
-    builder: "Umami doesn't show Calculator finished. Check that the tracking line is in the
-    head section, and that the event is sent when an answer shows."
- 8. Once a week, write down the count of Calculator finished, less your own tests. People who
-    opened the page: the count of "Calculator opened", which prompt 3 sets up the same way.
+ 7. In Umami, open that website's Events page. "Calculator opened" and "Calculator finished"
+    should both be there. One missing? Check that the site is published and the ad blocker is
+    off. Then tell your builder: "Umami doesn't show [the missing one]. Check that the tracking
+    line is in the head section, that Calculator opened is sent when the page opens, and that
+    Calculator finished is sent when an answer shows."
+ 8. Once a week, on the same day, change the dates on the Events page to Last 7 days. It may
+    open on the last 24 hours, which would miss most of your week. Write both counts in box 4,
+    less your own tests: "Calculator opened" under Opened, "Calculator finished" under
+    Finishers.
 No finishers at all? Do steps 6 and 7 again before you change anything.
 Builder can't add the line? Ask each person who starts a trial whether they used the page,
 and keep a tally of the sums you do with people.
@@ -57,7 +63,8 @@ It's a rough number: ad blockers hide some people, and one person can count twic
 The free plan keeps 6 months, so keep your own copy.
 Users and customers: count these in your own app. Paid through Stripe? Look in Billing, then
 Subscriptions. A saved card isn't a customer until the first payment. Not on Stripe? Ask your
-builder: "Show me a list of who started using the app, on what date, and who has paid."
+builder: "Show me a list of who started using the app, on what date, when each trial
+ends, and who has paid."
 Ask each new user: "How did you hear about it?" For line c, count only those who came from
 the page.
 Prefer to run your own copy of Umami? Use version 3.6.0 or later, and change the default
@@ -105,13 +112,15 @@ A. Her waiting list and the owners who agreed to hear from her, on Monday.
 B. Five new bakeries from the license list, none at a home address.
 C. A bakery owners forum. Links are allowed, so she answers first, then adds hers.
 4. AFTER FOUR WEEKS
+Opened         240
 Finishers      100
 New users      12: 9 from the page, and 3 from referrals and a free directory bakers use.
 Users so far   22: those 12, and the 10 bakeries that joined before the page went up.
+Trials ended   9: 6 from the page, and the other 3.
 New customers  6: 3 of the 9 from the page, and the other 3.
-What to change   a and b: no, she has 100 finishers. c: no, 9 in 100 is more than 1 in 20.
-               d: yes. 9 trials have ended, 6 from the page and the other 3, and that's
-               under 10. So she changes nothing, asks each person why, and keeps taking the page to new people.
+What to change   a: no, 100 of 240 is more than 1 in 5. b: no, she has 100 finishers. c: no,
+               9 in 100 is more than 1 in 20. d: yes, 9 ended trials is under 10. So she
+               changes nothing, asks each person why, and keeps taking the page to new people.
 5. LATER
 Leaving page   To do: 3 of the 10 owners she interviewed pay for a tool. She'll ask which one,
                then work from its help page.

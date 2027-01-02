@@ -36,21 +36,24 @@ C. One trade forum: ______________________ I checked its rules, I answer first, 
 Anywhere else? Only if my customer would look there. Most won't look at founder sites.
 
 4. EVERY WEEK
-| Week | Finishers | New users | Users so far | New customers | Where they heard of it |
-|------|-----------|-----------|--------------|---------------|------------------------|
-| 1    |           |           |              |               |                        |
-| 2    |           |           |              |               |                        |
-| 3    |           |           |              |               |                        |
-| 4    |           |           |              |               |                        |
+Opened: people who opened the page. Users so far: start with the users you already have.
+| Week | Opened | Finishers | New users | Users so far | Trials ended | New customers |
+|------|--------|-----------|-----------|--------------|--------------|---------------|
+| 1    |        |           |           |              |              |               |
+| 2    |        |           |           |              |              |               |
+| 3    |        |           |           |              |              |               |
+| 4    |        |           |           |              |              |               |
+Where each new user heard of it: ___________________________________________________________
 What to change: after week 4, read down and stop at the first line that fits. Our rule of
 thumb. Use your totals since the last change, and change one thing at a time.
 No finishers at all? Test the count first (notes, part B). If it works, start at a.
-  a. Under 30 finishers, and under 100 people opened the page: show it to more people.
-  b. Under 30 finishers, and 100 or more opened it: try an easier sum, or another one.
+No free trial, a free plan, or only a waiting list? Lines c to e change: see notes, part A.
+  a. 100 or more opened it, and under 1 in 5 of them finished: try an easier sum, or another.
+  b. Under 30 finishers: show it to more people.
   c. Under 1 in 20 finishers became users (count only users from the page): change the
      line under the answer.
-  d. Under 10 trials have ended: too few to judge. Ask each person why they paid or didn't,
-     and keep taking the page to new people.
+  d. Under 10 trials have ended: too few to judge. As each one ends, ask why they paid or
+     didn't, and keep taking the page to new people.
   e. Under 1 in 5 ended trials paid: fix the reason you hear most.
   f. None of these: it's working. Keep going.
 Early sign it's going wrong: praise and sign-ups, and none of them has the problem.
