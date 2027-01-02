@@ -8,23 +8,38 @@ This follows Minimum Viable Secure Product (MVSP) version 3.0, a free public lis
 checks for business software: https://mvsp.dev/mvsp.en/ The plain words below are ours and are
 shorter than the real thing. Open the list and check the full wording before you write YES.
 
-HOW TO ANSWER
-YES        All of it is done, and I've seen the proof. Write what the proof is.
-NO         It isn't done, or only part of it is. Say which part. NO is a fine answer.
-BY [DATE]  It isn't done yet, and this is a date I can keep.
-Don't know? Write NO until you do.
+HOW TO ANSWER: start at the top, and stop at the first one that's true.
+YES        All of it is done, every part of the full wording, and I've seen the proof. Write what
+           the proof is. For a yearly check, it was done in the last 12 months.
+BY [DATE]  Some or none of it is done, and I can finish it by this date. It's a promise. This is the
+           video's "no with a date".
+NO         Everything else: not done, only partly done, or I don't know. Say which. NO is a fine
+           answer. You can add a day you'll look at it again, if you say it isn't a promise.
+Doesn't apply to you? Write NO and the reason, such as "We have no passwords. You sign in with Google."
+Hasn't happened yet, like a break-in? YES needs a written plan you could follow today.
+
+CHECKS WHERE A YES IS EASY TO GET WRONG
+1.3  This sheet is the proof. Write YES once all 25 have an answer and you're sending it.
+1.6  Write NO until somebody qualified has told you which laws and standards apply. Put "Not checked
+     with a lawyer yet" beside it.
+1.8 and 4.1, marked H   Write YES only if your hosting company's own security page says so, and
+     paste the link. For 1.8, count your own computers, phones and USB sticks too.
+4.3  List everybody your customers' files pass through: hosting, the database, backups, email, and the
+     AI company that reads them. Ask your builder for the names.
 
 NOT TECHNICAL? Paste prompt 2 from prompts.md into the tool that builds your app, or send this
 sheet to the person who built it. Ask them to show you each one. A tool that says "yes" isn't
 proof. Proof is something you can see: a page, a setting, a list, a dated test.
-Ask your hosting company for its security page for the ones marked H.
+Only got ten minutes? Write NO beside all 25, then change the ones you can prove. Start with the ones
+about customer data: 3.1, 3.2, 4.2, 4.3, 4.4, 2.8 and 1.7.
 
 ---- COPY FROM HERE ----
 SECURITY ANSWERS
 Product: ____________________   Filled in by: ____________________   Date: ____________
-Follows Minimum Viable Secure Product 3.0, in shorter words: https://mvsp.dev/mvsp.en/
-YES = done, and we can show you. NO = not done, or only partly. BY [DATE] = not done yet.
-(H) = our hosting company does this.
+The questions come from Minimum Viable Secure Product 3.0, in shorter words:
+https://mvsp.dev/mvsp.en/ These are our own answers. Nobody outside has checked them.
+YES = done, and we can show you. NO = not done, only partly, or we don't know.
+BY [DATE] = we'll finish it by then. (H) = partly or fully up to our hosting company.
 Please don't upload yet: ____________________________________________________________
 
 No.  The check, in plain words                                       Answer        How I know
@@ -42,7 +57,7 @@ THE BUSINESS
      to us and our customers, including where data must be kept.
 1.7  If a break-in affects sensitive information, we tell the         ____________  __________________
      people affected within 72 hours of finding out: what
-     happened, what it means for them, and what we're doing.
+     happened, what it means, what we're doing, who to contact.
 1.8  Drives that held real, unscrambled customer data are wiped       ____________  __________________
      properly. (H)
 HOW THE APP IS DESIGNED
@@ -53,15 +68,17 @@ HOW THE APP IS DESIGNED
 2.3  The app sends browsers its safety settings: which scripts may    ____________  __________________
      run, no showing it inside other sites, no saved copies of
      sensitive pages.
-2.4  Passwords: long ones and any symbol allowed, stored scrambled,   ____________  __________________
-     repeated guessing blocked, no default passwords, and changes
-     need the old password and an email check.
+2.4  Passwords: any symbol and at least 64 characters allowed,        ____________  __________________
+     stored scrambled, repeated guessing blocked, none set by
+     default. Changes need the old one and an email check. A
+     secret question alone can't reset one.
 2.5  It's built with well-known, maintained parts that block          ____________  __________________
      common attacks.
 2.6  Other people's code inside the app is kept up to date, and       ____________  __________________
      urgent security fixes go first.
-2.7  It logs sign-ins, changes, security settings and every time      ____________  __________________
-     we look at customer data. Logs are kept at least 30 days.
+2.7  It logs sign-ins, failed ones too, changes, security settings    ____________  __________________
+     and every time we look at customer data: who, what, when and
+     from where. Logs are kept at least 30 days.
 2.8  Customer data is encrypted while it travels, where it's          ____________  __________________
      stored, and in backups.
 HOW THE APP IS BUILT
@@ -77,19 +94,20 @@ HOW THE APP IS BUILT
      of the code.
 HOW IT'S RUN
 4.1  The buildings and machines are physically protected. (H)         ____________  __________________
-4.2  Only people who need customer data can open it, old accounts     ____________  __________________
-     are switched off, and working remotely needs a second sign-in
-     step.
+4.2  Only people who need customer data can open it. We review who    ____________  __________________
+     has access regularly, old accounts are switched off, and
+     working remotely needs a second sign-in step.
 4.3  We have a list of outside companies that can open customer       ____________  __________________
      data, we share it on request, and check each one every year.
-4.4  Backups are kept in another place, and we practice restoring     ____________  __________________
-     them at least once a year.
+4.4  Everything is backed up to another place, securely, and we       ____________  __________________
+     practice restoring it at least once a year.
 ---- COPY TO HERE ----
 
 BEFORE YOU SEND IT
-[ ] Every YES has proof I've seen.      [ ] Every date is one I can keep, and it's in my calendar.
+[ ] Every YES has proof I've seen.
+[ ] Every BY date is one I can keep, and it's in my calendar.
 [ ] No passwords, keys or customer names are on this page.
-[ ] I've filled in "Please don't upload yet", or written "nothing".
+[ ] I've filled in "Please don't upload yet" with the files we aren't ready for, or "nothing".
 [ ] All 25 have an answer.
 Send it to the buyer, and don't post it in public: a list of gaps helps the wrong people too.
 Update it when something changes. Then it's ready for the next buyer.
@@ -100,8 +118,10 @@ under "Other Changes to Standard Terms".
 
 THREE OF HANNAH'S ANSWERS (made up). She answers all 25. The other 22 aren't shown here.
 3.1  YES                          She's seen the list: suppliers' bills, price lists, cafe names, notes.
-1.4  NO                           No outside test yet. Looking again at the month 6 check.
-4.3  BY the day the pilot starts  She tells them the names now. Checking each one is what's left.
+1.4  NO                           No outside test yet. Looking again at the month 6 check:
+                                   a day to look, not a promise.
+4.3  BY the day the pilot starts  She writes the real date. They get the names now, and
+                                   checking each company is what's left.
 
 MVSP is public domain (CC0). This sheet isn't an audit, a certificate or legal advice.
 Checked January 2, 2027.
