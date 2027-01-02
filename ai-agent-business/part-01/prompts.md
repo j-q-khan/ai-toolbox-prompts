@@ -1,3 +1,4 @@
+```text
 1. MAKE THE SCORECARD (attach the task list you saved)
 Here is the task list for one job, saved from O*NET OnLine.
 Make a one-page scorecard with these columns: task, want it gone (1 to 5),
@@ -26,3 +27,4 @@ the average "Automation Desire Rating", how many workers rated it,
 the average "Automation Capacity Rating", and how many experts rated it.
 Match the files on "Task ID". Flag any task with fewer than five workers.
 Don't explain why people answered as they did: the scores don't say.
+```

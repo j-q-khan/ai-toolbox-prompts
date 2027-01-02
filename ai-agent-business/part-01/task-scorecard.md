@@ -1,3 +1,4 @@
+```text
 TASK SCORECARD: WHAT TO BUILD, BEFORE YOU BUILD IT
 Sources checked January 1, 2027. A hint, not proof. Nothing here promises income.
 
@@ -37,3 +38,4 @@ MADE-UP EXAMPLE (Nora, a tax office; not typical)
 Book after-hours appointments | the staff want it gone | 12 a week | 6 minutes each
 12 x 52 / 12 x 6 / 60 = 5.2 hours a month. Too little to sell as wages saved.
 What goes wrong when it waits: requests sent after closing sit until morning.
+```
